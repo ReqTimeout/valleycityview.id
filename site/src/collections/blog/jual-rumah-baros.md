@@ -2,12 +2,17 @@
 title: "Jual Rumah Baros: 8 Panduan Praktis"
 slug: "jual-rumah-baros"
 description: "Panduan jual rumah baros untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-11-29
+updated: 2026-11-29
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Baros: 8 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - harga-perumahan-cimahi
+  - harga-perumahan-di-padalarang-bandung-barat
 ---
 
 Mencari jual rumah baros butuh ketelitian. Lokasi strategis tidak selalu berarti akses cepat saat pagi hari. Cek waktu tempuh nyata sebelum memutuskan membeli unit di koridor ini.
