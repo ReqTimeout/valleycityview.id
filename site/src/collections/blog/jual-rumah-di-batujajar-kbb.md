@@ -2,12 +2,17 @@
 title: "Jual Rumah Di Batujajar Kbb: 8 Panduan Praktis"
 slug: "jual-rumah-di-batujajar-kbb"
 description: "Jika Anda mencari jual rumah di batujajar kbb, pahami dulu bahwa pasokan hunian baru terkonsentrasi di koridor selatan"
-date: "2026-11-15"
+date: 2026-11-29
+updated: 2026-11-29
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Di Batujajar Kbb: 8 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Jika Anda mencari jual rumah di batujajar kbb, pahami dulu bahwa pasokan hunian baru terkonsentrasi di koridor selatan. Wilayah utara masih perbukitan dan lahan pertanian, sehingga pilihan unit siap bangun sangat terbatas di sana.
