@@ -2,12 +2,17 @@
 title: "Jual Rumah Di Cililin Bandung Barat: 6 Panduan Praktis"
 slug: "jual-rumah-di-cililin-bandung-barat"
 description: "Banyak orang mencari jual rumah di cililin bandung barat karena lokasi ini strategis"
-date: "2026-11-15"
+date: 2026-11-29
+updated: 2026-11-29
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Di Cililin Bandung Barat: 6 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - harga-perumahan-cimahi
+  - harga-perumahan-di-padalarang-bandung-barat
 ---
 
 Banyak orang mencari jual rumah di cililin bandung barat karena lokasi ini strategis. Namun, memahami konteks wilayah jauh lebih penting daripada sekadar melihat iklan.
