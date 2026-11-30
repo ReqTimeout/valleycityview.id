@@ -2,12 +2,17 @@
 title: "Jual Rumah Di Galanggang Batujajar: 6 Panduan Praktis"
 slug: "jual-rumah-di-galanggang-batujajar"
 description: "Jika Anda mencari opsi jual rumah di galanggang batujajar, cek dulu koridor selatan Bandung Barat"
-date: "2026-11-15"
+date: 2026-11-30
+updated: 2026-11-30
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Di Galanggang Batujajar: 6 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Jika Anda mencari opsi jual rumah di galanggang batujajar, cek dulu koridor selatan Bandung Barat. Padalarang menawarkan akses tol yang lebih cepat daripada wilayah utara perbukitan.
