@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-11-30
-# Articles: 126
-# Sitemap URLs: 143
+# Articles: 127
+# Sitemap URLs: 144
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (126)
+## Articles (127)
 
 ### Jual Rumah Di Galanggang Batujajar: 6 Panduan Praktis
 URL: https://valleycityview.id/blog/jual-rumah-di-galanggang-batujajar
@@ -66,6 +66,57 @@ Sisi yang Jarang Dibahas Brosur
 Brosur sering menyembunyikan detail aksesibilitas. Saat mencari jual rumah di galanggang batujajar, cek jarak nyata ke jalan raya utama. Banyak unit baru berada di
 
 [... truncated, full article at https://valleycityview.id/blog/jual-rumah-di-galanggang-batujajar]
+
+---
+
+### Rumah Dijual Bandung 500 Juta: 7 Panduan Praktis
+URL: https://valleycityview.id/blog/rumah-dijual-bandung-500-juta
+Category: lokasi
+Published: 2026-11-30
+Description: Panduan rumah dijual bandung 500 juta untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+
+
+Body:
+Mencari rumah dijual bandung 500 juta di Bandung Barat butuh ketelitian. Koridor selatan Padalarang menawarkan harga kompetitif, namun lokasi spesifik menentukan nilai jangka panjang hunian Anda.
+
+Rumah Dijual Bandung 500 Juta: Sekilas Angka dan Kenyataannya
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Bandung Barat
+
+Bandung Barat (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kabupaten yang pusat pemerintahannya di Cikalongwetan, dengan pita pertumbuhan di selatan (Padalarang-Cililin-Leuwigajah) karena tol Padalarang-Cileunyi dan gerbang Baros. Wilayah utara dan timur masih perbukitan dan lahan pertanian, sehingga pasokan rumah baru terkonsentrasi di koridor selatan — itu alasan harga di Padalarang bergerak lebih cepat daripada angka rata-rata kabupaten.
+- Siapa yang biasanya mencari di sini: pembeli yang menyaring 'rumah di Bandung Barat' tanpa menetapkan kecamatan lebih dulu, biasanya masih membandingkan Padalarang dengan Cikalongwetan atau Lembang
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Padalarang menjadi pusat pertumbuhan karena akses tol dekat gerbang Baros. Harga unit baru bergerak cepat dibanding rata-rata kabupaten Cikalongwetan. Lahan utara masih perbukitan sehingga pasokan terkonsentrasi di selatan. Pembeli sering membandingkan opsi ini dengan wilayah Lembang atau timur.
+
+Unit tipe 45/72 di Desa Laksanamekar menawarkan KPR Rp 599.000.000. Cicilan bulanan mencapai Rp 3.871.000 dengan tenor hingga dua puluh tahun. Booking fee sebesar Rp 5.000.000 diperlukan untuk mengikat hak beli awal. Cek apakah angka tersebut sesuai kemampuan finansial Anda saat ini.
+
+Urutan Pengecekan dari yang Termurah
+
+Mulailah dengan memverifikasi legalitas tanah dan izin bangunan dasar. Dokumen sah mencegah sengketa masa depan yang mahal biayanya. Kunjungi lokasi pada jam sibuk untuk menilai kemacetan lalu lintas. Tanyakan rencana pengembangan infrastruktur jalan oleh pemerintah daerah setempat.
+
+Selanjutnya, evaluasi jarak ke fasilitas umum seperti sekolah dan pasar. Pastikan suplai air bersih stabil sepanjang musim kemarau tiba. Bandingkan biaya hidup harian dengan estimasi cicilan rumah. Langkah konkret minggu ini adalah menghitung ulang anggaran bulanan Anda secara detail.
+
+Sisi yang Jarang Dibahas Brosur
+
+Brosur sering mengabaikan detail aksesibilitas lokal. Anda harus mengecek kondisi jalan menuju gerbang Baros secara langsung. Koridor selatan Padalarang tumbuh cepat karena tol Padalarang-Cileun
+
+[... truncated, full article at https://valleycityview.id/blog/rumah-dijual-bandung-500-juta]
 
 ---
 

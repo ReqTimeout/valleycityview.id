@@ -2,12 +2,17 @@
 title: "Rumah Dijual Bandung 500 Juta: 7 Panduan Praktis"
 slug: "rumah-dijual-bandung-500-juta"
 description: "Panduan rumah dijual bandung 500 juta untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-11-30
+updated: 2026-11-30
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Dijual Bandung 500 Juta: 7 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Mencari rumah dijual bandung 500 juta di Bandung Barat butuh ketelitian. Koridor selatan Padalarang menawarkan harga kompetitif, namun lokasi spesifik menentukan nilai jangka panjang hunian Anda.
