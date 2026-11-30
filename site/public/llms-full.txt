@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-11-30
-# Articles: 129
-# Sitemap URLs: 146
+# Articles: 130
+# Sitemap URLs: 147
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (129)
+## Articles (130)
 
 ### Jual Rumah Bandung Tengah Kota: 9 Panduan Praktis
 URL: https://valleycityview.id/blog/jual-rumah-bandung-tengah-kota
@@ -219,6 +219,57 @@ Sisi yang Jarang Dibahas Brosur
 Brosur sering mengabaikan dinamika mikro di koridor selatan Kabupaten Bandung. Padalarang tumbuh cepat karena akses tol, berbeda dengan utara yang masih perbukitan. Calon pembeli perlu memb
 
 [... truncated, full article at https://valleycityview.id/blog/rumah-dijual-bandung-dekat-itb]
+
+---
+
+### Rumah Minimalis Di Bandung Dijual: 5 Panduan Praktis
+URL: https://valleycityview.id/blog/rumah-minimalis-di-bandung-dijual
+Category: lokasi
+Published: 2026-11-30
+Description: Mencari rumah minimalis di bandung dijual di wilayah Padalarang butuh ketelitian
+
+FAQ:
+
+
+Body:
+Mencari rumah minimalis di bandung dijual di wilayah Padalarang butuh ketelitian. Banyak calon pembeli terjebak harga tanpa memahami konteks lokasi. Cek fakta berikut sebelum menandatangani akad.
+
+Rumah Minimalis Di Bandung Dijual: Titik Awal yang Jujur
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Bandung Barat
+
+Bandung Barat (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kabupaten yang pusat pemerintahannya di Cikalongwetan, dengan pita pertumbuhan di selatan (Padalarang-Cililin-Leuwigajah) karena tol Padalarang-Cileunyi dan gerbang Baros. Wilayah utara dan timur masih perbukitan dan lahan pertanian, sehingga pasokan rumah baru terkonsentrasi di koridor selatan — itu alasan harga di Padalarang bergerak lebih cepat daripada angka rata-rata kabupaten.
+- Siapa yang biasanya mencari di sini: pembeli yang menyaring 'rumah di Bandung Barat' tanpa menetapkan kecamatan lebih dulu, biasanya masih membandingkan Padalarang dengan Cikalongwetan atau Lembang
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Kabupaten Bandung Barat berpusat pemerintahan di Cikalongwetan. Namun, pertumbuhan hunian terkonsentrasi di koridor selatan seperti Padalarang. Hal ini terjadi karena akses tol Padalarang-Cileunyi dan gerbang Baros. Wilayah utara masih didominasi perbukitan dan lahan pertanian.
+
+Pasokan rumah baru di selatan bergerak lebih cepat dari rata-rata kabupaten. Pembeli sering membandingkan Padalarang dengan Lembang atau Cikalongwetan. Jangan tergiur iklan tanpa melihat peta distribusi unit. Lokasi strategis menentukan nilai jual kembali jangka panjang.
+
+Cara Kerjanya dan Urutan Pengecekannya
+
+Mulai minggu ini, buka aplikasi peta untuk menandai rute komuter Anda. Hitung waktu tempuh nyata ke kantor pada jam sibuk. Verifikasi ketersediaan air bersih dan listrik di sekitar cluster. Data lapangan lebih penting daripada brosur pemasaran developer.
+
+KPR Tipe 45/72 di Desa Laksanamekar, Padalarang, Cimahi, ditawarkan Rp 599.000.000. Cicilan bulanan mencapai Rp 3.871.000 dengan tenor hingga dua puluh tahun. Booking fee sebesar Rp 5.000.000 diperlukan untuk mengunci unit. Pastikan simulasi bank sesuai gaji bulanan Anda.
+
+Jebakan Kecil yang Sering Muncul
+
+Banyak calon pembeli terkecoh oleh peta digital yang menyamaratakan seluruh wilayah Bandung Barat. Padahal, jarak tempuh dari Padalarang ke pusat kota berbeda drastis dengan rute dari Cikalongwetan atau Lembang. Anda harus mengecek akses jalan tol secara langsung pada 
+
+[... truncated, full article at https://valleycityview.id/blog/rumah-minimalis-di-bandung-dijual]
 
 ---
 

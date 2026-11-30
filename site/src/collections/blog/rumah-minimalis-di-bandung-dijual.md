@@ -2,12 +2,17 @@
 title: "Rumah Minimalis Di Bandung Dijual: 5 Panduan Praktis"
 slug: "rumah-minimalis-di-bandung-dijual"
 description: "Mencari rumah minimalis di bandung dijual di wilayah Padalarang butuh ketelitian"
-date: "2026-11-15"
+date: 2026-11-30
+updated: 2026-11-30
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Minimalis Di Bandung Dijual: 5 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Mencari rumah minimalis di bandung dijual di wilayah Padalarang butuh ketelitian. Banyak calon pembeli terjebak harga tanpa memahami konteks lokasi. Cek fakta berikut sebelum menandatangani akad.
