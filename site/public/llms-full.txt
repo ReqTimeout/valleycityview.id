@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-11-30
-# Articles: 127
-# Sitemap URLs: 144
+# Articles: 128
+# Sitemap URLs: 145
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (127)
+## Articles (128)
 
 ### Jual Rumah Di Galanggang Batujajar: 6 Panduan Praktis
 URL: https://valleycityview.id/blog/jual-rumah-di-galanggang-batujajar
@@ -168,6 +168,53 @@ Sisi yang Jarang Dibahas Brosur
 Brosur sering mengabaikan dinamika mikro di koridor selatan Kabupaten Bandung. Padalarang tumbuh cepat karena akses tol, berbeda dengan utara yang masih perbukitan. Calon pembeli perlu memb
 
 [... truncated, full article at https://valleycityview.id/blog/rumah-dijual-bandung-dekat-itb]
+
+---
+
+### Rumah Yang Dijual Di Bandung: 8 Panduan Praktis
+URL: https://valleycityview.id/blog/rumah-yang-dijual-di-bandung
+Category: lokasi
+Published: 2026-11-30
+Description: Panduan rumah yang dijual di bandung untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+
+
+Body:
+Mencari rumah yang dijual di bandung sering membuat calon pembeli pusing. Banyak opsi tersebar dari pusat kota hingga pinggiran, masing-masing punya karakteristik unik yang perlu dipahami sebelum mengambil keputusan besar ini.
+
+Rumah Yang Dijual Di Bandung: Hitungan yang Perlu Dihitung Dulu
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Bandung Barat
+
+Bandung Barat (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kabupaten yang pusat pemerintahannya di Cikalongwetan, dengan pita pertumbuhan di selatan (Padalarang-Cililin-Leuwigajah) karena tol Padalarang-Cileunyi dan gerbang Baros. Wilayah utara dan timur masih perbukitan dan lahan pertanian, sehingga pasokan rumah baru terkonsentrasi di koridor selatan — itu alasan harga di Padalarang bergerak lebih cepat daripada angka rata-rata kabupaten.
+- Siapa yang biasanya mencari di sini: pembeli yang menyaring 'rumah di Bandung Barat' tanpa menetapkan kecamatan lebih dulu, biasanya masih membandingkan Padalarang dengan Cikalongwetan atau Lembang
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Kabupaten Bandung Barat memiliki pusat pemerintahan di Cikalongwetan, namun pertumbuhan hunian terkonsentrasi di selatan. Koridor Padalarang-Cililin-Leuwigajah berkembang pesat berkat akses tol Padalarang-Cileunyi dan gerbang Baros. Wilayah utara masih didominasi perbukitan serta lahan pertanian aktif. Hal ini membuat pasokan rumah baru di Padalarang bergerak lebih cepat dibanding rata-rata kabupaten.
+
+Banyak pencari menyaring "rumah di Bandung Barat" tanpa menetapkan kecamatan spesifik terlebih dahulu. Mereka biasanya membandingkan Padalarang dengan alternatif seperti Cikalongwetan atau Lembang. Lokasi strategis menjadi faktor penentu nilai investasi jangka panjang bagi penghuni. Memahami dinamika wilayah membantu Anda memilih unit yang sesuai kebutuhan mobilitas harian.
+
+Langkah Praktis yang Bisa Dimulai Minggu Ini
+
+Cek langsung ketersediaan tipe 45/72 di Desa Laksanamekar, Padalarang, Cimahi untuk melihat standar harga area tersebut. Unit ini ditawarkan dengan KPR Rp 599.000.000 dan cicilan Rp 3.871.000/bulan selama tenor hingga 20 tahun. Booking fee sebesar Rp 5.000.000 menjadi pintu masuk awal proses pembelian hunian baru. Data ini memberi gambaran konkret tentang beban keuangan bulanan yang realistis.
+
+Kunjungi lokasi koridor selatan untuk merasakan jarak tempuh menuju gerbang tol secara nyata. Bandingkan waktu perjalanan dari Padalarang ke tempat kerja versus
+
+[... truncated, full article at https://valleycityview.id/blog/rumah-yang-dijual-di-bandung]
 
 ---
 

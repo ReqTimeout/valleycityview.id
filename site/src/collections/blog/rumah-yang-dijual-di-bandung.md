@@ -2,12 +2,17 @@
 title: "Rumah Yang Dijual Di Bandung: 8 Panduan Praktis"
 slug: "rumah-yang-dijual-di-bandung"
 description: "Panduan rumah yang dijual di bandung untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-11-30
+updated: 2026-11-30
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Yang Dijual Di Bandung: 8 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Mencari rumah yang dijual di bandung sering membuat calon pembeli pusing. Banyak opsi tersebar dari pusat kota hingga pinggiran, masing-masing punya karakteristik unik yang perlu dipahami sebelum mengambil keputusan besar ini.
