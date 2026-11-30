@@ -2,12 +2,17 @@
 title: "Jual Rumah Bandung Tengah Kota: 9 Panduan Praktis"
 slug: "jual-rumah-bandung-tengah-kota"
 description: "Banyak orang mencari \"jual rumah bandung tengah kota\", namun pasokan baru justru terkonsentrasi di koridor selatan Padalarang"
-date: "2026-11-15"
+date: 2026-11-30
+updated: 2026-11-30
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Bandung Tengah Kota: 9 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Banyak orang mencari "jual rumah bandung tengah kota", namun pasokan baru justru terkonsentrasi di koridor selatan Padalarang. Membeli hunian di sini menuntut pemahaman lokasi yang berbeda dari pusat kota lama.
