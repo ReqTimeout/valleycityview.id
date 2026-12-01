@@ -2,12 +2,17 @@
 title: "Rumah Dijual Di Batujajar Bandung Barat: 9 Panduan Praktis"
 slug: "rumah-dijual-di-batujajar-bandung-barat"
 description: "Rumah dijual di batujajar bandung barat sering muncul dalam pencarian, padahal koridor selatan Kabupaten Bandung Barat lebih relev"
-date: "2026-11-15"
+date: 2026-12-01
+updated: 2026-12-01
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Dijual Di Batujajar Bandung Barat: 9 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - harga-perumahan-cimahi
+  - harga-perumahan-di-padalarang-bandung-barat
 ---
 
 Rumah dijual di batujajar bandung barat sering muncul dalam pencarian, padahal koridor selatan Kabupaten Bandung Barat lebih relevan bagi pembeli pertama. Padalarang menawarkan akses tol yang lebih cepat menuju pusat kota.
