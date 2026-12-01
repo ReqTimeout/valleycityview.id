@@ -2,12 +2,17 @@
 title: "Rumah Dijual Bandung Buah Batu: 6 Panduan Praktis"
 slug: "rumah-dijual-bandung-buah-batu"
 description: "Panduan rumah dijual bandung buah batu untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-01
+updated: 2026-12-01
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Dijual Bandung Buah Batu: 6 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Mencari rumah dijual bandung buah batu sering membuat calon pembeli bingung. Banyak yang mengira area ini murah, padahal pasokan hunian baru terkonsentrasi di koridor selatan Padalarang yang harganya naik cepat.

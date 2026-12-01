@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-01
-# Articles: 134
-# Sitemap URLs: 152
+# Articles: 135
+# Sitemap URLs: 153
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (134)
+## Articles (135)
 
 ### Jual Rumah Cibeureum Cimahi Selatan: 6 Panduan Praktis
 URL: https://valleycityview.id/blog/jual-rumah-cibeureum-cimahi-selatan
@@ -121,6 +121,55 @@ Banyak pembeli fokus pada harga unit saja. Padahal, biaya balik nama dan pajak t
 Cek juga akses jalan menuju lokasi secara fisik. Koridor Padalarang-Cimahi padat dari pukul 06.30 hingga 08.30. Jika kantor Anda berada di arah berlawanan, waktu tempuh bisa membengkak dua kali lipat. 
 
 [... truncated, full article at https://valleycityview.id/blog/rumah-di-jual-padalarang-bandung]
+
+---
+
+### Rumah Dijual Bandung Buah Batu: 6 Panduan Praktis
+URL: https://valleycityview.id/blog/rumah-dijual-bandung-buah-batu
+Category: lokasi
+Published: 2026-12-01
+Description: Panduan rumah dijual bandung buah batu untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+
+
+Body:
+Mencari rumah dijual bandung buah batu sering membuat calon pembeli bingung. Banyak yang mengira area ini murah, padahal pasokan hunian baru terkonsentrasi di koridor selatan Padalarang yang harganya naik cepat.
+
+Rumah Dijual Bandung Buah Batu: Fakta Angka yang Jarang Diceritakan
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Bandung Barat
+
+Bandung Barat (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kabupaten yang pusat pemerintahannya di Cikalongwetan, dengan pita pertumbuhan di selatan (Padalarang-Cililin-Leuwigajah) karena tol Padalarang-Cileunyi dan gerbang Baros. Wilayah utara dan timur masih perbukitan dan lahan pertanian, sehingga pasokan rumah baru terkonsentrasi di koridor selatan — itu alasan harga di Padalarang bergerak lebih cepat daripada angka rata-rata kabupaten.
+- Siapa yang biasanya mencari di sini: pembeli yang menyaring 'rumah di Bandung Barat' tanpa menetapkan kecamatan lebih dulu, biasanya masih membandingkan Padalarang dengan Cikalongwetan atau Lembang
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Banyak pencari menyaring wilayah Bandung Barat tanpa menetapkan kecamatan spesifik. Mereka membandingkan Padalarang dengan Lembang atau Cikalongwetan secara acak. Padahal, infrastruktur tol dan gerbang Baros hanya menguntungkan sisi selatan. Akibatnya, harga unit di Padalarang bergerak lebih agresif dibanding rata-rata kabupaten.
+
+Tipe 45/72 di Desa Laksanamekar menawarkan KPR Rp 599.000.000 sebagai alternatif masuk akal. Cicilan bulanan mencapai Rp 3.871.000 untuk tenor hingga dua puluh tahun. Booking fee sebesar Rp 5.000.000 menjadi syarat awal pengikatan unit. Data ini penting agar ekspektasi keuangan Anda tetap realistis sejak awal proses pencarian.
+
+Langkah Praktis yang Bisa Dimulai Minggu Ini
+
+Cek lokasi properti di peta digital untuk memastikan akses ke tol Padalarang-Cileunyi. Hindari terjebak iklan yang mencantumkan nama besar tapi lokasinya jauh dari pusat pertumbuhan. Verifikasi status tanah dan izin bangunan langsung di kantor desa setempat. Jangan menunda pengecekan dokumen legalitas sebelum membayar uang tanda jadi.
+
+Diskusikan kemampuan bayar dengan keluarga menggunakan angka cicilan riil di atas. Pastikan penghasilan bulanan empat sampai sepuluh juta rupiah cukup menutupi angsuran. Bandingkan biaya hidup harian di area perbukitan versus dataran rendah. Keputusan ini akan menentukan kenyamanan jangka panjang saat menempati hunian tersebut.
+
+Sisi yang Jarang Diba
+
+[... truncated, full article at https://valleycityview.id/blog/rumah-dijual-bandung-buah-batu]
 
 ---
 
