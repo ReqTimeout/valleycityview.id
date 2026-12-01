@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-01
-# Articles: 136
-# Sitemap URLs: 154
+# Articles: 137
+# Sitemap URLs: 155
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (136)
+## Articles (137)
 
 ### Jual Rumah Cibeureum Cimahi Selatan: 6 Panduan Praktis
 URL: https://valleycityview.id/blog/jual-rumah-cibeureum-cimahi-selatan
@@ -68,6 +68,59 @@ Mencari jual rumah cibeureum cimahi selatan sering kali membawa calon pembeli ke
 Keterbatasan lahan terbangun di Cimahi membuat beberapa unit baru berdiri sangat dekat dengan tetangga atau fasilitas u
 
 [... truncated, full article at https://valleycityview.id/blog/jual-rumah-cibeureum-cimahi-selatan]
+
+---
+
+### Jual Rumah Cimahi Tengah: 5 Panduan Praktis
+URL: https://valleycityview.id/blog/jual-rumah-cimahi-tengah
+Category: lokasi
+Published: 2026-12-01
+Description: Panduan jual rumah cimahi tengah untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+
+
+Body:
+Mencari opsi jual rumah cimahi tengah? Cek fakta lokasi dan daftar periksa unit baru sebelum membeli.
+
+Jual Rumah Cimahi Tengah: Fakta Angka yang Jarang Diceritakan
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Cimahi
+
+Cimahi (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kota otonom di antara Bandung dan Padalarang yang lahan terbangunnya terbatas, sehingga harganya mengikuti koridor Bandung-Jakarta (gerbang tol Baros, jalan raya Cimahi). Universitas Jenderal Achmad Yani (Unjani) dan RS Dustira menciptakan pasar sewa serta pembeli rumah pertama di kelurahan-kelurahan pinggir, termasuk sisi yang berbatasan dengan Bandung Barat.
+- Siapa yang biasanya mencari di sini: keluarga muda warga Cimahi yang pindah dari rumah orang tua, pegawai negeri dan karyawan kampus/RS, serta pembeli yang bekerja di Cimahi tapi tak sanggup mengikuti harga tanah kotanya
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Cimahi adalah kota otonom dengan lahan terbangun terbatas. Harga tanah mengikuti koridor Bandung-Jakarta, terutama dekat gerbang tol Baros. Banyak keluarga muda kesulitan mengejar angka tersebut di dalam kota.
+
+Kehadiran Unjani dan RS Dustira menciptakan pasar sewa stabil. Pembeli pertama sering melirik sisi berbatasan dengan Bandung Barat. Di sini, hunian tipe 45/72 di Laksanamekar menawarkan KPR Rp 599.000.000. Cicilan bulanan mencapai Rp 3.871.000 untuk tenor dua puluh tahun.
+
+Daftar Periksa Sebelum Melangkah
+
+Pastikan akses jalan raya Cimahi tidak macet parah saat jam kerja. Cek jarak tempuh nyata ke kantor Anda setiap hari. Jangan hanya percaya peta digital tanpa uji coba langsung. Verifikasi status sertifikat tanah agar bebas sengketa hukum.
+
+Tanyakan biaya booking fee sebesar Rp 5.000.000 kepada pengembang. Pastikan fasilitas umum seperti sekolah dan puskesmas terjangkau. Evaluasi kemampuan bayar cicilan terhadap penghasilan bulanan Anda. Kunjungi lokasi minggu ini untuk merasakan suasana lingkungan sekitar.
+
+Jebakan Kecil yang Sering Muncul
+
+Banyak pengembang menawarkan harga murah di pinggiran, tetapi aksesnya sering kali macet total saat jam kerja. Cek jarak tempuh nyata dari gerbang tol Baros ke lokasi proyek pada pukul tujuh pagi. Jika waktu perjalanan membengkak lebih dari tiga puluh menit, biaya bahan bakar akan menggerus gaji bulanan Anda. Jangan hanya melihat peta statis; lakukan simulasi perjalanan sendiri sebelum tanda tangan.
+
+Riwayat banjir dan status tanah juga kerap luput dari perha
+
+[... truncated, full article at https://valleycityview.id/blog/jual-rumah-cimahi-tengah]
 
 ---
 

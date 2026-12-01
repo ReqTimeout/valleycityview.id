@@ -2,12 +2,17 @@
 title: "Jual Rumah Cimahi Tengah: 5 Panduan Praktis"
 slug: "jual-rumah-cimahi-tengah"
 description: "Panduan jual rumah cimahi tengah untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-01
+updated: 2026-12-01
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Cimahi Tengah: 5 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Mencari opsi jual rumah cimahi tengah? Cek fakta lokasi dan daftar periksa unit baru sebelum membeli.
