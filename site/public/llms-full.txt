@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
-# Generated: 2026-11-30
-# Articles: 130
-# Sitemap URLs: 147
+# Generated: 2026-12-01
+# Articles: 131
+# Sitemap URLs: 148
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,60 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (130)
+## Articles (131)
+
+### Jual Rumah Cibeureum Cimahi Selatan: 6 Panduan Praktis
+URL: https://valleycityview.id/blog/jual-rumah-cibeureum-cimahi-selatan
+Category: lokasi
+Published: 2026-12-01
+Description: Panduan jual rumah cibeureum cimahi selatan untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+
+
+Body:
+Jika Anda mencari jual rumah cibeureum cimahi selatan, jangan terburu-buru. Lokasi ini menawarkan akses unik, namun butuh verifikasi teliti.
+
+Jual Rumah Cibeureum Cimahi Selatan: Titik Awal yang Jujur
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Cimahi
+
+Cimahi (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kota otonom di antara Bandung dan Padalarang yang lahan terbangunnya terbatas, sehingga harganya mengikuti koridor Bandung-Jakarta (gerbang tol Baros, jalan raya Cimahi). Universitas Jenderal Achmad Yani (Unjani) dan RS Dustira menciptakan pasar sewa serta pembeli rumah pertama di kelurahan-kelurahan pinggir, termasuk sisi yang berbatasan dengan Bandung Barat.
+- Siapa yang biasanya mencari di sini: keluarga muda warga Cimahi yang pindah dari rumah orang tua, pegawai negeri dan karyawan kampus/RS, serta pembeli yang bekerja di Cimahi tapi tak sanggup mengikuti harga tanah kotanya
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Cimahi Selatan berada di antara Bandung dan Padalarang. Lahan terbangunnya sangat terbatas di sini. Harga tanah mengikuti koridor utama menuju gerbang tol Baros. Kondisi ini memengaruhi nilai hunian baru secara signifikan.
+
+Kampus Unjani dan RS Dustira menciptakan pasar sewa stabil. Banyak keluarga muda pindah dari rumah orang tua mereka. Mereka bekerja lokal tetapi kesulitan membeli di pusat kota. Sisi berbatasan dengan Bandung Barat menjadi alternatif menarik.
+
+Daftar Periksa Sebelum Melangkah
+
+Cek jarak fisik ke jalan raya Cimahi terlebih dahulu. Pastikan akses tidak terhalang proyek infrastruktur lain. Tanyakan status legalitas lahan kepada penjual unit tersebut. Jangan hanya percaya brosur tanpa melihat peta asli.
+
+Verifikasi apakah area ini bebas banjir musiman. Ajak tetangga sekitar untuk diskusi singkat tentang lingkungan. Bandingkan harga dengan tipe 45/72 di Padalarang. Cicilan Rp 3.871.000/bulan mungkin lebih masuk akal bagi Anda.
+
+Risiko yang Perlu Diketahui Sejak Awal
+
+Mencari jual rumah cibeureum cimahi selatan sering kali membawa calon pembeli ke area dengan infrastruktur jalan yang sempit. Anda harus memeriksa akses kendaraan berat dan risiko banjir lokal secara langsung saat musim hujan tiba. Jangan hanya mengandalkan peta digital, karena kondisi tanah bisa berubah drastis setelah pembangunan masif di sekitar koridor Bandung-Jakarta.
+
+Keterbatasan lahan terbangun di Cimahi membuat beberapa unit baru berdiri sangat dekat dengan tetangga atau fasilitas u
+
+[... truncated, full article at https://valleycityview.id/blog/jual-rumah-cibeureum-cimahi-selatan]
+
+---
 
 ### Jual Rumah Bandung Tengah Kota: 9 Panduan Praktis
 URL: https://valleycityview.id/blog/jual-rumah-bandung-tengah-kota

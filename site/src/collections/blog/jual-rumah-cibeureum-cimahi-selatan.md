@@ -2,12 +2,17 @@
 title: "Jual Rumah Cibeureum Cimahi Selatan: 6 Panduan Praktis"
 slug: "jual-rumah-cibeureum-cimahi-selatan"
 description: "Panduan jual rumah cibeureum cimahi selatan untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-01
+updated: 2026-12-01
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Cibeureum Cimahi Selatan: 6 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Jika Anda mencari jual rumah cibeureum cimahi selatan, jangan terburu-buru. Lokasi ini menawarkan akses unik, namun butuh verifikasi teliti.
