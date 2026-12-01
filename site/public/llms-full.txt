@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-01
-# Articles: 137
-# Sitemap URLs: 155
+# Articles: 138
+# Sitemap URLs: 156
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (137)
+## Articles (138)
 
 ### Jual Rumah Cibeureum Cimahi Selatan: 6 Panduan Praktis
 URL: https://valleycityview.id/blog/jual-rumah-cibeureum-cimahi-selatan
@@ -68,6 +68,59 @@ Mencari jual rumah cibeureum cimahi selatan sering kali membawa calon pembeli ke
 Keterbatasan lahan terbangun di Cimahi membuat beberapa unit baru berdiri sangat dekat dengan tetangga atau fasilitas u
 
 [... truncated, full article at https://valleycityview.id/blog/jual-rumah-cibeureum-cimahi-selatan]
+
+---
+
+### Jual Rumah Cimahi Selatan: 8 Panduan Praktis
+URL: https://valleycityview.id/blog/jual-rumah-cimahi-selatan
+Category: lokasi
+Published: 2026-12-01
+Description: Panduan jual rumah cimahi selatan untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+
+
+Body:
+Mencari jual rumah cimahi selatan? Cek lokasi, akses, dan hitungan cicilan sebelum membeli. Pastikan hunian baru di koridor ini sesuai kemampuan finansial Anda sebagai pembeli pertama.
+
+Jual Rumah Cimahi Selatan: Hitungan yang Perlu Dihitung Dulu
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Cimahi
+
+Cimahi (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kota otonom di antara Bandung dan Padalarang yang lahan terbangunnya terbatas, sehingga harganya mengikuti koridor Bandung-Jakarta (gerbang tol Baros, jalan raya Cimahi). Universitas Jenderal Achmad Yani (Unjani) dan RS Dustira menciptakan pasar sewa serta pembeli rumah pertama di kelurahan-kelurahan pinggir, termasuk sisi yang berbatasan dengan Bandung Barat.
+- Siapa yang biasanya mencari di sini: keluarga muda warga Cimahi yang pindah dari rumah orang tua, pegawai negeri dan karyawan kampus/RS, serta pembeli yang bekerja di Cimahi tapi tak sanggup mengikuti harga tanah kotanya
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Cimahi adalah kota otonom dengan lahan terbangun terbatas. Harganya mengikuti koridor Bandung-Jakarta karena dekat gerbang tol Baros. Area sekitar Universitas Jenderal Achmad Yani dan RS Dustira menciptakan pasar sewa stabil.
+
+Keluarga muda sering pindah dari rumah orang tua di sini. Mereka mencari unit yang lebih layak namun terjangkau. Karyawan kampus atau pegawai negeri juga masuk dalam kelompok ini. Harga tanah kota mendorong mereka ke sisi berbatasan Bandung Barat.
+
+Langkah Praktis yang Bisa Dimulai Minggu Ini
+
+Kunjungi Desa Laksanamekar, Padalarang, untuk melihat tipe 45/72 secara langsung. Cek jarak menuju tempat kerja dan fasilitas umum terdekat. Perhatikan kondisi jalan raya Cimahi saat jam sibuk pagi hari.
+
+Hitung ulang kemampuan bayar bulanan Anda dengan cermat. Booking fee sebesar Rp 5.000.000 bisa menjadi langkah awal konkret. Cicilan Rp 3.871.000 per bulan harus masuk dalam anggaran keluarga. Pastikan tenor hingga 20 tahun tidak membebani keuangan jangka panjang.
+
+Risiko yang Perlu Diketahui Sejak Awal
+
+Mencari jual rumah cimahi selatan sering kali berarti berhadapan dengan lahan terbatas di antara Bandung dan Padalarang. Harga tanah di koridor ini mengikuti gerbang tol Baros, sehingga unit baru bisa terasa mahal bagi pembeli pertama. Pastikan Anda mengecek status sertifikat hak milik sebelum menandatangani apa pun. Banyak proyek pinggir kota masih dalam proses pemecahan dokumen legal.
+
+Risiko banjir juga meng
+
+[... truncated, full article at https://valleycityview.id/blog/jual-rumah-cimahi-selatan]
 
 ---
 
