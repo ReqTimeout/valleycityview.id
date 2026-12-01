@@ -2,12 +2,17 @@
 title: "Rumah Dijual Di Cimahi Bandung: 6 Panduan Praktis"
 slug: "rumah-dijual-di-cimahi-bandung"
 description: "Panduan rumah dijual di cimahi bandung untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-01
+updated: 2026-12-01
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Dijual Di Cimahi Bandung: 6 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Mencari rumah dijual di cimahi bandung butuh ketelitian. Lahan terbatas membuat harga mengikuti koridor tol Baros. Cek akses jalan raya Cimahi dan dekat Unjani atau RS Dustira sebelum survei lokasi unit baru ini.

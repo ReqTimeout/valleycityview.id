@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-01
-# Articles: 131
-# Sitemap URLs: 148
+# Articles: 132
+# Sitemap URLs: 149
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (131)
+## Articles (132)
 
 ### Jual Rumah Cibeureum Cimahi Selatan: 6 Panduan Praktis
 URL: https://valleycityview.id/blog/jual-rumah-cibeureum-cimahi-selatan
@@ -68,6 +68,57 @@ Mencari jual rumah cibeureum cimahi selatan sering kali membawa calon pembeli ke
 Keterbatasan lahan terbangun di Cimahi membuat beberapa unit baru berdiri sangat dekat dengan tetangga atau fasilitas u
 
 [... truncated, full article at https://valleycityview.id/blog/jual-rumah-cibeureum-cimahi-selatan]
+
+---
+
+### Rumah Dijual Di Cimahi Bandung: 6 Panduan Praktis
+URL: https://valleycityview.id/blog/rumah-dijual-di-cimahi-bandung
+Category: lokasi
+Published: 2026-12-01
+Description: Panduan rumah dijual di cimahi bandung untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+
+
+Body:
+Mencari rumah dijual di cimahi bandung butuh ketelitian. Lahan terbatas membuat harga mengikuti koridor tol Baros. Cek akses jalan raya Cimahi dan dekat Unjani atau RS Dustira sebelum survei lokasi unit baru ini.
+
+Rumah Dijual Di Cimahi Bandung: Yang Perlu Anda Hitung Sebelum Survei
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Cimahi
+
+Cimahi (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kota otonom di antara Bandung dan Padalarang yang lahan terbangunnya terbatas, sehingga harganya mengikuti koridor Bandung-Jakarta (gerbang tol Baros, jalan raya Cimahi). Universitas Jenderal Achmad Yani (Unjani) dan RS Dustira menciptakan pasar sewa serta pembeli rumah pertama di kelurahan-kelurahan pinggir, termasuk sisi yang berbatasan dengan Bandung Barat.
+- Siapa yang biasanya mencari di sini: keluarga muda warga Cimahi yang pindah dari rumah orang tua, pegawai negeri dan karyawan kampus/RS, serta pembeli yang bekerja di Cimahi tapi tak sanggup mengikuti harga tanah kotanya
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Kota otonom ini punya lahan terbangun sangat sedikit. Harga tanah naik cepat karena permintaan dari keluarga muda lokal tinggi. Banyak pegawai negeri pindah dari rumah orang tua ke sini. Pastikan anggaran Anda realistis untuk area pinggir yang berbatasan dengan Bandung Barat.
+
+Jangan hanya melihat brosur pemasaran saja. Kunjungi lokasi saat jam sibuk kerja pagi hari. Perhatikan apakah macet menghambat akses ke gerbang tol Baros. Tanya tetangga sekitar tentang banjir atau keamanan lingkungan malam hari. Ini langkah konkret minggu ini untuk validasi data penjual.
+
+Urutan Pengecekan dari yang Termurah
+
+Mulai dengan cek legalitas sertifikat hak milik. Jangan percaya janji lisan soal izin pembangunan. Minta salinan dokumen ke notaris setempat dulu. Biaya pengecekan awal ini kecil tapi menyelamatkan uang besar nanti. Pastikan nama pemilik sesuai KTP penjual unit tersebut.
+
+Lanjut hitung biaya KPR jika beli tipe 45/72. Booking fee Rp 5.000.000 harus dibayar di muka. Cicilan Rp 3.871.000/bulan terasa berat tanpa dana darurat. Bandingkan dengan gaji bersih bulanan Anda sekarang. Jangan ambil tenor penuh dua puluh tahun jika ragu.
+
+Jebakan Kecil yang Sering Muncul
+
+Banyak calon pembeli tergiur harga murah tanpa mengecek status lahan secara detail. Di koridor Cimahi, batas antara Bandung Barat dan Kota Cimahi sering membingungkan dokumen legalitas. Pastikan sertifikat tanah benar-benar atas nama pe
+
+[... truncated, full article at https://valleycityview.id/blog/rumah-dijual-di-cimahi-bandung]
 
 ---
 
