@@ -2,12 +2,17 @@
 title: "Rumah Di Jual Padalarang Bandung: 7 Panduan Praktis"
 slug: "rumah-di-jual-padalarang-bandung"
 description: "Banyak orang mencari rumah di jual padalarang bandung, namun sering lupa menghitung biaya tersembunyi"
-date: "2026-11-15"
+date: 2026-12-01
+updated: 2026-12-01
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Di Jual Padalarang Bandung: 7 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Banyak orang mencari rumah di jual padalarang bandung, namun sering lupa menghitung biaya tersembunyi. Lokasi strategis tidak menjamin kenyamanan jika Anda mengabaikan detail teknis sebelum membeli unit baru.
