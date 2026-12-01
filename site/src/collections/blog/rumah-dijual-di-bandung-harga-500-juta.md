@@ -2,12 +2,17 @@
 title: "Rumah Dijual Di Bandung Harga 500 Juta: 6 Panduan Praktis"
 slug: "rumah-dijual-di-bandung-harga-500-juta"
 description: "Banyak orang mencari rumah dijual di bandung harga 500 juta, namun data pasar Bandung Barat sering disalahpahami"
-date: "2026-11-15"
+date: 2026-12-01
+updated: 2026-12-01
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Rumah Dijual Di Bandung Harga 500 Juta: 6 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Banyak orang mencari rumah dijual di bandung harga 500 juta, namun data pasar Bandung Barat sering disalahpahami. Posisi Rp 599.000.000 untuk tipe 45/72 di Padalarang justru menawarkan nilai lebih dibanding rata-rata wilayah utara yang masih perbukitan.
