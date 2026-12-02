@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-02
-# Articles: 144
-# Sitemap URLs: 162
+# Articles: 145
+# Sitemap URLs: 163
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (144)
+## Articles (145)
 
 ### Harga Rumah Bandung City Light: 6 Panduan Praktis
 URL: https://valleycityview.id/blog/harga-rumah-bandung-city-light
@@ -219,6 +219,57 @@ Yang Sering Salah Dibaca Pembeli
 Banyak calon pembeli mengira lokasi di pinggir Cimahi Utara otomatis murah. Padahal, harga tanah mengikuti koridor Bandung-Jakarta yang padat. Gerbang tol Baros dan jalan raya utama membuat nilai properti naik drastis. Anda harus mengecek jarak nyata dari pusat ko
 
 [... truncated, full article at https://valleycityview.id/blog/jual-rumah-cimahi-utara]
+
+---
+
+### Rumah Dijual Cimahi Selatan: 8 Panduan Praktis
+URL: https://valleycityview.id/blog/rumah-dijual-cimahi-selatan
+Category: lokasi
+Published: 2026-12-02
+Description: Panduan rumah dijual cimahi selatan untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+
+
+Body:
+Banyak pencari bertanya soal rumah dijual cimahi selatan. Area ini menawarkan opsi menarik bagi keluarga muda yang ingin lepas dari biaya sewa atau tinggal bersama orang tua, namun tetap dekat dengan pusat aktivitas Bandung Barat dan Kota Cimahi.
+
+Rumah Dijual Cimahi Selatan: Sekilas Angka dan Kenyataannya
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Cimahi
+
+Cimahi (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kota otonom di antara Bandung dan Padalarang yang lahan terbangunnya terbatas, sehingga harganya mengikuti koridor Bandung-Jakarta (gerbang tol Baros, jalan raya Cimahi). Universitas Jenderal Achmad Yani (Unjani) dan RS Dustira menciptakan pasar sewa serta pembeli rumah pertama di kelurahan-kelurahan pinggir, termasuk sisi yang berbatasan dengan Bandung Barat.
+- Siapa yang biasanya mencari di sini: keluarga muda warga Cimahi yang pindah dari rumah orang tua, pegawai negeri dan karyawan kampus/RS, serta pembeli yang bekerja di Cimahi tapi tak sanggup mengikuti harga tanah kotanya
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Lahan terbangun di sini terbatas karena posisinya di antara Bandung dan Padalarang. Harga properti mengikuti koridor jalan raya utama serta akses gerbang tol Baros. Keberadaan Unjani dan RS Dustira menciptakan pasar sewa yang stabil di kelurahan pinggir.
+
+Bagi pegawai negeri atau karyawan kampus, memiliki hunian sendiri lebih masuk akal secara finansial jangka panjang. Mereka sering kali kesulitan membeli tanah di pusat kota Cimahi yang mahal. Unit tipe 45/72 di Laksanamekar menjadi solusi realistis dengan harga KPR Rp 599.000.000. Cicilan bulanan sebesar Rp 3.871.000 terasa ringan dibandingkan uang sewa tahunan.
+
+Langkah Praktis yang Bisa Dimulai Minggu Ini
+
+Cek terlebih dahulu kemampuan bayar Anda terhadap angka cicilan tersebut. Pastikan gaji bersih bulanan tidak terbebani lebih dari tiga puluh persen untuk angsuran. Gunakan kalkulator bank untuk simulasi tenor hingga dua puluh tahun.
+
+Kunjungi lokasi sekitar Laksanamekar pada jam sibuk pagi hari. Perhatikan arus lalu lintas menuju tempat kerja atau sekolah anak. Jika perjalanan masih tolerabel, pertimbangkan booking fee Rp 5.000.000 untuk mengunci unit. Jangan tunda jika kondisi keuangan sudah memungkinkan.
+
+Yang Sering Salah Dibaca Pembeli
+
+Banyak calon pemilik salah mengira status tanah di koridor ini. Lahan di sisi selatan Cimahi sering kali masih berstatus sertifikat hak guna bangunan, bukan hak milik penu
+
+[... truncated, full article at https://valleycityview.id/blog/rumah-dijual-cimahi-selatan]
 
 ---
 

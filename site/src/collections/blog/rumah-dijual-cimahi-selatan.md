@@ -2,12 +2,17 @@
 title: "Rumah Dijual Cimahi Selatan: 8 Panduan Praktis"
 slug: "rumah-dijual-cimahi-selatan"
 description: "Panduan rumah dijual cimahi selatan untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-02
+updated: 2026-12-02
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Dijual Cimahi Selatan: 8 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Banyak pencari bertanya soal rumah dijual cimahi selatan. Area ini menawarkan opsi menarik bagi keluarga muda yang ingin lepas dari biaya sewa atau tinggal bersama orang tua, namun tetap dekat dengan pusat aktivitas Bandung Barat dan Kota Cimahi.
