@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-02
-# Articles: 141
-# Sitemap URLs: 159
+# Articles: 142
+# Sitemap URLs: 160
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (141)
+## Articles (142)
 
 ### Harga Rumah Bandung City Light: 6 Panduan Praktis
 URL: https://valleycityview.id/blog/harga-rumah-bandung-city-light
@@ -66,6 +66,57 @@ Biaya dan Risiko yang Sering Terlewat
 Banyak calon pembeli mengabaikan biaya notaris, BPHTB, dan provisi bank saat menghitung anggaran awal. N
 
 [... truncated, full article at https://valleycityview.id/blog/harga-rumah-bandung-city-light]
+
+---
+
+### Jual Beli Rumah Padalarang: 7 Panduan Praktis
+URL: https://valleycityview.id/blog/jual-beli-rumah-padalarang
+Category: lokasi
+Published: 2026-12-02
+Description: Panduan jual beli rumah padalarang untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+
+
+Body:
+Aktivitas jual beli rumah padalarang ramai karena kedekatan dengan stasiun KCIC. Banyak pekerja muda memilih hunian tipe 45/72 di Laksanamekar sebagai langkah awal kepemilikan aset yang terjangkau bagi komuter harian menuju Jakarta atau Bandung.
+
+Jual Beli Rumah Padalarang: Hitungan yang Perlu Dihitung Dulu
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Padalarang
+
+Padalarang (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kecamatan di timur Kabupaten Bandung Barat yang hidup dari dua hal: stasiun KCIC Padalarang (±15 menit dari Laksanamekar, Jakarta-Bandung jadi di bawah satu jam) dan koridor jalan raya Padalarang-Cimahi yang padat pada jam 06.30-08.30. Kawasan industri dan pergudangan di sisi selatan menyerap banyak pekerja muda yang sebelumnya mengontrak.
+- Siapa yang biasanya mencari di sini: pekerja pabrik dan logistik serta pegawai yang komuter ke Bandung/Jakarta dengan KCIC, penghasilan Rp 4-8 juta, pembeli rumah pertama
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Anda perlu mengecek jarak tempuh nyata ke koridor jalan raya Padalarang-Cimahi. Kemacetan terjadi setiap pagi mulai pukul enam tiga puluh hingga delapan tiga puluh. Pastikan rute alternatif tersedia jika Anda bergantung pada transportasi darat.
+
+Unit baru di kawasan ini menarik bagi pekerja industri dan logistik. Harga KPR Rp 599.000.000 menawarkan cicilan Rp 3.871.000 per bulan selama dua puluh tahun. Bandingkan angka tersebut dengan biaya kontrak bulanan yang Anda bayar sekarang.
+
+Langkah Praktis yang Bisa Dimulai Minggu Ini
+
+Kunjungi lokasi saat jam sibuk pagi hari untuk merasakan kepadatan lalu lintas secara langsung. Perhatikan apakah suara dari aktivitas pergudangan masih mengganggu kenyamanan istirahat Anda di dalam rumah. Catat waktu tempuh aktual menuju tempat kerja utama Anda.
+
+Siapkan dana booking fee sebesar Rp 5.000.000 jika unit memenuhi kriteria prioritas Anda. Cek kelayakan kredit melalui bank rekanan developer sebelum menandatangani perjanjian pengikatan jual beli. Jangan tunda proses verifikasi dokumen agar hak atas tanah tetap aman terlindungi.
+
+Sisi yang Jarang Dibahas Brosur
+
+Brosur sering menyembunyikan detail aksesibilitas. Cek jarak tempuh nyata ke Stasiun KCIC Padalarang. Waktu lima belas menit bisa membengkak saat jam sibuk pagi. Koridor jalan raya Padalarang-Cimahi macet parah antara pukul enam tiga puluh sampai delapan tiga puluh. Pastikan rute alternatif tidak memakan waktu lebih dari dua puluh m
+
+[... truncated, full article at https://valleycityview.id/blog/jual-beli-rumah-padalarang]
 
 ---
 
