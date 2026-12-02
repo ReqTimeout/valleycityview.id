@@ -2,12 +2,17 @@
 title: "Harga Rumah Bandung City Light: 6 Panduan Praktis"
 slug: "harga-rumah-bandung-city-light"
 description: "Banyak calon pembeli mencari harga rumah bandung city light untuk membandingkan opsi di Bandung Barat"
-date: "2026-11-15"
+date: 2026-12-02
+updated: 2026-12-02
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Harga Rumah Bandung City Light: 6 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Banyak calon pembeli mencari harga rumah bandung city light untuk membandingkan opsi di Bandung Barat. Data pasar menunjukkan posisi unik unit kami. Kita akan bedah angka sebenarnya tanpa bumbu marketing berlebihan.
