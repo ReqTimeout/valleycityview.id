@@ -2,12 +2,17 @@
 title: "Jual Rumah Cimahi Utara: 5 Panduan Praktis"
 slug: "jual-rumah-cimahi-utara"
 description: "Panduan jual rumah cimahi utara untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-02
+updated: 2026-12-02
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Cimahi Utara: 5 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Mencari jual rumah cimahi utara butuh ketelitian. Area ini terbatas lahan terbangunnya, sehingga harga mengikuti koridor Bandung-Jakarta. Cek akses tol Baros dan jalan raya Cimahi sebelum memutuskan membeli unit baru di sini.
