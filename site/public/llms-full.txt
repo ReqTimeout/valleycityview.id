@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-02
-# Articles: 145
-# Sitemap URLs: 163
+# Articles: 146
+# Sitemap URLs: 165
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (145)
+## Articles (146)
 
 ### Harga Rumah Bandung City Light: 6 Panduan Praktis
 URL: https://valleycityview.id/blog/harga-rumah-bandung-city-light
@@ -117,6 +117,59 @@ Sisi yang Jarang Dibahas Brosur
 Brosur sering menyembunyikan detail aksesibilitas. Cek jarak tempuh nyata ke Stasiun KCIC Padalarang. Waktu lima belas menit bisa membengkak saat jam sibuk pagi. Koridor jalan raya Padalarang-Cimahi macet parah antara pukul enam tiga puluh sampai delapan tiga puluh. Pastikan rute alternatif tidak memakan waktu lebih dari dua puluh m
 
 [... truncated, full article at https://valleycityview.id/blog/jual-beli-rumah-padalarang]
+
+---
+
+### Jual Perumahan Baru Di Padalarang Bandung Barat: 9 Panduan Praktis
+URL: https://valleycityview.id/blog/jual-perumahan-baru-di-padalarang-bandung-barat
+Category: lokasi
+Published: 2026-12-02
+Description: Orang yang mencari jual perumahan baru di padalarang bandung barat sering tergiur harga murah
+
+FAQ:
+
+
+Body:
+Orang yang mencari jual perumahan baru di padalarang bandung barat sering tergiur harga murah. Namun, lokasi menentukan kenyamanan harian Anda. Cek akses jalan sebelum tanda tangan surat pesanan.
+
+Jual Perumahan Baru Di Padalarang Bandung Barat: Hitungan yang Perlu Dihitung Dulu
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Padalarang
+
+Padalarang (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kecamatan di timur Kabupaten Bandung Barat yang hidup dari dua hal: stasiun KCIC Padalarang (±15 menit dari Laksanamekar, Jakarta-Bandung jadi di bawah satu jam) dan koridor jalan raya Padalarang-Cimahi yang padat pada jam 06.30-08.30. Kawasan industri dan pergudangan di sisi selatan menyerap banyak pekerja muda yang sebelumnya mengontrak.
+- Siapa yang biasanya mencari di sini: pekerja pabrik dan logistik serta pegawai yang komuter ke Bandung/Jakarta dengan KCIC, penghasilan Rp 4-8 juta, pembeli rumah pertama
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Padalarang hidup dari dua nadi utama. Stasiun KCIC memangkas waktu komuter ke Jakarta menjadi di bawah satu jam. Koridor jalan raya Padalarang-Cimahi padat pada jam 06.30-08.30. Pekerja muda harus menyesuaikan rutinitas dengan kemacetan ini.
+
+Sisi selatan kawasan menyerap banyak pekerja pabrik dan logistik. Mereka sebelumnya mengontrak rumah sempit di sekitar industri. Hunian tipe 45/72 di Laksanamekar menawarkan ruang lebih lega. Harga masuk akal bagi penghasilan empat juta sampai delapan juta.
+
+Daftar Periksa Sebelum Melangkah
+
+Uji coba rute pagi hari menuju stasiun atau pabrik. Pastikan jarak tempuh tidak melebihi batas toleransi Anda. Tanyakan status banjir langganan di blok depan unit. Air genangan bisa merusak fondasi dalam jangka panjang.
+
+Hitung cicilan KPR Rp 3.871.000/bulan secara manual. Bandingkan dengan sisa gaji setelah biaya makan dan transport. Booking fee Rp 5.000.000 hanya langkah awal. Jangan terburu-buru jika angka bulanan terasa mencekik.
+
+Jebakan Kecil yang Sering Muncul
+
+Banyak pengembang di koridor ini menawarkan harga menarik, tetapi lokasi unit sering kali terjepit di antara jalur truk logistik. Anda harus mengecek jarak fisik dari gerbang cluster ke jalan raya utama. Jika akses keluar-masuk hanya lewat satu gang sempit, potensi macet saat jam sibuk pagi hari sangat tinggi. Pastikan ada alternatif rute jika kendaraan besar menghalangi jalan masuk.
+
+Cek juga status sertifikat tanah secara detail sebelum tanda tangan akta jual be
+
+[... truncated, full article at https://valleycityview.id/blog/jual-perumahan-baru-di-padalarang-bandung-barat]
 
 ---
 

@@ -2,12 +2,17 @@
 title: "Jual Perumahan Baru Di Padalarang Bandung Barat: 9 Panduan Praktis"
 slug: "jual-perumahan-baru-di-padalarang-bandung-barat"
 description: "Orang yang mencari jual perumahan baru di padalarang bandung barat sering tergiur harga murah"
-date: "2026-11-15"
+date: 2026-12-02
+updated: 2026-12-02
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Perumahan Baru Di Padalarang Bandung Barat: 9 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - harga-perumahan-cimahi
+  - harga-perumahan-di-padalarang-bandung-barat
 ---
 
 Orang yang mencari jual perumahan baru di padalarang bandung barat sering tergiur harga murah. Namun, lokasi menentukan kenyamanan harian Anda. Cek akses jalan sebelum tanda tangan surat pesanan.
