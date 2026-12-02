@@ -2,12 +2,17 @@
 title: "Rumah Dijual Cimahi Utara: 5 Panduan Praktis"
 slug: "rumah-dijual-cimahi-utara"
 description: "Ketika mencari rumah dijual cimahi utara, banyak keluarga muda bingung membedakan harga tanah kota dengan biaya hunian baru di per"
-date: "2026-11-15"
+date: 2026-12-02
+updated: 2026-12-02
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Dijual Cimahi Utara: 5 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Ketika mencari rumah dijual cimahi utara, banyak keluarga muda bingung membedakan harga tanah kota dengan biaya hunian baru di perbatasan. Lokasi strategis tidak selalu berarti terjangkau bagi semua orang.
