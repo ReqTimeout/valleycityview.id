@@ -2,12 +2,17 @@
 title: "Jual Rumah Bandung Barat: 7 Panduan Praktis"
 slug: "jual-rumah-bandung-barat"
 description: "Ketika mencari opsi jual rumah bandung barat, banyak pembeli pertama terjebak pada luas lahan tanpa memahami dinamika wilayah"
-date: "2026-11-15"
+date: 2026-12-02
+updated: 2026-12-02
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Bandung Barat: 7 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - harga-perumahan-cimahi
+  - harga-perumahan-di-padalarang-bandung-barat
 ---
 
 Ketika mencari opsi jual rumah bandung barat, banyak pembeli pertama terjebak pada luas lahan tanpa memahami dinamika wilayah. Padalarang bukan sekadar titik di peta, melainkan koridor pertumbuhan yang membedakan harga dari rata-rata kabupaten secara signifikan.
