@@ -31,6 +31,7 @@ const num = (flag, dflt) => {
 const WORKERS = Math.max(1, Math.min(6, num('workers', 3)));
 const LIMIT = num('limit', Infinity);
 const DRY = argv.includes('--dry');
+const COMMIT_EVERY = Math.max(1, num('commit-every', 5)); // commit tiap N gelombang
 
 const log = (m) => { console.log(`[par ${new Date().toISOString().slice(11, 19)}] ${m}`); };
 
@@ -96,6 +97,19 @@ async function main() {
     const m = spawnSync(process.execPath, ['seo/generate.mjs', '--merge-queue'], { cwd: ROOT, stdio: 'pipe', encoding: 'utf8' });
     const mTail = (m.stdout || '').trim().split('\n').slice(-1)[0] || '';
     log(`wave selesai: total ${done}, sukses ${okCount} · ${mTail}`);
+    // Commit berkala: kalau proses terputus, hasil yang sudah jadi tidak hilang.
+    if (done % (COMMIT_EVERY * WORKERS) === 0) {
+      const g0 = spawnSync('sh', ['-c', `
+        cd ${ROOT} &&
+        git add -- site/src/collections/blog seo/queue.json &&
+        if git diff --cached --quiet; then echo 'tak ada perubahan';
+        else
+          git commit -q -m "chore(generate): ${okCount} draf (paralel)" &&
+          (git pull --rebase --autostash -q || true) &&
+          (git push -q origin HEAD:main || (git pull --rebase --autostash -q && git push -q origin HEAD:main))
+        fi`], { stdio: 'pipe', encoding: 'utf8' });
+      log(`commit: ${(g0.stdout || g0.stderr || '').trim().slice(0, 120)}`);
+    }
   }
 
   // Commit + push sekali (worker tidak boleh sentuh git).

@@ -113,6 +113,34 @@ function git(sub, args = [], opts = {}) {
   return String(r || '').trim();
 }
 
+
+/**
+ * Tandai item queue 'pending' → 'draft' bila file .md-nya benar-benar ada di
+ * repo dengan status draft. Idempoten; hanya menyentuh item yang file-nya ada.
+ */
+function mergeQueueFromDisk(queue) {
+  let marked = 0;
+  for (const it of queue.items || []) {
+    if (it.status !== 'pending' || !it.slug) continue;
+    const p = join(BLOG_DIR, `${it.slug}.md`);
+    if (!existsSync(p)) continue;
+    try {
+      const raw = readFileSync(p, 'utf8');
+      if (!/\nstatus:\s*draft\s*\n/.test(`\n${raw}`)) continue;
+      it.status = 'draft';
+      it.notes = (it.notes || '').replace(/\s*\|\s*generated[^\n]*/g, '').trim();
+      it.notes = (it.notes ? it.notes + ' | ' : '') + `generated ${new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Jakarta', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date())}`;
+      it.generatedAt = it.generatedAt || new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Jakarta', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+      marked++;
+    } catch { /* file rusak = biarkan pending */ }
+  }
+  if (marked) {
+    console.log(`  ✓ rekonsiliasi queue: ${marked} item pending → draft (file .md ada di repo)`);
+    writeFileSync(QUEUE_PATH, JSON.stringify(queue, null, 2) + '\n');
+  }
+  return marked;
+}
+
 function pickDrafts(queue, count, slug) {
   const now = Date.now();
   const drafts = queue.items.filter((i) => {
@@ -332,6 +360,12 @@ async function main() {
   }
 
   const queue = JSON.parse(readFileSync(QUEUE_PATH, 'utf8'));
+  // REKONSILIASI QUEUE <-> FILE: draft bisa dibuat di luar container (mis.
+  // generate lokal di Mac, lalu di-commit & push). File .md di repo = bukti
+  // artikel sudah ada; queue di volume masih 'pending' → artikel tak pernah
+  // dipublish (butuh status 'draft'). Before: generate harus jalan DI DALAM
+  // container. Sekarang: publish yang menyelaraskan sendiri.
+  mergeQueueFromDisk(queue);
   const targets = pickDrafts(queue, opts.count, opts.slug);
   if (!targets.length) {
     console.log('Tidak ada draft siap publish.');
