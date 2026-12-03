@@ -2,12 +2,17 @@
 title: "Jual Rumah Daerah Cimahi Bandung Barat: 8 Panduan Praktis"
 slug: "jual-rumah-daerah-cimahi-bandung-barat"
 description: "Panduan jual rumah daerah cimahi bandung barat untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingk..."
-date: "2026-11-15"
+date: 2026-12-03
+updated: 2026-12-03
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Daerah Cimahi Bandung Barat: 8 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - harga-perumahan-cimahi
+  - harga-perumahan-di-padalarang-bandung-barat
 ---
 
 Mencari jual rumah daerah cimahi bandung barat? Cek lokasi Laksanamekar, Padalarang. Area ini menawarkan akses tol Baros dan dekat Unjani. Cocok untuk keluarga muda dengan gaji angka pada tabel di atas-10 juta yang butuh hunian terjangkau namun strategis di perbatasan kota.
