@@ -877,6 +877,11 @@ async function main() {
           await new Promise((r) => setTimeout(r, 5000));
         }
       }
+      if (raw && process.env.SEO_DUMP_RAW) {
+        const { writeFileSync: wfs } = await import('node:fs');
+        wfs(`/tmp/raw-${slug}.md`, raw);
+        console.log('  raw dump -> /tmp/raw-' + slug + '.md (' + raw.length + ' chars)');
+      }
       if (!raw) {
         console.log(`  FINAL FAIL — ${errMsg ? errMsg.message : 'tidak ada output'} — keep pending`);
         fail++;
@@ -895,13 +900,10 @@ async function main() {
     // dari body seperti versi lama.
     let llmBody = parseOutput(raw);
     const faq = faqPairs || extractFaqFromBody(llmBody);
-    // Jalur single: LLM menulis section FAQ sendiri (prompt meminta), lalu
-    // assembleMdx MENAMBAHKAN FAQ resmi dari pasangan yang diekstrak -> hasil
-    // DUPLIKAT ("## FAQ" dua kali, 10 pasang tanya-jawab). Buang section FAQ
-    // dari body; satu-satunya FAQ di artikel = yang dirakit assembleMdx.
-    if (!faqPairs && faq.length) llmBody = stripFaqSection(llmBody);
     // A6: FAQ < 5 atau terindikasi hasil-pad = LLM tidak patuh. Dulu blok ini men-pad
     // dengan pertanyaan generik — sekarang artikel ditolak supaya korpus tetap bersih.
+    // PENTING: paddedFaqInfo harus diperiksa SEBELUM stripFaqSection — kalau tidak,
+    // section FAQ sudah tidak ada di body dan semua artikel single-mode ditolak.
     if (faq.length < 5) {
       console.log(`  REJECT: FAQ hanya ${faq.length}/5 — tanpa pad generik`);
       fail++;
@@ -915,6 +917,11 @@ async function main() {
         continue;
       }
     }
+    // Jalur single: LLM menulis section FAQ sendiri (prompt meminta), lalu
+    // assembleMdx MENAMBAHKAN FAQ resmi dari pasangan yang diekstrak -> hasil
+    // DUPLIKAT ("## FAQ" dua kali, 10 pasang tanya-jawab). Buang section FAQ
+    // dari body; satu-satunya FAQ di artikel = yang dirakit assembleMdx.
+    if (!faqPairs && faq.length) llmBody = stripFaqSection(llmBody);
     const meta = deriveMeta({ keyword: t.keyword, llmBody, category: t.category || 'Lainnya' });
     if (opts.refresh && origDate) {
       // Refresh = ganti ISI, bukan identitas halaman. deriveMeta men-slug-kan

@@ -134,14 +134,6 @@ async function main() {
     // Tulis ulang queue (merge) tiap gelombang: kalau container mati di tengah,
     // artikel yang SUDAH jadi tidak jadi "hantu" (file ada, status pending).
     log(`wave selesai: total ${done}, sukses ${okCount}`);
-    // Sisa target yang gagal (dan belum dicoba 2x) → pass berikutnya.
-    // Target yang gagal TIDAK hilang: slug-nya tetap di queue (pending) dan
-    // akan dicoba lagi di pass 2.
-    if (pass < MAX_PASS) {
-      const retry = [...LEDGER.failed].filter((slug) => !LEDGER.done.has(slug));
-      slugs = retry;
-      if (slugs.length) log(`pass ${pass} selesai · ${slugs.length} slug dicoba lagi di pass berikutnya`);
-    }
     // Commit berkala: kalau proses terputus, hasil yang sudah jadi tidak hilang.
     if (done % (COMMIT_EVERY * WORKERS) === 0) {
       // PENTING: commit HANYA file .md. seo/queue.json TIDAK boleh di-commit
@@ -161,7 +153,14 @@ async function main() {
       log(`commit: ${(g0.stdout || g0.stderr || '').trim().slice(0, 120)}`);
     }
   }
-
+  // Pass berikutnya HANYA mengulang yang GAGAL — dijalankan setelah while
+  // selesai (INI yang benar; sebelumnya blok ini nyasar di dalam while sampai
+  // target yang belum dicoba ikut terbuang).
+  if (pass < MAX_PASS) {
+    const retry = [...LEDGER.failed].filter((slug) => !LEDGER.done.has(slug));
+    if (retry.length) log(`pass ${pass} selesai · ${retry.length} slug dicoba lagi di pass berikutnya`);
+    slugs = retry;
+  }
   }
   log(`semua pass selesai: ${done} percobaan, ${okCount} sukses, ${LEDGER.failed.size} masih gagal`);
   // Commit + push sekali (worker tidak boleh sentuh git). TIDAK ada merge-queue
