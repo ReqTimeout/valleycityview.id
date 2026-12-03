@@ -2,12 +2,17 @@
 title: "Rumah Dijual Dekat Unjani: 6 Panduan Praktis"
 slug: "rumah-dijual-dekat-unjani"
 description: "Saat mencari rumah dijual dekat unjani, banyak keluarga muda Cimahi bingung memilih unit baru"
-date: "2026-11-15"
+date: 2026-12-03
+updated: 2026-12-03
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Dijual Dekat Unjani: 6 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Saat mencari rumah dijual dekat unjani, banyak keluarga muda Cimahi bingung memilih unit baru. Lokasi ini menawarkan akses cepat ke kampus dan RS Dustira. Namun, lahan terbangun di sini sangat terbatas.

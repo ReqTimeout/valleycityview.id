@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-03
-# Articles: 152
-# Sitemap URLs: 171
+# Articles: 153
+# Sitemap URLs: 172
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (152)
+## Articles (153)
 
 ### Jual Beli Rumah Cimahi: 6 Panduan Praktis
 URL: https://valleycityview.id/blog/jual-beli-rumah-cimahi
@@ -264,6 +264,59 @@ Biaya dan Risiko yang Sering Terlewat
 Membeli unit baru di koridor ini menu
 
 [... truncated, full article at https://valleycityview.id/blog/jual-rumah-di-padalarang]
+
+---
+
+### Rumah Dijual Dekat Unjani: 6 Panduan Praktis
+URL: https://valleycityview.id/blog/rumah-dijual-dekat-unjani
+Category: lokasi
+Published: 2026-12-03
+Description: Saat mencari rumah dijual dekat unjani, banyak keluarga muda Cimahi bingung memilih unit baru
+
+FAQ:
+
+
+Body:
+Saat mencari rumah dijual dekat unjani, banyak keluarga muda Cimahi bingung memilih unit baru. Lokasi ini menawarkan akses cepat ke kampus dan RS Dustira. Namun, lahan terbangun di sini sangat terbatas.
+
+Rumah Dijual Dekat Unjani: Titik Awal yang Jujur
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Cimahi
+
+Cimahi (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kota otonom di antara Bandung dan Padalarang yang lahan terbangunnya terbatas, sehingga harganya mengikuti koridor Bandung-Jakarta (gerbang tol Baros, jalan raya Cimahi). Universitas Jenderal Achmad Yani (Unjani) dan RS Dustira menciptakan pasar sewa serta pembeli rumah pertama di kelurahan-kelurahan pinggir, termasuk sisi yang berbatasan dengan Bandung Barat.
+- Siapa yang biasanya mencari di sini: keluarga muda warga Cimahi yang pindah dari rumah orang tua, pegawai negeri dan karyawan kampus/RS, serta pembeli yang bekerja di Cimahi tapi tak sanggup mengikuti harga tanah kotanya
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Kota Cimahi terjepit antara Bandung dan Padalarang. Harga tanahnya mengikuti koridor tol Baros. Banyak pegawai negeri atau karyawan kampus kesulitan beli di pusat kota. Sisi pinggir berbatasan dengan Bandung Barat jadi alternatif masuk akal.
+
+Pasar sewa di area ini cukup hidup. Pembeli pertama sering pindah dari rumah orang tua. Mereka butuh hunian layak tanpa harga tanah kotanya. Tipe 45/72 di Laksanamekar menjawab kebutuhan tersebut secara spesifik.
+
+Daftar Periksa Sebelum Melangkah
+
+Cek jarak tempuh nyata menuju gerbang tol Baros. Pastikan jalan raya Cimahi tidak macet parah saat pagi. Tanyakan status legalitas tanah pada penjual unit baru. Jangan hanya percaya brosur marketing saja.
+
+Hitung ulang cicilan bulanan Anda secara mandiri. Booking fee Rp 5.000.000 adalah langkah awal yang wajar. Cicilan Rp 3.871.000/bulan harus sesuai gaji bersih. Kunjungi lokasi minggu ini untuk rasakan suasana aslinya.
+
+Yang Sering Salah Dibaca Pembeli
+
+Banyak calon pembeli mengira lokasi di pinggir kota otomatis murah. Padahal, koridor menuju gerbang tol Baros punya dinamika harga sendiri. Jarak fisik ke kampus sering disalahartikan sebagai aksesibilitas harian. Anda perlu mengecek waktu tempuh nyata saat jam sibuk pagi dan sore.
+
+Pasar sewa yang hidup karena Unjani dan RS Dustira juga memengaruhi nilai jual kembali. Unit baru di sisi berbatasan Bandung Barat menawarkan ruang lebih lega. Namun, biaya infrastruktur lokal bisa berbeda d
+
+[... truncated, full article at https://valleycityview.id/blog/rumah-dijual-dekat-unjani]
 
 ---
 
