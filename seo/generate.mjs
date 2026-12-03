@@ -746,7 +746,7 @@ async function main() {
       ? user
       : user +
         '\n\n## Bagian WAJIB (mode satu panggilan)\n' +
-        '1) Panjang total artikel 900-1200 kata (di luar bagian FAQ).\n' +
+        '1) Panjang total artikel 700-850 kata (di luar bagian FAQ).\n' +
         '2) Tepat 4 section "## Judul" (H2 pertama memuat keyword fokus) + 1 section "## FAQ" di akhir.\n' +
         '3) Tutup dengan tepat 5 pasang tanya-jawab. Format tiap pasang (pada baris kosong di antaranya):\n' +
         '**Pertanyaan pertama yang benar-benar ditanyakan pembaca?**\n\nJawaban 1 (2-3 kalimat, angka hanya dari daftar rekaman).\n\n' +
@@ -841,7 +841,7 @@ async function main() {
       }
     } else {
       try {
-        raw = await callLLM({ system: SYSTEM_SINGLE, user: userSingle, label: 'single', maxTokens: 14000 });
+        raw = await callLLM({ system: SYSTEM_SINGLE, user: userSingle, label: 'single', maxTokens: 9000 });
       } catch (e) {
         console.log(`  FINAL FAIL — ${e.message} — keep pending`);
         fail++;
