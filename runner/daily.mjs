@@ -334,7 +334,7 @@ async function main() {
           title: `Peluang naik ke posisi 1 (${peluang.length})`,
           items: peluang.map((q) => ({
             label: `"${q.query}"`,
-            status: q.clicks > 0 ? 'warn' : 'info',
+            status: 'info',
             detail: `posisi ${q.position} · ${q.impressions} tayang · ${q.clicks} klik · ${String(q.page || '').replace('https://valleycityview.id', '')}`,
           })),
           note: 'Sudah tampil di Google, tinggal dorong: judul/meta sharper, isi ditambah, dan internal link ke artikel ini.',
