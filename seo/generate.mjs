@@ -201,7 +201,62 @@ function qwenModel() {
 }
 
 function tokenRouterModel() {
-  return process.env.TOKENROUTER_MODEL || 'deepseek/deepseek-v4.1-flash-1017-free';
+  return process.env.OPENROUTER_MODEL || process.env.TOKENROUTER_MODEL || 'deepseek/deepseek-v4.1-flash-1017-free';
+}
+
+/**
+ * Provider OpenAI-compatible generik: OpenRouter (https://openrouter.ai/api/v1)
+ * ATAU TokenRouter (https://api.tokenrouter.com/v1) — keduanya format identik
+ * ({model, messages, max_tokens} + Bearer). Yang dipakai ditentukan env yang terpasang.
+ * Model: DeepSeek gratis (":free"/"-free").
+ *
+ * CATATAN: model reasoning memakai reasoning_tokens (1000-2500 token) →
+ * max_tokens kecil = output terpotong (finish_reason 'length'). Karena itu
+ * max_tokens minimal 8000, dan mode single (1 artikel = 1 panggilan) pakai
+ * 14000 supaya 900+ kata muat.
+ */
+async function runOpenAICompatible({ model, system, user, max_tokens = 14000, timeout = 300_000 }) {
+  const base = (
+    process.env.OPENROUTER_BASE_URL ||
+    process.env.TOKENROUTER_BASE_URL ||
+    'https://api.tokenrouter.com/v1'
+  ).replace(/\/+$/, '');
+  const key = process.env.OPENROUTER_API_KEY || process.env.TOKENROUTER_API_KEY;
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), timeout);
+  try {
+    const res = await fetch(`${base}/chat/completions`, {
+      method: 'POST',
+      signal: ctrl.signal,
+      headers: {
+        Authorization: `Bearer ${key}`,
+        'Content-Type': 'application/json',
+        ...(process.env.OPENROUTER_HTTP_REFERER ? { 'HTTP-Referer': process.env.OPENROUTER_HTTP_REFERER } : {}),
+        ...(process.env.OPENROUTER_APP_TITLE ? { 'X-Title': process.env.OPENROUTER_APP_TITLE } : {}),
+      },
+      body: JSON.stringify({
+        model,
+        messages: [
+          { role: 'system', content: system },
+          { role: 'user', content: user },
+        ],
+        temperature: 0.7,
+        max_tokens: Math.max(max_tokens, 8000),
+      }),
+    });
+    if (!res.ok) throw new Error(`openai-compatible ${res.status}: ${(await res.text()).slice(0, 150)}`);
+    const j = await res.json();
+    const choice = j.choices?.[0];
+    if (choice?.finish_reason === 'length') {
+      throw new Error('output TERPOTONG (max_tokens habis) — naikkan max_tokens');
+    }
+    // reasoning_content diabaikan (itu proses berpikir, bukan artikel).
+    const text = (choice?.message?.content || '').trim();
+    if (!text) throw new Error('empty response');
+    return text;
+  } finally {
+    clearTimeout(t);
+  }
 }
 
 /**
@@ -212,8 +267,9 @@ function tokenRouterModel() {
 async function callLLM({ system, user, label, maxTokens = 3000 }) {
   const chain = [];
   // PRIMARY: TokenRouter (DeepSeek gratis, OpenAI-compatible).
-  if (process.env.TOKENROUTER_API_KEY && !process.env.SEO_CLI_ONLY) {
-    chain.push([`tokenrouter/${tokenRouterModel()}`, () => runTokenRouter({ model: tokenRouterModel(), system, user, max_tokens: maxTokens })]);
+  if ((process.env.OPENROUTER_API_KEY || process.env.TOKENROUTER_API_KEY) && !process.env.SEO_CLI_ONLY) {
+    const label = process.env.OPENROUTER_API_KEY ? 'openrouter' : 'tokenrouter';
+    chain.push([`${label}/${tokenRouterModel()}`, () => runOpenAICompatible({ model: tokenRouterModel(), system, user, max_tokens: maxTokens })]);
   }
   if (process.env.QWEN_API_KEY && !process.env.SEO_CLI_ONLY) {
     chain.push([`qwen/${qwenModel()}`, () => runQwen({ model: qwenModel(), system, user, max_tokens: maxTokens })]);
@@ -484,9 +540,13 @@ function keywordGate() {
 
 function parseArgs() {
   const args = process.argv.slice(2);
-  // Mode template (split kecil) = DEFAULT sejak modul article-template.mjs.
-  // --single = path lama satu prompt besar, hanya untuk perbandingan/debug.
-  const opts = { count: 1, dry: false, keyword: null, slug: null, ignoreGate: false, list: 0, deferQueue: false, mergeQueue: false, split: true };
+  // DEFAULT sejak 3 Des 2026: SATU panggilan LLM per artikel (mode single).
+  // Alasan: mode split = 3 panggilan (partA/partB/faq) → 150-270 detik per
+  // artikel dan sering gagal gerbang (model free terlalu pendek). Satu
+  // panggilan 60-90 detik + gerbang yang sama (FAQ 5, validasi, keunikan)
+  // jauh lebih cepat. Mode split tetap ada: --split (untuk model yang tak
+  // sanggup satu tugas panjang).
+  const opts = { count: 1, dry: false, keyword: null, slug: null, ignoreGate: false, list: 0, deferQueue: false, mergeQueue: false, split: false };
   for (const a of args) {
     if (a.startsWith('--count=')) opts.count = parseInt(a.slice(8));
     else if (a === '--dry') opts.dry = true;
@@ -499,7 +559,7 @@ function parseArgs() {
     else if (a.startsWith('--list=')) opts.list = parseInt(a.slice(7));
     else if (a === '--defer-queue') opts.deferQueue = true;
     else if (a === '--merge-queue') opts.mergeQueue = true;
-    else if (a === '--single') opts.split = false;
+    else if (a === '--split') opts.split = true;
   }
   return opts;
 }
@@ -677,8 +737,44 @@ async function main() {
       localAnchor: t.local_anchor || null,
       localBuyer: t.local_buyer || null,
     });
-    console.log(`  user prompt len: ${user.length}`);
-    if (process.env.SEO_DEBUG) writeFileSync('/tmp/seo-user.txt', user);
+    // Mode single (default 3 Des 2026): 1 panggilan = 1 artikel. Prompt
+    // single dari prompts.ts TIDAK menyuruh model menulis section FAQ, padahal
+    // gerbang wajib 5 pasang Q&A (extractFaqFromBody) -> artikel ditolak semua.
+    // Jadi di sini ditambahkan blok FAQ + aturan keunikan (tidak boleh seragam,
+    // tidak boleh mengulang artikel lain) supaya isi tetap orisinal.
+    const userSingle = opts.split
+      ? user
+      : user +
+        '\n\n## Bagian WAJIB (mode satu panggilan)\n' +
+        '1) Panjang total artikel 900-1200 kata (di luar bagian FAQ).\n' +
+        '2) Tepat 4 section "## Judul" (H2 pertama memuat keyword fokus) + 1 section "## FAQ" di akhir.\n' +
+        '3) Tutup dengan tepat 5 pasang tanya-jawab. Format tiap pasang (pada baris kosong di antaranya):\n' +
+        '**Pertanyaan pertama yang benar-benar ditanyakan pembaca?**\n\nJawaban 1 (2-3 kalimat, angka hanya dari daftar rekaman).\n\n' +
+        '**Pertanyaan kedua?**\n\nJawaban 2.\n\n' +
+        '**Pertanyaan ketiga?**\n\nJawaban 3.\n\n' +
+        '**Pertanyaan keempat?**\n\nJawaban 4.\n\n' +
+        '**Pertanya kelima?**\n\nJawaban 5.\n' +
+        '4) JANGAN menulis link markdown ke artikel lain (tidak ada [](...)) — link disuntik sistem.\n' +
+        '   Tulis HANYA satu link eksternal ke sumber resmi (bps.go.id/ojk.go.id/dan sejenisnya) bila memang mendukung klaim.\n' +
+        '5) Jangan memakai heading "Kesimpulan" atau "Penutup".\n' +
+        '6) Unik: kalimat pembuka, sudut pandang, dan contoh lokal HARUS beda dari artikel mana pun.\n' +
+        '   Jangan pakai kalimat pembuka generik yang sama; tulis untuk pembaca yang belum baca artikel lain.\n';
+    // Mode single: SYSTEM_PROMPT asli menyuruh model menulis 3 link internal
+    // (2 ke slug artikel terkait) — padahal assembleMdx menyuntik link itu
+    // sendiri, dan slug yang dikarang LLM = broken link = artikel ditolak.
+    // Jadi di mode single aturan link internal dibuang dari system prompt;
+    // link eksternal ke sumber resmi tetap diminta (kredibilitas/E-E-A-T).
+    const SYSTEM_SINGLE = SYSTEM_PROMPT
+      .replace(
+        '- TEPAT 3 link internal: 1 ke halaman simulasi KPR (/simulasi-kpr/), 2 ke slug artikel terkait yang diberikan.',
+        '- JANGAN menulis link internal: sistem menyuntik /simulasi-kpr/ dan 2 artikel terkait otomatis. Tulis HANYA 1 link eksternal ke sumber resmi yang mendukung klaim di paragraf itu.'
+      )
+      .replace(
+        '- TEPAT 1 link eksternal ke sumber resmi Indonesia (bps.go.id, ojk.go.id, pupr.go.id, bi.go.id, atau situs pemerintah kota) yang benar-benar mendukung klaim di paragraf itu.',
+        '- TEPAT 1 link eksternal ke sumber resmi Indonesia (bps.go.id, ojk.go.id, pupr.go.id, bi.go.id, atau situs pemerintah kota) yang benar-benar mendukung klaim di paragraf itu. URL-nya harus benar-benar ada.'
+      );
+    console.log(`  user prompt len: ${userSingle.length}`);
+    if (process.env.SEO_DEBUG) writeFileSync('/tmp/seo-user.txt', userSingle);
 
     // ── LLM panggilan ──────────────────────────────────────────────────────
     // Mode template (default): struktur dipegang lib/article-template.mjs —
@@ -745,7 +841,7 @@ async function main() {
       }
     } else {
       try {
-        raw = await callLLM({ system: SYSTEM_PROMPT, user, label: 'single', maxTokens: 6000 });
+        raw = await callLLM({ system: SYSTEM_SINGLE, user: userSingle, label: 'single', maxTokens: 14000 });
       } catch (e) {
         console.log(`  FINAL FAIL — ${e.message} — keep pending`);
         fail++;
