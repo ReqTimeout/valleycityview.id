@@ -85,7 +85,7 @@ function faqFromBody(body) {
   // Tanpa flag 'm': kalau 'm' aktif, lookahead \s*$ cocok di AKHIR BARIS
   // mana pun -> blok FAQ terpotong setelah baris pertama (hasil: FAQ kosong
   // untuk hampir semua artikel).
-  const m = body.match(/(?:^|\n)##\s*(?:FAQ|Pertanyaan[^\n]*)\s*\n([\s\S]*?)(?=\n## |$)/);
+  const m = body.match(/(?:^|\n)##\s*(?:FAQ|Pertanyaan)[^\n]*\s*\n([\s\S]*?)(?=\n## |$)/);
   if (!m) return [];
   const items = [];
   const re = /\*\*([^*]+\?)[*]+\s*\n+([\s\S]*?)(?=\n\s*\*\*[^*]+\?|\s*$)/g;

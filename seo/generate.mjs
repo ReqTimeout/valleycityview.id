@@ -287,7 +287,10 @@ async function callLLM({ system, user, label, maxTokens = 3000 }) {
       return false;
     }
   })();
-  if (hasCli && !process.env.SEO_CLI_ONLY) {
+  // Fallback CLI hanya kalau DIJALANKANNYA (default: matikan). TokenRouter =
+  // primary; CLI free butuh 113+ detik/part lalu timeout — boros dan sering
+  // menggagalkan batch. Set SEO_CLI_FALLBACK=1 bila perlu.
+  if (hasCli && !process.env.SEO_CLI_ONLY && process.env.SEO_CLI_FALLBACK === '1') {
     for (let i = 0; i < 2; i++) {
       const m = nextModel();
       chain.push([m, () => runOpencode({ model: m, prompt: `${system}\n\n${user}` })]);
@@ -421,7 +424,7 @@ function duplicateDraftInfo(mdx, selfSlug) {
 
 // A6: FAQ harus ada dan pertanyaannya tidak kembar. Section hilang / dobel = hasil-pad.
 function paddedFaqInfo(body) {
-  const m = body.match(/##\s*(?:FAQ|Pertanyaan[^\n]*)\s*\n([\S\s]*?)(?=\n## |\n*$)/i);
+  const m = body.match(/##\s*(?:FAQ|Pertanyaan)[^\n]*\s*\n([\S\s]*?)(?=\n## |\n*$)/i);
   if (!m) return 'section FAQ tidak ada';
   const qs = [...m[1].matchAll(/\*\*([^*\n]+\?)\*\*/g)].map((x) => cleanProse(x[1])).filter(Boolean);
   if (qs.length >= 2 && new Set(qs).size !== qs.length) return 'pertanyaan FAQ duplikat';
@@ -461,7 +464,7 @@ function extractFaqFromBody(body) {
   //   A) YAML-like: "- q: \"...\" a: \"...\""
   //   B) Bold paragraphs: "**Question?**\n\nAnswer paragraph.\n\n"
   //   C) Numbered list: "1. Q? A."
-  const m = body.match(/##\s*(?:FAQ|Pertanyaan[^\n]*)\s*\n([\s\S]*?)(?=\n## |\n> |\n*\[CTA|\n*$)/i);
+  const m = body.match(/##\s*(?:FAQ|Pertanyaan)[^\n]*\s*\n([\s\S]*?)(?=\n## |\n> |\n*\[CTA|\n*$)/i);
   if (!m) return [];
   const block = m[1];
   const faqs = [];

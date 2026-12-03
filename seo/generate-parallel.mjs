@@ -35,6 +35,17 @@ const COMMIT_EVERY = Math.max(1, num('commit-every', 5)); // commit tiap N gelom
 
 const log = (m) => { console.log(`[par ${new Date().toISOString().slice(11, 19)}] ${m}`); };
 
+// Ledger lokal (TIDAK di-commit): daftar slug yang sudah dicoba. Kalau proses
+// mati/restart, jangan ulang slug yang sama. File .md yang sudah ada juga
+// otomatis dilewati (lihat targets()).
+const LEDGER = join(ROOT, '.generate-ledger.json');
+function loadLedger() {
+  try { return new Set(JSON.parse(readFileSync(LEDGER, 'utf8')).done || []); } catch { return new Set(); }
+}
+function saveLedger(set) {
+  try { writeFileSync(LEDGER, JSON.stringify({ done: [...set] }, null, 1) + '\n'); } catch {}
+}
+
 function readQueue() {
   try { return JSON.parse(readFileSync(QUEUE_PATH, 'utf8')); } catch { return { items: [] }; }
 }
@@ -45,11 +56,13 @@ function writeQueue(q) {
 }
 
 // Target: item pending yang file .md-nya belum ada (butuh ditulis dari nol).
+let LEDGER_DONE = loadLedger();
 function targets() {
   const q = readQueue();
   return (q.items || [])
     .filter((i) => i.status === 'pending')
     .filter((i) => !existsSync(join(BLOG_DIR, `${i.slug}.md`)))
+    .filter((i) => !LEDGER_DONE.has(i.slug))
     .map((i) => i.slug);
 }
 
@@ -89,41 +102,47 @@ async function main() {
     const results = await Promise.all(wave.map((s) => runWorker(s)));
     for (const r of results) {
       done++;
+      LEDGER_DONE.add(r.slug);
+      saveLedger(LEDGER_DONE);
       if (r.ok) okCount++;
-      log(`${r.ok ? 'OK  ' : 'GAGAL'} ${r.slug} (${r.secs || '?'}s) ${r.note}`);
+      log(`${r.ok ? 'OK  ' : 'GAGAL'} ${r.slug} (${r.secs || '?'}s) ${r.note}${r.err ? ' | ERR: ' + r.err.slice(0, 160) : ''}`);
     }
     // Tulis ulang queue (merge) tiap gelombang: kalau container mati di tengah,
     // artikel yang SUDAH jadi tidak jadi "hantu" (file ada, status pending).
-    const m = spawnSync(process.execPath, ['seo/generate.mjs', '--merge-queue'], { cwd: ROOT, stdio: 'pipe', encoding: 'utf8' });
-    const mTail = (m.stdout || '').trim().split('\n').slice(-1)[0] || '';
-    log(`wave selesai: total ${done}, sukses ${okCount} · ${mTail}`);
+    log(`wave selesai: total ${done}, sukses ${okCount}`);
     // Commit berkala: kalau proses terputus, hasil yang sudah jadi tidak hilang.
     if (done % (COMMIT_EVERY * WORKERS) === 0) {
+      // PENTING: commit HANYA file .md. seo/queue.json TIDAK boleh di-commit
+      // dari sini — file itu milik publish container (volume), dan rebase
+      // bentrok sempat menulis conflict marker ke dalam JSON-nya → seluruh
+      // worker berikutnya gagal (JSON parse error). Kalau rebase bentrok:
+      // ABORT (jangan sisakan marker), lalu coba lagi.
       const g0 = spawnSync('sh', ['-c', `
         cd ${ROOT} &&
-        git add -- site/src/collections/blog seo/queue.json &&
+        git add -- site/src/collections/blog &&
         if git diff --cached --quiet; then echo 'tak ada perubahan';
         else
           git commit -q -m "chore(generate): ${okCount} draf (paralel)" &&
-          (git pull --rebase --autostash -q || true) &&
-          (git push -q origin HEAD:main || (git pull --rebase --autostash -q && git push -q origin HEAD:main))
+          (git pull --rebase --autostash -q || (git rebase --abort -q || true; git pull --rebase --autostash -q || true)) &&
+          (git push -q origin HEAD:main || (git pull --rebase --autostash -q || (git rebase --abort -q || true)) && git push -q origin HEAD:main)
         fi`], { stdio: 'pipe', encoding: 'utf8' });
       log(`commit: ${(g0.stdout || g0.stderr || '').trim().slice(0, 120)}`);
     }
   }
 
-  // Commit + push sekali (worker tidak boleh sentuh git).
-  log('merge-queue final + commit/push');
-  const c = spawnSync(process.execPath, ['seo/generate.mjs', '--merge-queue'], { cwd: ROOT, stdio: 'pipe', encoding: 'utf8' });
-  log((c.stdout || '').trim().split('\n').slice(-1)[0] || '');
+  // Commit + push sekali (worker tidak boleh sentuh git). TIDAK ada merge-queue
+  // di sini: status antrean milik publish container (volume). Yang perlu sinkron
+  // cuma FILE .md — publish-git.mergeQueueFromDisk() menandainya 'draft' saat
+  // publish, jadi artikel lokal tetap ikut tayang sesuai jadwal.
+  log('commit/push final');
   const g = spawnSync('sh', ['-c', `
     cd ${ROOT} &&
-    git add -- site/src/collections/blog seo/queue.json &&
+    git add -- site/src/collections/blog &&
     if git diff --cached --quiet; then echo 'tidak ada perubahan (tak ada draft baru)';
     else
       git commit -q -m "chore(generate): draft paralel (${okCount} artikel)" &&
-      (git pull --rebase --autostash -q || true) &&
-      (git push -q origin HEAD:main || (git pull --rebase --autostash -q && git push -q origin HEAD:main))
+      (git pull --rebase --autostash -q || (git rebase --abort -q || true; git pull --rebase --autostash -q || true)) &&
+      (git push -q origin HEAD:main || (git pull --rebase --autostash -q || (git rebase --abort -q || true)) && git push -q origin HEAD:main)
     fi`], { stdio: 'pipe', encoding: 'utf8' });
   log((g.stdout || '').trim() || (g.stderr || '').trim().slice(0, 200));
   log(`selesai: ${done} diproses, ${okCount} sukses`);

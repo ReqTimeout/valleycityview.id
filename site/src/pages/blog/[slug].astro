@@ -57,7 +57,7 @@ const readMinutes = Math.max(3, Math.round(words / 200));
 */
 const faqPairs = (() => {
   const body = post.body ?? '';
-  const block = body.match(/^##\s*(?:FAQ|Pertanyaan[^\n]*)\s*$([\s\S]*?)(?=^##\s|\Z)/m);
+  const block = body.match(/^##\s*(?:FAQ|Pertanyaan)[^\n]*\s*$([\s\S]*?)(?=^##\s|\Z)/m);
   if (!block) return [];
   const section = block[1] ?? '';
   const out: { q: string; a: string }[] = [];
