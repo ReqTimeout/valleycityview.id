@@ -200,51 +200,8 @@ function qwenModel() {
   return process.env.QWEN_MODEL || 'qwen-plus';
 }
 
-// ===== MiniMax (Anthropic-compatible) =====
-// Cadangan utama setelah Qwen. Qwen key pernah mati (401 invalid) pada Des
-// 2026 → chain jatuh ke opencode CLI yang TIDAK ADA di image runner → spawn
-// ENOENT meledak sebagai unhandled 'error' event dan seluruh batch gagal.
-// MiniMax aktif jadi jaring pengaman: key dari env MINIMAX_API_KEY, endpoint
-// WAJIB /anthropic/v1 (tanpa /v1 → 404 page not found).
-async function runMiniMax({ model, system, user, max_tokens = 3000, timeout = 180_000 }) {
-  const key = process.env.MINIMAX_API_KEY;
-  const base = (process.env.MINIMAX_BASE_URL || 'https://api.minimax.io/anthropic').replace(/\/+$/, '');
-  const ctrl = new AbortController();
-  const t = setTimeout(() => ctrl.abort(), timeout);
-  try {
-    const res = await fetch(`${base}/v1/messages`, {
-      method: 'POST',
-      signal: ctrl.signal,
-      headers: {
-        'x-api-key': key,
-        'anthropic-version': '2023-06-01',
-        'content-type': 'application/json',
-      },
-      body: JSON.stringify({
-        model,
-        // MiniMax-M3 thinking aktif → token thinking ikut dipotong max_tokens.
-        // Kasih headroom supaya output prosa+FAQ tak terpotong di tengah.
-        max_tokens: Math.max(max_tokens, 8000),
-        system,
-        messages: [{ role: 'user', content: user }],
-      }),
-    });
-    if (!res.ok) throw new Error(`minimax ${res.status}: ${(await res.text()).slice(0, 150)}`);
-    const j = await res.json();
-    const text = (j.content || []).map((b) => (b.type === 'text' ? b.text : '')).join('').trim();
-    if (!text) throw new Error('minimax empty response');
-    // Putus di max_tokens = output tidak lengkap; gate FAQ akan menolak.
-    if (j.stop_reason === 'max_tokens') {
-      throw new Error(`minimax output TERPOTONG (max_tokens=${max_tokens}) — naikkan max_tokens`);
-    }
-    return text;
-  } finally {
-    clearTimeout(t);
-  }
-}
-
-function minimaxModel() {
-  return process.env.MINIMAX_MODEL || 'MiniMax-M3';
+function tokenRouterModel() {
+  return process.env.TOKENROUTER_MODEL || 'deepseek/deepseek-v4.1-flash-1017-free';
 }
 
 /**
@@ -254,11 +211,12 @@ function minimaxModel() {
  */
 async function callLLM({ system, user, label, maxTokens = 3000 }) {
   const chain = [];
+  // PRIMARY: TokenRouter (DeepSeek gratis, OpenAI-compatible).
+  if (process.env.TOKENROUTER_API_KEY && !process.env.SEO_CLI_ONLY) {
+    chain.push([`tokenrouter/${tokenRouterModel()}`, () => runTokenRouter({ model: tokenRouterModel(), system, user, max_tokens: maxTokens })]);
+  }
   if (process.env.QWEN_API_KEY && !process.env.SEO_CLI_ONLY) {
     chain.push([`qwen/${qwenModel()}`, () => runQwen({ model: qwenModel(), system, user, max_tokens: maxTokens })]);
-  }
-  if (process.env.MINIMAX_API_KEY && !process.env.SEO_CLI_ONLY) {
-    chain.push([`minimax/${minimaxModel()}`, () => runMiniMax({ model: minimaxModel(), system, user, max_tokens: maxTokens })]);
   }
   if (process.env.GROQ_API_KEY && !process.env.SEO_CLI_ONLY) {
     chain.push([`groq/${groqModel()}`, () => runGroq({ model: groqModel(), system, user })]);
@@ -317,7 +275,7 @@ async function callLLM({ system, user, label, maxTokens = 3000 }) {
   throw lastErr || new Error('tidak ada provider LLM tersedia');
 }
 
-function runOpencode({ model, prompt, timeout = 420_000 }) {
+function runOpencode({ model, prompt, timeout = Number(process.env.SEO_CLI_TIMEOUT || 180_000) }) {
   return new Promise((resolve, reject) => {
     const proc = spawn('opencode', ['run', '--model', model, '--format', 'default', prompt], {
       stdio: ['ignore', 'pipe', 'pipe'],
