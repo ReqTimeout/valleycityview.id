@@ -94,6 +94,24 @@ async function main() {
       console.log(`[history] topPages gagal (lanjut): ${String(e.message).slice(0, 120)}`);
     }
 
+    // 2b. query + halaman — dasar "peluang naik ke posisi 1": query yang
+    // SUDAH tampil (impression > 0) tapi posisinya belum 1-3 = kandidat paling
+    // murah untuk naik (perbaiki judul/meta/isi + internal link).
+    let queries = [];
+    try {
+      const q = await searchAnalytics({ siteUrl: SITE_URL, startDate: start, endDate, dimensions: ['query', 'page'], rowLimit: 200 });
+      queries = (q || []).map((r) => ({
+        query: r.keys?.[0] || '',
+        page: r.keys?.[1] || '',
+        clicks: r.clicks || 0,
+        impressions: r.impressions || 0,
+        ctr: typeof r.ctr === 'number' ? r.ctr : null,
+        position: typeof r.position === 'number' ? Math.round(r.position * 10) / 10 : null,
+      })).filter((r) => r.query).sort((a, b) => b.impressions - a.impressions);
+    } catch (e) {
+      console.log(`[history] queries gagal (lanjut): ${String(e.message).slice(0, 120)}`);
+    }
+
     // 3) agregat periode — jumlah klik/tayangan + posisi tertimbang impression.
     const clicks = history.reduce((a, h) => a + h.clicks, 0);
     const impressions = history.reduce((a, h) => a + h.impressions, 0);
@@ -112,12 +130,13 @@ async function main() {
       ...(state.gsc || {}),
       history: history.length ? history : null,
       topPages: topPages.length ? topPages : null,
+      queries: queries.length ? queries : null,
       agg,
       historyAt: new Date().toISOString(),
       historyNote: history.length ? null : `tidak ada baris untuk ${start}→${endDate} (situs baru wajar)`,
     };
     saveState(state);
-    console.log(`[history] ${history.length} hari · ${topPages.length} halaman · klik ${clicks} · tayang ${impressions} · site ${SITE_URL}`);
+    console.log(`[history] ${history.length} hari · ${topPages.length} halaman · ${queries.length} query · klik ${clicks} · tayang ${impressions} · site ${SITE_URL}`);
     return 0;
   } catch (e) {
     // Gagal total (auth/network): CATAT apa adanya, exit 0 — panggilan harian

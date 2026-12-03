@@ -48,6 +48,29 @@ const formatDate = (date: Date) =>
 const words = (post.body ?? '').split(/\s+/).filter(Boolean).length;
 const readMinutes = Math.max(3, Math.round(words / 200));
 
+/*
+  FAQPage schema: 5 pasang Q&A yang sudah ada di body artikel (section "## FAQ")
+  BELUM punya schema → Google tak bisa menampilkan rich result dan AI/llms
+  tak bisa mengutipnya. Parser ini membaca markdown body apa adanya (tanpa
+  mengubah tampilan) lalu emits schema.org/FAQPage. Sumber kebenaran tetap
+  isi artikel — schema hanya cermin, tak menambah klaim.
+*/
+const faqPairs = (() => {
+  const body = post.body ?? '';
+  const block = body.match(/^##\s*(?:FAQ|Pertanyaan[^\n]*)\s*$([\s\S]*?)(?=^##\s|\Z)/m);
+  if (!block) return [];
+  const section = block[1] ?? '';
+  const out: { q: string; a: string }[] = [];
+  const re = /\*\*([^*\n?]{8,}\?)\*\*\s*\n+([\s\S]*?)(?=\n\s*\*\*|\n\s*\n\s*#|$)/g;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(section)) !== null && out.length < 5) {
+    const q = m[1].trim();
+    const a = m[2].replace(/\s+/g, ' ').trim();
+    if (q && a.length > 20) out.push({ q, a });
+  }
+  return out;
+})();
+
 const path = `/blog/${post.data.slug}/`;
 
 /*
@@ -113,6 +136,18 @@ const schemas = [
     image: `${site.origin}${
       post.data.cover ?? '/media/curated/design-45.webp'
     }`,
+    ...(faqPairs.length
+      ? {
+          mainEntity: {
+            '@type': 'FAQPage',
+            mainEntity: faqPairs.map((f) => ({
+              '@type': 'Question',
+              name: f.q,
+              acceptedAnswer: { '@type': 'Answer', text: f.a },
+            })),
+          },
+        }
+      : {}),
   },
   {
     '@context': 'https://schema.org',

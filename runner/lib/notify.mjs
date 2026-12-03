@@ -93,9 +93,16 @@ function badgeHtml(status) {
 /** Satu baris item berstatus: badge + label + detail (tabel agar rapi di Gmail). */
 function itemHtml(it) {
   const c = st(it.status);
+  // Status "ok" tak perlu badge hijau besar — 5 baris "BAIK" berturut hanya
+  // jadi derau. Cukup tanda centang; badge dipakai untuk yang perlu perhatian.
+  const mark =
+    it.status === 'ok'
+      ? '<span style="display:inline-block;width:20px;height:20px;line-height:20px;text-align:center;' +
+        'background:#dcfce7;color:#16a34a;border-radius:50%;font-size:12px;font-weight:700">&#10003;</span>'
+      : badgeHtml(it.status);
   return (
     '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 8px"><tr>' +
-    `<td width="86" valign="top" style="padding:2px 8px 2px 0">${badgeHtml(it.status)}</td>` +
+    `<td width="86" valign="top" style="padding:2px 8px 2px 0">${mark}</td>` +
     '<td valign="top" style="font-size:14px;color:#0f172a;line-height:1.45">' +
     `<span style="font-weight:600">${escapeHtml(it.label || '')}</span>` +
     (it.detail ? `<div style="font-size:12.5px;color:${c.text};margin-top:1px">${escapeHtml(it.detail)}</div>` : '') +
@@ -112,12 +119,75 @@ function statsHtml(stats) {
     `<div style="font-size:26px;font-weight:800;color:#0f172a;line-height:1.1">${escapeHtml(x.value)}</div>` +
     `<div style="font-size:11.5px;color:#64748b;text-transform:uppercase;letter-spacing:.04em;margin-top:4px">${escapeHtml(x.label)}</div>` +
     (x.sub ? `<div style="font-size:11.5px;color:#94a3b8;margin-top:2px">${escapeHtml(x.sub)}</div>` : '') +
+    (x.delta
+      ? `<div style="font-size:11.5px;font-weight:700;margin-top:3px;color:${x.deltaTone === 'bad' ? '#dc2626' : x.deltaTone === 'good' ? '#16a34a' : '#64748b'}">${escapeHtml(x.delta)}</div>`
+      : '') +
     '</div></td>';
   let rows = '';
   for (let i = 0; i < stats.length; i += 2) {
     rows += '<tr>' + cell(stats[i]) + (stats[i + 1] ? cell(stats[i + 1]) : '<td width="50%"></td>') + '</tr>';
   }
   return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 18px">${rows}</table>`;
+}
+
+/** Mini grafik batang (klik & tayang 14 hari) — tabel inline, tanpa gambar. */
+function chartHtml(series) {
+  if (!series || series.length < 3) return '';
+  const max = Math.max(1, ...series.map((d) => Math.max(d.clicks || 0, d.impressions || 0)));
+  const rows = series
+    .map((d) => {
+      const imp = Math.round(((d.impressions || 0) / max) * 100);
+      const clk = Math.round(((d.clicks || 0) / max) * 100);
+      return (
+        '<tr>' +
+        `<td width="30" valign="bottom" style="font-size:9.5px;color:#94a3b8;padding:0 4px 2px 0;text-align:right">${String(d.date || '').slice(8)}</td>` +
+        '<td valign="bottom" style="padding:0 2px 2px 0">' +
+        `<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0"><tr>` +
+        `<td style="width:7px;height:${Math.max(2, imp)}px;background:#c7d2fe"></td>` +
+        `<td style="width:7px;height:${Math.max(2, clk)}px;background:#4f46e5"></td>` +
+        '</tr></table></td>' +
+        `<td valign="bottom" style="font-size:10px;color:#94a3b8;padding:0 0 2px 6px">${d.clicks || 0} klik / ${d.impressions || 0} tayang</td>` +
+        '</tr>'
+      );
+    })
+    .join('');
+  return (
+    '<div style="margin:0 0 6px;font-size:11px;color:#94a3b8">Klik &amp; tayang 14 hari terakhir (ungu = tayang, biru = klik)</div>' +
+    '<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 6px">' + rows + '</table>'
+  );
+}
+
+/** Kotak "Perlu tindakan Anda" — ringkas, di atas, agar tak menggulir. */
+function actionsHtml(actions) {
+  if (!actions || !actions.length) return '';
+  const items = actions
+    .map(
+      (a) =>
+        '<tr><td valign="top" style="padding:3px 10px 3px 0">' +
+        `<span style="display:inline-block;background:${st(a.status).badge};color:#fff;font-size:10px;font-weight:700;` +
+        `letter-spacing:.04em;padding:2px 7px;border-radius:999px">${st(a.status).label}</span></td>` +
+        '<td valign="top" style="font-size:13px;color:#0f172a;line-height:1.45">' +
+        `<span style="font-weight:600">${escapeHtml(a.label || '')}</span>` +
+        (a.detail ? `<div style="font-size:12.5px;color:#475569;margin-top:1px">${escapeHtml(a.detail)}</div>` : '') +
+        '</td></tr>',
+    )
+    .join('');
+  return (
+    '<div style="background:#fff7ed;border:1px solid #fed7aa;border-left:4px solid #d97706;border-radius:8px;' +
+    'padding:12px 14px;margin:0 0 18px">' +
+    '<div style="font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#b45309;margin-bottom:6px">Perlu tindakan Anda</div>' +
+    `<table role="presentation" width="100%" cellpadding="0" cellspacing="0">${items}</table>` +
+    '</div>'
+  );
+}
+
+/** Ringkasan satu kalimat (di bawah header). */
+function summaryHtml(text) {
+  if (!text) return '';
+  return (
+    '<div style="font-size:14px;color:#334155;line-height:1.55;background:#f8fafc;border:1px solid #e2e8f0;' +
+    `border-radius:8px;padding:11px 14px;margin:0 0 18px">${escapeHtml(text)}</div>`
+  );
 }
 
 function sectionTitleHtml(title, tone) {
@@ -148,25 +218,37 @@ export function buildHtml(opt) {
     let inner = '';
     if (Array.isArray(s.items) && s.items.length) inner += s.items.map(itemHtml).join('');
     if (s.body) inner += bodyHtml(s.body);
+    if (s.chart) inner += chartHtml(s.chart);
     if (s.note) inner += `<div style="font-size:12.5px;color:#64748b;font-style:italic;margin-top:6px">${escapeHtml(s.note)}</div>`;
     return sectionTitleHtml(s.title, tone) + inner;
   }).join('');
 
+  // Preheader: baris pertama yang dilihat di inbox (below subjek). Disembunyikan
+  // di body. Tanpa ini inbox menampilkan isi pertama email — biasanya "Yang
+  // berjalan baik" — jadi email terlihat sama untuk semua hari.
+  const preheader = opt.preheader
+    ? '<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent;height:0;width:0">' +
+      escapeHtml(opt.preheader) + '</div>'
+    : '';
+
   return (
     '<div style="background:#f1f5f9;padding:20px 12px;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">' +
     '<div style="color:#0f172a;line-height:1.55;max-width:640px;margin:0 auto">' +
+    preheader +
     `<div style="background:${tone};color:#fff;padding:20px 24px;border-radius:12px 12px 0 0">` +
     `<div style="font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;opacity:.85">${escapeHtml(opt.eyebrow || EYEBROW)}</div>` +
     `<div style="font-size:20px;font-weight:800;margin-top:5px">${escapeHtml(opt.title || '')}</div>` +
     (opt.date ? `<div style="font-size:13px;opacity:.9;margin-top:3px">${escapeHtml(opt.date)}</div>` : '') +
     '</div>' +
     '<div style="border:1px solid #e2e8f0;border-top:0;padding:20px 24px;border-radius:0 0 12px 12px;background:#fff">' +
+    summaryHtml(opt.summary) +
+    actionsHtml(opt.actions) +
     statsHtml(opt.stats) + sections +
     `<div style="margin-top:20px;padding-top:14px;border-top:1px solid #e2e8f0">` +
     `<a href="${DASHBOARD_URL}" style="display:inline-block;background:${tone};color:#fff;font-size:13.5px;font-weight:700;` +
     `text-decoration:none;padding:9px 16px;border-radius:8px">Buka dashboard SEO</a>` +
     `<div style="font-size:11.5px;color:#94a3b8;margin-top:10px">Dikirim otomatis oleh SEO engine valleycityview.id · ` +
-    `hijau = berjalan baik · kuning = perlu perhatian · merah = gagal.</div>` +
+    `&#10003; berjalan baik · oranye = perlu perhatian · merah = gagal.</div>` +
     '</div></div></div></div>'
   );
 }
@@ -213,7 +295,16 @@ function normalizeSections(msg) {
  */
 export async function sendReport(msg) {
   const sections = normalizeSections(msg);
-  const html = buildHtml({ title: msg.title || msg.heading || msg.subject, date: msg.date, sections, stats: msg.stats, tone: msg.tone });
+  const html = buildHtml({
+    title: msg.title || msg.heading || msg.subject,
+    date: msg.date,
+    sections,
+    stats: msg.stats,
+    tone: msg.tone,
+    preheader: msg.preheader,
+    summary: msg.summary,
+    actions: msg.actions,
+  });
   const text = buildText(msg, sections, msg.stats);
 
   // Penerima: `msg.to` menimpa default (jarang dipakai); `msg.cc === false`

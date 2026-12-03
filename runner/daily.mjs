@@ -242,12 +242,35 @@ async function main() {
     const checkKeys = Object.keys(checks).filter((k) => k !== '_meta');
 
     // KPI besar — dibaca sekilas tanpa menelusuri teks.
+    // Deret harian GSC (17+ baris) → delta 7 hari vs 7 hari sebelumnya + grafik.
+    const hist = (state.gsc?.history || []).filter((h) => h && h.date);
+    const last7 = hist.slice(-7);
+    const prev7 = hist.slice(-14, -7);
+    const sum = (arr, k) => arr.reduce((a, h) => a + (h[k] || 0), 0);
+    const deltaText = (cur, prev) => {
+      if (!prev) return '';
+      const d = cur - prev;
+      if (d === 0) return 'sama seperti 7 hari lalu';
+      return `${d > 0 ? '+' : ''}${d} vs 7 hari lalu`;
+    };
+    const toneOf = (d) => (d > 0 ? 'good' : d < 0 ? 'bad' : 'flat');
+    const clicks7 = sum(last7, 'clicks');
+    const clicksPrev7 = sum(prev7, 'clicks');
+    const imp7 = sum(last7, 'impressions');
+    const impPrev7 = sum(prev7, 'impressions');
+
     const stats = [
       { label: 'Dibuat hari ini', value: q.createdToday, sub: 'artikel baru' },
       { label: 'Terbit hari ini', value: q.pubToday, sub: 'jadwal 08–16 WIB' },
       { label: 'Total tayang', value: s.total, sub: 'artikel di situs' },
       { label: 'Draft siap', value: q.draft, sub: `${q.pending} keyword menunggu` },
     ];
+    if (hist.length >= 4) {
+      stats.push(
+        { label: 'Klik (7 hari)', value: clicks7, sub: `${imp7} tayang`, delta: deltaText(clicks7, clicksPrev7), deltaTone: toneOf(clicks7 - clicksPrev7) },
+        { label: 'Posisi rata-rata', value: (last7.filter((h) => h.position).reduce((a, h) => a + h.position, 0) / Math.max(1, last7.filter((h) => h.position).length)).toFixed(1), sub: 'rata-rata 7 hari' },
+      );
+    }
 
     // ── YANG BERJALAN BAIK (hijau) ──────────────────────────────────────────
     const good = [];
@@ -281,11 +304,11 @@ async function main() {
     const gsc = state.gsc || {};
     const gscSection = (gsc.agg && (gsc.agg.impressions || gsc.agg.clicks))
       ? { title: 'Performa di Google (30 hari)', items: [
-          { label: 'Klik', status: 'info', detail: String(gsc.agg.clicks ?? 0) },
-          { label: 'Tayang (impressions)', status: 'info', detail: String(gsc.agg.impressions ?? 0) },
+          { label: 'Klik', status: 'info', detail: `${gsc.agg.clicks ?? 0}${deltaText(sum(last7, 'clicks'), sum(prev7, 'clicks')) ? ' · ' + deltaText(sum(last7, 'clicks'), sum(prev7, 'clicks')) : ''}` },
+          { label: 'Tayang (impressions)', status: 'info', detail: `${gsc.agg.impressions ?? 0}` },
           { label: 'Rasio klik', status: 'info', detail: gsc.agg.ctr != null ? (gsc.agg.ctr * 100).toFixed(1) + '%' : '—' },
           { label: 'Posisi rata-rata', status: 'info', detail: gsc.agg.position != null ? String(gsc.agg.position) : '—' },
-        ] }
+        ], chart: last7.map((h) => ({ date: h.date, clicks: h.clicks || 0, impressions: h.impressions || 0 })) }
       : { title: 'Performa di Google', body: gsc.historyNote || 'Data Google sedang dikumpulkan — biasanya muncul 1–2 minggu setelah artikel tayang. Angka 0 bukan berarti gagal; situs masih baru.', note: 'Tidak ada angka yang dikarang.' };
 
     // ── RINCIAN (info netral, bahasa manusia) ───────────────────────────────
@@ -297,20 +320,53 @@ async function main() {
       { label: 'Inspeksi GSC terakhir', status: 'info', detail: s.lastInspect || 'belum pernah' },
     ] };
 
+    // ── PELUANG NAIK KE POSISI 1 ────────────────────────────────────────────
+    // Kandidat paling murah: query yang SUDAH muncul di hasil Google (impression
+    // > 0) tapi belum di posisi 1-3. Perbaikannya: judul/meta + isi + link
+    // internal — bukan bikin artikel baru.
+    const queries = state.gsc?.queries || [];
+    const peluang = queries
+      .filter((q) => q.impressions >= 3 && q.position != null && q.position > 3 && q.position <= 20)
+      .sort((a, b) => b.impressions * (20 - b.position) - a.impressions * (20 - a.position))
+      .slice(0, 6);
+    const peluangSection = peluang.length
+      ? {
+          title: `Peluang naik ke posisi 1 (${peluang.length})`,
+          items: peluang.map((q) => ({
+            label: `"${q.query}"`,
+            status: q.clicks > 0 ? 'warn' : 'info',
+            detail: `posisi ${q.position} · ${q.impressions} tayang · ${q.clicks} klik · ${String(q.page || '').replace('https://valleycityview.id', '')}`,
+          })),
+          note: 'Sudah tampil di Google, tinggal dorong: judul/meta sharper, isi ditambah, dan internal link ke artikel ini.',
+        }
+      : null;
+
     const sections = [
       { title: 'Yang berjalan baik', items: good },
       { title: 'Perlu perhatian', items: bad },
       gscSection,
+      ...(peluangSection ? [peluangSection] : []),
       rincian,
     ];
 
     // Laporan harian: internal (NOTIFY_EMAIL_TO) + klien (NOTIFY_EMAIL_CC).
+    // Ringkasan 1 kalimat + kotak tindakan (hanya yang benar-benar perlu
+    // keputusan manusia; angka rutin tetap di section detail).
+    const ringkasan = `${q.pubToday} artikel terbit hari ini, total ${s.total} artikel tayang` +
+      (hist.length >= 4
+        ? `. Dalam 7 hari terakhir: ${clicks7} klik dari ${imp7} tayang (posisi rata-rata ${stats[stats.length - 1].value}).`
+        : '. Data Google masih dikumpulkan.');
+    const perluTindakan = bad.filter((b) => b.status === 'warn' || b.status === 'fail').slice(0, 4);
+
     await sendReport({
       kind: 'harian',
       subject: `[${NOTIFY_PREFIX}] ${judul}${indexerCode === 0 ? '' : ' — INDEXER GAGAL'}`,
       title: judul,
       date: tanggal,
       cc: notifyCc(),
+      preheader: `${q.pubToday} artikel terbit · ${s.total} tayang · ${clicks7} klik/7 hari · ${perluTindakan.length} hal perlu perhatian`,
+      summary: ringkasan,
+      actions: perluTindakan,
       stats,
       sections,
     });
