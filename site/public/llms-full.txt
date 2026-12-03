@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-03
-# Articles: 147
-# Sitemap URLs: 166
+# Articles: 148
+# Sitemap URLs: 167
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,58 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (147)
+## Articles (148)
+
+### Jual Rumah Cimahi Bandung: 9 Panduan Praktis
+URL: https://valleycityview.id/blog/jual-rumah-cimahi-bandung
+Category: lokasi
+Published: 2026-12-03
+Description: Panduan jual rumah cimahi bandung untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+
+
+Body:
+Mencari info jual rumah cimahi bandung? Lahan terbatas di kota otonom ini membuat harga mengikuti koridor Bandung-Jakarta. Jangan terburu-buru, cek dulu fakta lokal berikut sebelum membeli unit baru di sini.
+
+Jual Rumah Cimahi Bandung: Hitungan yang Perlu Dihitung Dulu
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Cimahi
+
+Cimahi (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kota otonom di antara Bandung dan Padalarang yang lahan terbangunnya terbatas, sehingga harganya mengikuti koridor Bandung-Jakarta (gerbang tol Baros, jalan raya Cimahi). Universitas Jenderal Achmad Yani (Unjani) dan RS Dustira menciptakan pasar sewa serta pembeli rumah pertama di kelurahan-kelurahan pinggir, termasuk sisi yang berbatasan dengan Bandung Barat.
+- Siapa yang biasanya mencari di sini: keluarga muda warga Cimahi yang pindah dari rumah orang tua, pegawai negeri dan karyawan kampus/RS, serta pembeli yang bekerja di Cimahi tapi tak sanggup mengikuti harga tanah kotanya
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Kehadiran Universitas Jenderal Achmad Yani dan RS Dustira menciptakan pasar sewa stabil di kelurahan pinggir. Banyak keluarga muda pindah dari rumah orang tua ke hunian mandiri. Mereka sering bekerja di Cimahi namun kesulitan mengikuti lonjakan harga tanah kota.
+
+Pegawai negeri dan karyawan kampus menjadi pembeli utama tipe 45/72 di Desa Laksanamekar. Lokasi ini berada di Padalarang, berbatasan langsung dengan Bandung Barat. Akses menuju gerbang tol Baros menjadi pertimbangan vital bagi commuters harian.
+
+Daftar Periksa Sebelum Melangkah
+
+Periksa jarak tempuh nyata dari lokasi ke tempat kerja Anda minggu ini. Pastikan akses jalan raya Cimahi tidak macet parah saat jam sibuk pagi. Cek juga ketersediaan air bersih dan listrik di sekitar lingkungan perumahan.
+
+Hitung ulang kemampuan bayar cicilan bulanan Anda secara jujur. Tipe 45/72 di sini menawarkan KPR Rp 599.000.000 dengan cicilan Rp 3.871.000/bulan. Booking fee sebesar Rp 5.000.000 perlu disiapkan sebagai langkah awal pembelian.
+
+Jebakan Kecil yang Sering Muncul
+
+Banyak pengembang menawarkan harga tanah murah di perbatasan, tapi lupa menghitung biaya akses jalan. Anda harus mengecek apakah ada iuran warga atau pungutan bulanan yang tidak tercantum dalam brosur awal. Sering kali, fasilitas umum seperti penerangan jalan dan saluran air belum sepenuhnya berfungsi saat serah terima kunci. Pastikan status hukum sertifikat sudah atas nama Anda, bukan mas
+
+[... truncated, full article at https://valleycityview.id/blog/jual-rumah-cimahi-bandung]
+
+---
 
 ### Jual Rumah Di Padalarang: 5 Panduan Praktis
 URL: https://valleycityview.id/blog/jual-rumah-di-padalarang
