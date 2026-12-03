@@ -2,12 +2,17 @@
 title: "Rumah Dijual Di Kota Cimahi: 7 Panduan Praktis"
 slug: "rumah-dijual-di-kota-cimahi"
 description: "Panduan rumah dijual di kota cimahi untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-03
+updated: 2026-12-03
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Dijual Di Kota Cimahi: 7 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - harga-perumahan-cimahi
+  - harga-perumahan-di-padalarang-bandung-barat
 ---
 
 Mencari rumah dijual di kota cimahi butuh ketelitian. Lahan terbangun terbatas membuat harga mengikuti koridor Bandung-Jakarta. Keluarga muda perlu memahami dinamika ini sebelum memutuskan membeli unit baru.

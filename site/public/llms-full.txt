@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-03
-# Articles: 150
-# Sitemap URLs: 169
+# Articles: 151
+# Sitemap URLs: 170
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (150)
+## Articles (151)
 
 ### Jual Beli Rumah Cimahi: 6 Panduan Praktis
 URL: https://valleycityview.id/blog/jual-beli-rumah-cimahi
@@ -217,6 +217,57 @@ Biaya dan Risiko yang Sering Terlewat
 Membeli unit baru di koridor ini menu
 
 [... truncated, full article at https://valleycityview.id/blog/jual-rumah-di-padalarang]
+
+---
+
+### Rumah Dijual Di Kota Cimahi: 7 Panduan Praktis
+URL: https://valleycityview.id/blog/rumah-dijual-di-kota-cimahi
+Category: lokasi
+Published: 2026-12-03
+Description: Panduan rumah dijual di kota cimahi untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+
+
+Body:
+Mencari rumah dijual di kota cimahi butuh ketelitian. Lahan terbangun terbatas membuat harga mengikuti koridor Bandung-Jakarta. Keluarga muda perlu memahami dinamika ini sebelum memutuskan membeli unit baru.
+
+Rumah Dijual Di Kota Cimahi: Hitungan yang Perlu Dihitung Dulu
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Cimahi
+
+Cimahi (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kota otonom di antara Bandung dan Padalarang yang lahan terbangunnya terbatas, sehingga harganya mengikuti koridor Bandung-Jakarta (gerbang tol Baros, jalan raya Cimahi). Universitas Jenderal Achmad Yani (Unjani) dan RS Dustira menciptakan pasar sewa serta pembeli rumah pertama di kelurahan-kelurahan pinggir, termasuk sisi yang berbatasan dengan Bandung Barat.
+- Siapa yang biasanya mencari di sini: keluarga muda warga Cimahi yang pindah dari rumah orang tua, pegawai negeri dan karyawan kampus/RS, serta pembeli yang bekerja di Cimahi tapi tak sanggup mengikuti harga tanah kotanya
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Cimahi adalah kota otonom dengan ruang sempit. Permintaan tinggi karena dekat gerbang tol Baros dan jalan raya utama. Hal ini mendorong harga tanah naik terus setiap tahun. Pembeli sering terjebak menghitung hanya dari luas bangunan saja.
+
+Anda harus melihat posisi strategis terhadap Unjani atau RS Dustira. Kawasan pinggir menawarkan peluang bagi pegawai negeri dan karyawan kampus. Namun, aksesibilitas tetap menjadi faktor penentu nilai jangka panjang. Jangan tergiur lokasi terpencil tanpa infrastruktur memadai.
+
+Daftar Periksa Sebelum Melangkah
+
+Cek legalitas sertifikat dan izin mendirikan bangunan secara langsung. Pastikan tidak ada sengketa waris pada lahan tersebut. Tanyakan juga rencana tata ruang wilayah kecamatan setempat. Ini mencegah masalah di kemudian hari saat Anda ingin menjual kembali.
+
+Hitung kemampuan bayar cicilan bulanan dengan cermat. Untuk tipe 45/72 di Desa Laksanamekar, Padalarang, KPR Rp 599.000.000 membutuhkan cicilan Rp 3.871.000/bulan. Booking fee sebesar Rp 5.000.000 diperlukan untuk mengunci unit. Tenor hingga 20 tahun bisa meringankan beban awal.
+
+Yang Sering Salah Dibaca Pembeli
+
+Banyak calon pembeli mengira harga tanah di Cimahi sudah stabil. Kenyataannya, lahan terbangun sangat terbatas karena posisinya di antara Bandung dan Padalarang. Anda harus mengecek apakah unit yang ditawarkan benar-benar berada di kelurahan pinggir atau dekat gerbang tol Baros. Lokasi ini mene
+
+[... truncated, full article at https://valleycityview.id/blog/rumah-dijual-di-kota-cimahi]
 
 ---
 
