@@ -2,12 +2,17 @@
 title: "Jual Rumah Dekat Unjani: 6 Panduan Praktis"
 slug: "jual-rumah-dekat-unjani"
 description: "Panduan jual rumah dekat unjani untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-03
+updated: 2026-12-03
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Dekat Unjani: 6 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Mencari jual rumah dekat unjani butuh ketelitian. Area ini menawarkan akses pendidikan dan kesehatan strategis bagi keluarga muda. Cek fakta berikut sebelum memutuskan membeli unit di koridor Cimahi ini.

@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-03
-# Articles: 151
-# Sitemap URLs: 170
+# Articles: 152
+# Sitemap URLs: 171
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (151)
+## Articles (152)
 
 ### Jual Beli Rumah Cimahi: 6 Panduan Praktis
 URL: https://valleycityview.id/blog/jual-beli-rumah-cimahi
@@ -166,6 +166,53 @@ Sisi yang Jarang Dibahas Brosur
 Brosur sering melewatkan detail akses jalan lingkungan. Cek lebar jalan masuk saat hujan deras. Genangan air bisa menghambat mobilitas harian Anda. Pastikan saluran pembuangan berfungsi dengan baik sebelum
 
 [... truncated, full article at https://valleycityview.id/blog/jual-rumah-daerah-cimahi-bandung-barat]
+
+---
+
+### Jual Rumah Dekat Unjani: 6 Panduan Praktis
+URL: https://valleycityview.id/blog/jual-rumah-dekat-unjani
+Category: lokasi
+Published: 2026-12-03
+Description: Panduan jual rumah dekat unjani untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+
+
+Body:
+Mencari jual rumah dekat unjani butuh ketelitian. Area ini menawarkan akses pendidikan dan kesehatan strategis bagi keluarga muda. Cek fakta berikut sebelum memutuskan membeli unit di koridor Cimahi ini.
+
+Jual Rumah Dekat Unjani: Sekilas Angka dan Kenyataannya
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Cimahi
+
+Cimahi (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kota otonom di antara Bandung dan Padalarang yang lahan terbangunnya terbatas, sehingga harganya mengikuti koridor Bandung-Jakarta (gerbang tol Baros, jalan raya Cimahi). Universitas Jenderal Achmad Yani (Unjani) dan RS Dustira menciptakan pasar sewa serta pembeli rumah pertama di kelurahan-kelurahan pinggir, termasuk sisi yang berbatasan dengan Bandung Barat.
+- Siapa yang biasanya mencari di sini: keluarga muda warga Cimahi yang pindah dari rumah orang tua, pegawai negeri dan karyawan kampus/RS, serta pembeli yang bekerja di Cimahi tapi tak sanggup mengikuti harga tanah kotanya
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Lahan terbangun di Kota Cimahi sangat terbatas karena posisinya di antara Bandung dan Padalarang. Harga properti mengikuti koridor utama seperti gerbang tol Baros dan jalan raya Cimahi. Kehadiran Universitas Jenderal Achmad Yani serta RS Dustira menciptakan pasar sewa yang stabil. Pembeli rumah pertama sering berburu hunian di kelurahan pinggir yang berbatasan dengan Bandung Barat.
+
+Bagi pegawai negeri atau karyawan kampus, cicilan bulanan menjadi faktor penentu kelayakan finansial. Tipe 45/72 di Desa Laksanamekar, Padalarang, Cimahi, menawarkan KPR Rp 599.000.000. Angsuran per bulan mencapai Rp 3.871.000 dengan tenor hingga dua puluh tahun. Booking fee sebesar Rp 5.000.000 diperlukan untuk mengikat unit pilihan Anda minggu ini.
+
+Cara Kerjanya dan Urutan Pengecekannya
+
+Mulailah dengan memverifikasi status tanah dan izin pembangunan perumahan tersebut secara langsung. Kunjungi lokasi pada jam sibuk untuk merasakan kepadatan lalu lintas menuju kampus atau rumah sakit. Pastikan jarak tempuh ke kantor sesuai dengan rutinitas harian Anda agar tidak boros bahan bakar. Tanyakan detail spesifikasi bangunan kepada pengembang untuk menghindari biaya renovasi tak terduga.
+
+Simulasikan kemampuan bayar Anda menggunakan angka rekaman resmi dari proyek tersebut. Bandingkan opsi cicilan dengan pengeluaran rutin keluarga selama masa tenor panjang berjalan. Jangan tergiur promo tanpa membaca kontrak perjanjian pengikatan jual b
+
+[... truncated, full article at https://valleycityview.id/blog/jual-rumah-dekat-unjani]
 
 ---
 
