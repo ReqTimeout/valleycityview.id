@@ -985,7 +985,12 @@ async function main() {
   // yang tidak akan pernah bisa dipublish (pickDrafts menolaknya). Komprominya:
   // file draft ikut di-commit+push tiap batch, sama seperti publish-git.
   if (written.length) {
-    if (process.env.GITHUB_TOKEN && existsSync(join(ROOT, '.git'))) {
+    // SEO_SKIP_COMMIT=1: worker paralel (lihat seo/generate-parallel.mjs) tak
+    // boleh menyentuh git — commit/push dilakukan orkestrator sekali di akhir
+    // (dua worker commit bersamaan = race pada index git).
+    if (process.env.SEO_SKIP_COMMIT === '1') {
+      console.log(`SEO_SKIP_COMMIT: ${written.length} file draft ditulis (commit menyusul dari orkestrator).`);
+    } else if (process.env.GITHUB_TOKEN && existsSync(join(ROOT, '.git'))) {
       try {
         const b64 = Buffer.from('x-access-token:' + process.env.GITHUB_TOKEN).toString('base64');
         const auth = ['-c', `http.extraHeader=AUTHORIZATION: basic ${b64}`];
