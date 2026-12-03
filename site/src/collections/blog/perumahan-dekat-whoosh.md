@@ -2,12 +2,17 @@
 title: "Perumahan Dekat Whoosh: 5 Panduan Praktis"
 slug: "perumahan-dekat-whoosh"
 description: "Perumahan dekat whoosh di Laksanamekar menawarkan akses cepat ke stasiun Padalarang"
-date: "2026-11-15"
+date: 2026-12-03
+updated: 2026-12-03
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Perumahan Dekat Whoosh: 5 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Perumahan dekat whoosh di Laksanamekar menawarkan akses cepat ke stasiun Padalarang. Bagi komuter muda, jarak tempuh menjadi faktor utama sebelum memikirkan harga cicilan bulanan yang stabil.
