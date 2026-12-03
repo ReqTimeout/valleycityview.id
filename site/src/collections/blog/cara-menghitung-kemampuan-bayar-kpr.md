@@ -14,13 +14,11 @@ Cara menghitung kemampuan bayar KPR sebaiknya dimulai dari mutasi rekening sendi
 
 ## Cara Menghitung Kemampuan Bayar KPR dari Rekening Sendiri
 
-
 | Unit | Harga KPR | Cicilan | Keterangan |
 | --- | --- | --- | --- |
 | Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
 
 *Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.*
-
 
 Cara menghitung kemampuan bayar KPR yang paling jujur tidak memakai proyeksi "nanti gaji naik", tetapi memakai data yang sudah terjadi. Buka mutasi rekening tiga bulan terakhir, lalu catat pemasukan bersih yang benar-benar masuk. Kalau penghasilanmu campuran gaji dan komisi, pakai angka terendah yang pernah masuk, bukan rata-rata terbaik.
 
@@ -59,28 +57,6 @@ Unitnya bertipe 45/72 dengan 2 kamar tidur dan 1 kamar mandi. Ukur kebutuhan nya
 Minggu ini, telepon tim penjualan dan minta rincian biaya di luar harga unit, skema booking fee, serta dokumen yang perlu disiapkan. Semua informasi legalitas sebaiknya kamu terima langsung dari mereka, bukan dari grup obrolan.
 
 Sebagai pembanding kualitatif, proyek besar di koridor Bandung Barat umumnya berada jauh di atas kelas ini untuk spesifikasi serupa. Bandingkan lokasi, akses, dan luas, bukan hanya embel-embel nama.
-
-## FAQ
-
-**Cicilan Rp 3.871.000 per bulan itu sudah termasuk apa saja?**
-
-Angka tersebut adalah cicilan atas harga Rp 599.000.000 dengan tenor 20 tahun. Komponen bunga dan biaya lain di luar cicilan sebaiknya kamu minta tertulis ke tim penjualan agar tidak ada pos yang terlewat.
-
-**Berapa penghasilan yang ideal untuk mengambil unit ini?**
-
-Pakai patokan sepertiga: cicilan sebaiknya tidak lebih dari sepertiga penghasilan bersih, sehingga penghasilan yang dibutuhkan sekitar tiga kali angka cicilan. Coba hitung sendiri dengan slip gaji, karena cara menghitung kemampuan bayar KPR yang benar selalu berbasis angka nyata.
-
-**Booking fee Rp 5.000.000 apakah benar bisa dicicil?**
-
-Bisa dicicil sesuai skema yang ditawarkan pengembang. Konfirmasi jadwal dan jumlah angsurannya sebelum kamu membayar, supaya tidak mengganggu arus kas bulanan.
-
-**Apakah tenor 20 tahun bisa diperpendek?**
-
-Skema tenor dibicarakan dengan tim penjualan dan bank penyalur. Perlu diingat, tenor lebih pendek menaikkan cicilan bulanan, jadi uji dulu dengan cara menghitung kemampuan bayar KPR sebelum memilih.
-
-**Kenapa lokasi harus disurvei pada jam berangkat kerja?**
-
-Karena jarak 15 menit ke Stasiun KCIC Padalarang dan 10 menit ke kampus Unjani Cimahi diukur pada kondisi tertentu. Menguji rute sendiri pada jam sibuk memberi gambaran yang lebih jujur daripada brosur.
 
 ## FAQ
 

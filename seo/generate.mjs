@@ -68,6 +68,7 @@ const {
   buildUserPrompt,
   buildPartPrompt,
   parseOutput,
+  stripFaqSection,
   assembleMdx,
   deriveMeta,
   validateMdx,
@@ -858,8 +859,13 @@ async function main() {
     // Parse + assemble. Mode template: FAQ sudah dipisah saat panggilan ke-3
     // (faqPairs), body tidak mengandung section FAQ. Mode single: FAQ dibaca
     // dari body seperti versi lama.
-    const llmBody = parseOutput(raw);
+    let llmBody = parseOutput(raw);
     const faq = faqPairs || extractFaqFromBody(llmBody);
+    // Jalur single: LLM menulis section FAQ sendiri (prompt meminta), lalu
+    // assembleMdx MENAMBAHKAN FAQ resmi dari pasangan yang diekstrak -> hasil
+    // DUPLIKAT ("## FAQ" dua kali, 10 pasang tanya-jawab). Buang section FAQ
+    // dari body; satu-satunya FAQ di artikel = yang dirakit assembleMdx.
+    if (!faqPairs && faq.length) llmBody = stripFaqSection(llmBody);
     // A6: FAQ < 5 atau terindikasi hasil-pad = LLM tidak patuh. Dulu blok ini men-pad
     // dengan pertanyaan generik — sekarang artikel ditolak supaya korpus tetap bersih.
     if (faq.length < 5) {

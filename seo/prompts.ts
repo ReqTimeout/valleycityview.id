@@ -304,7 +304,7 @@ function escapeMd(s: any): string {
   return String(s).replace(/[|]/g, '\\|').replace(/\n/g, ' ').slice(0, 120);
 }
 
-function stripFaqSection(body: string): string {
+export function stripFaqSection(body: string): string {
   return body.replace(/##\s*(?:FAQ|Pertanyaan[^\n]*)[\s\S]*$/i, '').trimEnd();
 }
 

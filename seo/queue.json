@@ -1683,14 +1683,14 @@
       "intent": "rumah dengan cicilan 3 jutaan per bulan — 3.871.000/bl tenor 20 tahun untuk tipe 45/72",
       "priority": 90,
       "demand_signal": "high",
-      "status": "pending",
+      "status": "draft",
       "geo": null,
       "city": null,
       "provinsi": null,
       "local_anchor": null,
       "local_buyer": null,
       "added_by": "manual",
-      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy)",
+      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy) | generated 2026-12-03",
       "generatedAt": "2026-11-16"
     },
     {
@@ -1719,14 +1719,14 @@
       "intent": "sebelum survei, berapa harga rumah yang aman untuk gaji saya",
       "priority": 90,
       "demand_signal": "longtail-intent",
-      "status": "pending",
+      "status": "draft",
       "geo": null,
       "city": null,
       "provinsi": null,
       "local_anchor": null,
       "local_buyer": null,
       "added_by": "manual",
-      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy)",
+      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy) | generated 2026-12-03",
       "generatedAt": "2026-11-16"
     },
     {
