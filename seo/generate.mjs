@@ -216,48 +216,68 @@ function tokenRouterModel() {
  * max_tokens minimal 8000, dan mode single (1 artikel = 1 panggilan) pakai
  * 14000 supaya 900+ kata muat.
  */
-async function runOpenAICompatible({ model, system, user, max_tokens = 14000, timeout = 300_000 }) {
+async function runOpenAICompatible({ model, system, user, max_tokens = 14000, timeout = 300_000, attempts = 2 }) {
   const base = (
     process.env.OPENROUTER_BASE_URL ||
     process.env.TOKENROUTER_BASE_URL ||
     'https://api.tokenrouter.com/v1'
   ).replace(/\/+$/, '');
   const key = process.env.OPENROUTER_API_KEY || process.env.TOKENROUTER_API_KEY;
-  const ctrl = new AbortController();
-  const t = setTimeout(() => ctrl.abort(), timeout);
-  try {
-    const res = await fetch(`${base}/chat/completions`, {
-      method: 'POST',
-      signal: ctrl.signal,
-      headers: {
-        Authorization: `Bearer ${key}`,
-        'Content-Type': 'application/json',
-        ...(process.env.OPENROUTER_HTTP_REFERER ? { 'HTTP-Referer': process.env.OPENROUTER_HTTP_REFERER } : {}),
-        ...(process.env.OPENROUTER_APP_TITLE ? { 'X-Title': process.env.OPENROUTER_APP_TITLE } : {}),
-      },
-      body: JSON.stringify({
-        model,
-        messages: [
-          { role: 'system', content: system },
-          { role: 'user', content: user },
-        ],
-        temperature: 0.7,
-        max_tokens: Math.max(max_tokens, 8000),
-      }),
-    });
-    if (!res.ok) throw new Error(`openai-compatible ${res.status}: ${(await res.text()).slice(0, 150)}`);
-    const j = await res.json();
-    const choice = j.choices?.[0];
-    if (choice?.finish_reason === 'length') {
-      throw new Error('output TERPOTONG (max_tokens habis) — naikkan max_tokens');
+  // Free tier sering timeout / 429 / connection reset. Satu percobaan saja
+  // membuat artikel hangus; dua percobaan + jeda pendek jauh lebih murah
+  // daripada menulis ulang artikel dari nol.
+  let lastErr = null;
+  for (let attempt = 1; attempt <= attempts; attempt++) {
+    const ctrl = new AbortController();
+    const t = setTimeout(() => ctrl.abort(), timeout);
+    try {
+      const res = await fetch(`${base}/chat/completions`, {
+        method: 'POST',
+        signal: ctrl.signal,
+        headers: {
+          Authorization: `Bearer ${key}`,
+          'Content-Type': 'application/json',
+          ...(process.env.OPENROUTER_HTTP_REFERER ? { 'HTTP-Referer': process.env.OPENROUTER_HTTP_REFERER } : {}),
+          ...(process.env.OPENROUTER_APP_TITLE ? { 'X-Title': process.env.OPENROUTER_APP_TITLE } : {}),
+        },
+        body: JSON.stringify({
+          model,
+          messages: [
+            { role: 'system', content: system },
+            { role: 'user', content: user },
+          ],
+          temperature: 0.7,
+          max_tokens: Math.max(max_tokens, 8000),
+        }),
+      });
+      if (!res.ok) {
+        const txt = (await res.text()).slice(0, 150);
+        // 4xx (kunci salah / model tak dikenal) tak akan membaik dengan retry.
+        if (res.status >= 400 && res.status < 500 && res.status !== 429) {
+          throw new Error(`openai-compatible ${res.status}: ${txt}`);
+        }
+        throw new Error(`openai-compatible ${res.status}: ${txt}`);
+      }
+      const j = await res.json();
+      const choice = j.choices?.[0];
+      if (choice?.finish_reason === 'length') {
+        throw new Error('output TERPOTONG (max_tokens habis) — naikkan max_tokens');
+      }
+      // reasoning_content diabaikan (itu proses berpikir, bukan artikel).
+      const text = (choice?.message?.content || '').trim();
+      if (!text) throw new Error('empty response');
+      return text;
+    } catch (e) {
+      lastErr = e;
+      if (attempt < attempts) {
+        console.log(`  [provider] percobaan ${attempt} gagal (${e.message.slice(0, 80)}) — coba lagi dalam 8 detik`);
+        await new Promise((r) => setTimeout(r, 8000));
+      }
+    } finally {
+      clearTimeout(t);
     }
-    // reasoning_content diabaikan (itu proses berpikir, bukan artikel).
-    const text = (choice?.message?.content || '').trim();
-    if (!text) throw new Error('empty response');
-    return text;
-  } finally {
-    clearTimeout(t);
   }
+  throw lastErr;
 }
 
 /**
@@ -844,10 +864,21 @@ async function main() {
         continue;
       }
     } else {
-      try {
-        raw = await callLLM({ system: SYSTEM_SINGLE, user: userSingle, label: 'single', maxTokens: 9000 });
-      } catch (e) {
-        console.log(`  FINAL FAIL — ${e.message} — keep pending`);
+      // Mode single: 2 percobaan. Kegagalan umum di sini BUKAN artikel —
+      // tapi model yang lupa menulis section FAQ / heading. Percobaan kedua
+      // biasanya(shape sama) berhasil; tanpa retry, 1 artikel = 1 slot hilang.
+      let errMsg = null;
+      for (let attempt = 1; attempt <= 2 && !raw; attempt++) {
+        try {
+          raw = await callLLM({ system: SYSTEM_SINGLE, user: userSingle, label: `single#${attempt}`, maxTokens: 9000 });
+        } catch (e) {
+          errMsg = e;
+          console.log(`  percobaan ${attempt} gagal: ${e.message.slice(0, 120)}${attempt < 2 ? ' — ulangi sekali' : ''}`);
+          await new Promise((r) => setTimeout(r, 5000));
+        }
+      }
+      if (!raw) {
+        console.log(`  FINAL FAIL — ${errMsg ? errMsg.message : 'tidak ada output'} — keep pending`);
         fail++;
         continue;
       }

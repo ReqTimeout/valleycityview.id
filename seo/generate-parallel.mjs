@@ -38,12 +38,30 @@ const log = (m) => { console.log(`[par ${new Date().toISOString().slice(11, 19)}
 // Ledger lokal (TIDAK di-commit): daftar slug yang sudah dicoba. Kalau proses
 // mati/restart, jangan ulang slug yang sama. File .md yang sudah ada juga
 // otomatis dilewati (lihat targets()).
-const LEDGER = join(ROOT, '.generate-ledger.json');
+const LEDGER_PATH = join(ROOT, '.generate-ledger.json');
+// done = SUkses (tak akan dicoba lagi). failed = dicoba, gagal gerbang/LLM
+// (HARUS dicoba lagi di pass berikutnya — kalau tidak, 1 slot hilang diam-diam).
 function loadLedger() {
-  try { return new Set(JSON.parse(readFileSync(LEDGER, 'utf8')).done || []); } catch { return new Set(); }
+  try {
+    const raw = JSON.parse(readFileSync(LEDGER_PATH, 'utf8'));
+    const done = new Set(raw.done || []);
+    const failed = new Set(raw.failed || []);
+    // Rekonsiliasi: slug yang tercatat "done" tapi file .md-nya TIDAK ada =
+    // sebGgnya gagal (versi ledger lama menandai semua yang dicoba sebagai done).
+    // Pindahkan ke failed supaya dicoba lagi — jangan ada slot hilang diam-diam.
+    for (const slug of [...done]) {
+      if (!existsSync(join(BLOG_DIR, `${slug}.md`))) {
+        done.delete(slug);
+        failed.add(slug);
+      }
+    }
+    return { done, failed };
+  } catch { return { done: new Set(), failed: new Set() }; }
 }
-function saveLedger(set) {
-  try { writeFileSync(LEDGER, JSON.stringify({ done: [...set] }, null, 1) + '\n'); } catch {}
+function saveLedger(l) {
+  try {
+    writeFileSync(LEDGER_PATH, JSON.stringify({ done: [...l.done], failed: [...l.failed] }, null, 1) + '\n');
+  } catch {}
 }
 
 function readQueue() {
@@ -56,13 +74,13 @@ function writeQueue(q) {
 }
 
 // Target: item pending yang file .md-nya belum ada (butuh ditulis dari nol).
-let LEDGER_DONE = loadLedger();
+let LEDGER = loadLedger();
 function targets() {
   const q = readQueue();
   return (q.items || [])
     .filter((i) => i.status === 'pending')
     .filter((i) => !existsSync(join(BLOG_DIR, `${i.slug}.md`)))
-    .filter((i) => !LEDGER_DONE.has(i.slug))
+    .filter((i) => !LEDGER.done.has(i.slug))
     .map((i) => i.slug);
 }
 
@@ -96,20 +114,34 @@ async function main() {
   log(`mulai: ${slugs.length} artikel, ${WORKERS} worker paralel`);
   let done = 0;
   let okCount = 0;
+  // Pass 1: semua target. Pass 2: ulangi yang GAGAL (format/LLM, bukan
+  // artikel) — maksimal 2x percobaan per slug.
+  const MAX_PASS = 2;
+  for (let pass = 1; pass <= MAX_PASS; pass++) {
+  if (!slugs.length) break;
+  log(`pass ${pass}: ${slugs.length} target`);
   while (slugs.length && done < LIMIT) {
     const wave = slugs.slice(0, WORKERS);
     slugs = slugs.slice(WORKERS);
     const results = await Promise.all(wave.map((s) => runWorker(s)));
     for (const r of results) {
       done++;
-      LEDGER_DONE.add(r.slug);
-      saveLedger(LEDGER_DONE);
-      if (r.ok) okCount++;
+      if (r.ok) { LEDGER.done.add(r.slug); LEDGER.failed.delete(r.slug); okCount++; }
+      else LEDGER.failed.add(r.slug);
+      saveLedger(LEDGER);
       log(`${r.ok ? 'OK  ' : 'GAGAL'} ${r.slug} (${r.secs || '?'}s) ${r.note}${r.err ? ' | ERR: ' + r.err.slice(0, 160) : ''}`);
     }
     // Tulis ulang queue (merge) tiap gelombang: kalau container mati di tengah,
     // artikel yang SUDAH jadi tidak jadi "hantu" (file ada, status pending).
     log(`wave selesai: total ${done}, sukses ${okCount}`);
+    // Sisa target yang gagal (dan belum dicoba 2x) → pass berikutnya.
+    // Target yang gagal TIDAK hilang: slug-nya tetap di queue (pending) dan
+    // akan dicoba lagi di pass 2.
+    if (pass < MAX_PASS) {
+      const retry = [...LEDGER.failed].filter((slug) => !LEDGER.done.has(slug));
+      slugs = retry;
+      if (slugs.length) log(`pass ${pass} selesai · ${slugs.length} slug dicoba lagi di pass berikutnya`);
+    }
     // Commit berkala: kalau proses terputus, hasil yang sudah jadi tidak hilang.
     if (done % (COMMIT_EVERY * WORKERS) === 0) {
       // PENTING: commit HANYA file .md. seo/queue.json TIDAK boleh di-commit
@@ -130,6 +162,8 @@ async function main() {
     }
   }
 
+  }
+  log(`semua pass selesai: ${done} percobaan, ${okCount} sukses, ${LEDGER.failed.size} masih gagal`);
   // Commit + push sekali (worker tidak boleh sentuh git). TIDAK ada merge-queue
   // di sini: status antrean milik publish container (volume). Yang perlu sinkron
   // cuma FILE .md — publish-git.mergeQueueFromDisk() menandainya 'draft' saat
