@@ -121,3 +121,75 @@ keyword di title/H1/body; sisa keyword tercakup di draf antrean (terbit 6/hari).
 - Gate harga/lint/uniqueness JANGAN dilonggarkan.
 - Verifikasi lewat tool sebelum klaim "selesai".
 - Untracked sengaja (jangan commit): `URUTAN-KERJA.md`, `session handoff.md`, `seo/mine-business.mjs`.
+---
+
+## 10. Update 3 Des 2026 — generate artikel pindah ke LOKAL, provider baru, rank push
+
+### 10.1 Generate artikel WAJIB jalan di LOKAL (Mac), bukan di container
+Alasan: container = produksi (publish/git), bukan mesin nulis; draft yang dibuat
+di container hilang saat deploy kalau gagal commit. Alur baru:
+
+```sh
+# di Mac (repo valleycityview.id)
+SEO_BACKLOG_MAX=700 node seo/generate-parallel.mjs --workers=3 --limit=219 --commit-every=5
+```
+- `seo/generate-parallel.mjs`: 3 worker paralel, tiap worker 1 slug eksplisit
+  (`--slug=`) → tak ada item sama; worker pakai `--defer-queue` +
+  `SEO_SKIP_COMMIT=1` → queue & git hanya ditulis orkestrator (2 worker commit
+  bersamaan = race index git). `merge-queue` tiap gelombang.
+- Kontainer **menerima** hasilnya: `publish-git` memanggil `mergeQueueFromDisk()`
+  → item queue `pending` yang file .md-nya sudah ada di repo ditandai `draft`
+  → artikel ikut terbit sesuai jadwal tanpa perlu generate di container.
+- `--commit-every=5` (tiap 15 artikel) → kalau proses terputus, hasil tak hilang.
+- Kualitas: 1 panggilan LLM per artikel (mode single = default sejak 3 Des),
+  bukan 3 part (part = 150-270 detik/artikel + sering gagal gerbang).
+  Mode lama masih ada: `--split`.
+
+### 10.2 BACKLOG CAP = jebakan diam-diam
+`generate.mjs` menolak jalan bila `draft >= SEO_BACKLOG_MAX` (default **16** —
+nilai sisa fase lama). Backlog sudah 375 → generate total terkunci tanpa error
+yang jelas. Container sudah punya `SEO_BACKLOG_MAX=768`; **lokal wajib
+set env itu** atau generate langsung keluar "BACKLOG CAP".
+
+### 10.3 Provider LLM (3 Des 2026)
+- Qwen/DashScope **mati** (401 invalid key) → jangan dipakai sebagai utama.
+- **TokenRouter** (OpenAI-compatible, `https://api.tokenrouter.com/v1`,
+  model `deepseek/deepseek-v4.1-flash-1017-free`) = primary. Env:
+  `TOKENROUTER_API_KEY` / `TOKENROUTER_BASE_URL` / `TOKENROUTER_MODEL`.
+  Kode juga menerima `OPENROUTER_API_KEY` (base `https://openrouter.ai/api/v1`).
+- WAJIB `max_tokens >= 8000`: model memakai reasoning token (~1200-2500) →
+  max_tokens kecil → output terpotong (`finish_reason: length`).
+- MiniMax (Anthropic-compatible) **DIBUANG**: output-nya bocor meta-commentary
+  ("Before.patch? Need fix.") + karakter CJK → tidak layak publish. Jalur
+  `opencode` CLI (model gratis) tetap ada sebagai cadangan tapi lambat
+  (~113 detik/part) → `opencode-ai` sudah dipasang di image runner.
+- Gerbang baru: output dengan ≥20 aksara asing atau meta-commentary **DITOLAK**
+  (bukan dibuang) → provider lain dicoba.
+
+### 10.4 Rank push (3 Des 2026)
+- **FAQPage schema** per artikel (`site/src/pages/blog/[slug].astro`): 5 Q&A di
+  body → schema.org/FAQPage (rich result + sitasi AI). Sebelumnya tak ada.
+- **llms.txt diperkaya** (`seo/llms.mjs`): fakta kanonik (angka yang WAJIB
+  dikutip persis), daftar artikel **per klaster intent** (jual-beli 82 /
+  harga 49 / KPR 4 / lokasi 18 / panduan 1 — dari keyword matriks, bukan
+  deskripsi!), 10 terbaru diperbarui, keyword target + jumlah FAQ per artikel.
+  Parser FAQ sebelumnya salah (lookahead `\s*$` + flag `m` → blok terpotong).
+- **GSC query-level** (`seo/gsc-history.mjs`): state.gsc.queries (dimensi
+  query+page, 124 baris) → dasar "peluang naik ke posisi 1" (query yang sudah
+  tampil tapi posisi >3).
+- **Email laporan v2** (`runner/lib/notify.mjs` + `runner/daily.mjs`):
+  preheader, ringkasan 1 kalimat, kotak "Perlu tindakan Anda", delta 7 hari di
+  KPI, mini grafik klik/tayang 14 hari (tabel inline), seksi "Peluang naik ke
+  posisi 1", badge "BAIK" → tanda centang.
+- Skrip `seo/fix-dupe-faq.mjs`: bersihkan artikel dengan "## FAQ" dobel
+  (mode single sempat menambah FAQ dua kali — sudah diperbaiki di generator).
+
+### 10.5 Jebakan lain (3 Des 2026)
+- `POST /applications/{uuid}/envs` SELALU bikin duplikat (—even saat balas
+  "Validation failed"!). Body harus **tanpa** `type`/`is_build_time`. Hapus
+  duplikat via `DELETE .../envs/{env_uuid}`.
+- `npm i -g opencode` → 404; paketnya **`opencode-ai`**.
+- Deploy Coolify **mematikan** proses generate/background di container →
+  setelah deploy, restart worker-nya (dan cek draft yang belum ter-commit).
+- `node -e "..."` lewat 2 lapis ssh merusak quoting (tanda kutip hilang) →
+  pakai skrip file + scp + `docker cp` untuk perintah ber-quote panjang.
