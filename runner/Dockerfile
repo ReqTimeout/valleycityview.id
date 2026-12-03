@@ -42,6 +42,15 @@ RUN apt-get update \
  && apt-get install -y --no-install-recommends curl ca-certificates git \
  && rm -rf /var/lib/apt/lists/*
 
+# opencode CLI = jalur generate artikel TANPA kunci API berbayar (model gratis
+# opencode/*). 3 Des 2026: Qwen/DashScope mati (401) dan CLI tak ada di image →
+# generate berhenti total. CLI wajib ada di image (bukan di-install manual di
+# container) supaya deploy baru tidak kehilangan kemampuan generate.
+# --allow-scripts dipakai bila npm versi lama tak kenal flag itu.
+RUN npm i -g opencode-ai --no-audit --no-fund --allow-scripts=opencode-ai \
+ || npm i -g opencode-ai --no-audit --no-fund \
+ && opencode --version
+
 # Hanya source yang dipakai runtime. JANGAN `COPY . .` — repo punya accountscf.md
 # + backup WP yang tidak boleh masuk image (lihat .dockerignore).
 COPY runner ./runner

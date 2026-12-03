@@ -80,12 +80,16 @@ if (!SYSTEM_PROMPT || SYSTEM_PROMPT.length < 100) {
 }
 
 // ===== Free model rotation =====
-// 1 Okt 2026: mimo-v2.5, ling-3.0-flash, muse-spark-1.2 MATI server-side.
-// nemotron-lightning TIMEOUT utk output panjang (3x180s hangus) → dikeluarkan.
-// Rotasi: big-pickle (panjang, kadang ngaco) + nemotron-ultra (rapi, kadang pendek).
+// 3 Des 2026: Qwen/DashScope mati (401 invalid key) → butuh jalur tanpa kunci
+// baru. opencode CLI + model gratis (tanpa kredensial) proved works di
+// container. Model lama (nemotron-3-ultra-free) SUDAH TIDAK ADA di daftar
+// server → dipanggil = "Unexpected server error". Daftar di bawah = hasil
+// `opencode models` 3 Des 2026 + diuji satu per satu ( Indonesia rapi ).
 const FREE_MODELS = [
-  'opencode/big-pickle',
-  'opencode/nemotron-3-ultra-free',
+  'opencode/deepseek-v4.1-flash-free',
+  'opencode/mimo-v2.6-flash-free',
+  'opencode/flint-40b-free',
+  'opencode/nemotron-3.5-lightning-free',
 ];
 let modelIdx = 0;
 function nextModel() {
@@ -286,6 +290,21 @@ async function callLLM({ system, user, label, maxTokens = 3000 }) {
       // di sini dengan regex impor yang SAMA (satu sumber kebenaran) — tidak
       // ada kata Latin yang diubah atau dikarang, hanya aksara asing yang
       // disingkirkan sebelum gate.
+      //
+      // TAPI jumlah aksara asing yang BESAR = model bocor bahasa lain /
+      // chain-of-thought (MiniMax-M2.7 emits "潜在", "攻略", "Before.patch?
+      // Need fix." — meta-commentary bocor ke artikel). Strip 1-2 aksara =
+      // typo, wajar dibuang; >=20 aksara = provider salah, TOLAK output ini
+      // (bukan dibuang) supaya provider lain dicoba dan artikel jelek tak
+      // pernah terbit.
+      const asingCount = (out.match(new RegExp(ASING.source, 'gu')) || []).length;
+      if (asingCount >= 20) {
+        throw new Error(`output punya ${asingCount} aksara asing — bocor bahasa lain, ditolak`);
+      }
+      // Meta-commentary provider (benar-benar tidak boleh masuk artikel).
+      if (/(^|\n)\s*(need\s+(fix|no)\b|let'?s\s+(formulate|write|make)|before\.patch|output\s*:|draft\s+final|revisi\s*:)/i.test(out)) {
+        throw new Error('output memuat meta-commentary provider — ditolak');
+      }
       out = out.replace(new RegExp(ASING.source, 'gu'), ' ').replace(/ {3,}/g, ' ');
       console.log(`  [${label}] ${((Date.now() - st) / 1000).toFixed(1)}s OK out=${out.length}c`);
       if (process.env.SEO_DEBUG) writeFileSync(`/tmp/seo-part-${label}.md`, out);
