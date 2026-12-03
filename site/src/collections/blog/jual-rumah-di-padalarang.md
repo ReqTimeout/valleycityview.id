@@ -2,12 +2,17 @@
 title: "Jual Rumah Di Padalarang: 5 Panduan Praktis"
 slug: "jual-rumah-di-padalarang"
 description: "Panduan jual rumah di padalarang untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-03
+updated: 2026-12-03
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Di Padalarang: 5 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - harga-perumahan-cimahi
+  - harga-perumahan-di-padalarang-bandung-barat
 ---
 
 Mencari jual rumah di padalarang? Lokasi Laksanamekar menawarkan akses KCIC cepat dan harga masuk akal. Namun, koridor padat menuntut cek detail sebelum beli unit baru bagi pekerja muda.
