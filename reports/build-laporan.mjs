@@ -604,18 +604,21 @@ pages.push(page(`
   ${table(
     ['#', 'Tindakan', 'Kenapa', 'Dampak', 'Upaya'],
     [
-      ['1', 'Perbaiki 6–8 judul + meta (peluang #1)', 'Sudah tampil, tinggal di-posisi 4–20', 'Tinggi', '1 jam'],
-      ['2', 'Tambah 1 section jawaban + internal link ke artikel itu', 'Memperkuat otoritas + sinyal relevansi', 'Tinggi', '2 jam'],
-      ['3', 'Naikkan publish 8 → 12 artikel/hari', 'Cakupan indeks 87,5% — ruang aman', 'Sedang', '5 menit'],
-      ['4', 'Buat 1 halaman besar per intent (/harga/, /kpr/)', 'Hunting head term, bukan long-tail', 'Tinggi', '4 jam'],
-      ['5', 'Google Business Profile + backlink (portal properti)', 'Sinyal otoritas di luar situs', 'Tinggi', 'Manual'],
+      ['1', badge('Selesai', C.green) + ' Konsolidasikan sinyal brand', '731 artikel → link ke beranda; pagination noindex+canonical; sameAs; judul beranda brand-first', 'Tinggi', 'Selesai 4 Des'],
+      ['2', badge('Selesai', C.green) + ' Perbaiki halaman intent tinggi', '/simulasi-kpr/ judul + FAQPage 5 Q&A (59 tayang, 0 klik)', 'Tinggi', 'Selesai 4 Des'],
+      ['3', badge('Selesai', C.green) + ' HUB indeks di /blog/', 'Setiap artikel punya inbound link dari halaman terindeks (tadinya 1)', 'Tinggi', 'Selesai 4 Des'],
+      ['4', badge('Selesai', C.green) + ' llms.txt + peta cakupan', '2 file untuk mesin AI + peta 694 keyword (terbit vs antrean)', 'Sedang', 'Selesai 4 Des'],
+      ['5', badge('Tertunda', C.amber) + ' Ukur konversi (GA4 + event WhatsApp)', 'Klik 19 tapi "klik → prospek" belum terukur sama sekali', 'Tinggi', '2 jam'],
+      ['6', badge('Tertunda', C.amber) + ' Naikkan publish 8 → 12 artikel/hari', 'Butuh index_rate ≥ 85% stabil 2 minggu; backlog 574 draf', 'Sedang', 'Butuh persetujuan'],
+      ['7', badge('Tertunda', C.amber) + ' Halaman besar /harga/ & /kpr/', 'Hunting head term, bukan long-tail', 'Tinggi', '4 jam'],
+      ['8', badge('Tertunda', C.amber) + ' Google Business Profile + backlink', 'Sinyal otoritas di luar situs', 'Tinggi', 'Manual'],
     ],
   )}
   <div class="four">
-    <div class="wk"><b>Minggu 1</b><span>Judul/meta 6 artikel peluang + 1 halaman besar /harga/</span></div>
-    <div class="wk"><b>Minggu 2</b><span>Section jawaban + internal link ke 10 artikel posisi 4–10</span></div>
-    <div class="wk"><b>Minggu 3</b><span>Naikkan kuota publish ke 12/hari + segarkan 4 artikel terbaik</span></div>
-    <div class="wk"><b>Minggu 4</b><span>GBP + backlink + evaluasi ulang posisi & klik</span></div>
+    <div class="wk"><b>Minggu 1</b><span>Pasang GA4 + event klik WhatsApp (biar konversi terukur) + 1 halaman besar /harga/</span></div>
+    <div class="wk"><b>Minggu 2</b><span>Section jawaban + internal link ke 10 artikel posisi 4–10; segarkan artikel terbaik</span></div>
+    <div class="wk"><b>Minggu 3</b><span>Putuskan kuota publish 8 → 12/hari (pakai index_rate 2 minggu)</span></div>
+    <div class="wk"><b>Minggu 4</b><span>GBP + backlink portal properti + evaluasi ulang posisi, klik & konversi</span></div>
   </div>`));
 
 // 11. Metodologi
@@ -631,6 +634,7 @@ pages.push(page(`
       ['Terindeks', 'URL yang sudah ada di indeks Google (pernah diperiksa satu per satu)'],
       ['Belum ditemukan', 'URL yang belum pernah dilihat Google sama sekali — biasanya artikel baru'],
       ['Biaya per artikel terbit', 'Bukan biaya iklan — biaya server per artikel (mendekati nol)'],
+      ['Konversi (klik → prospek)', 'Belum terukur — situs belum memasang event pelacak untuk tombol WhatsApp & form'],
     ],
   )}
   <div class="two-2">
