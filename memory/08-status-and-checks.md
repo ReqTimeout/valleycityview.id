@@ -79,3 +79,34 @@ curl -s https://valleycityview.id/blog/perumahan-dekat-tol-baros/ | grep -c FAQP
    → poll `GET /api/v1/deployments/{uuid}` (`status`: in_progress→finished).
    **Deploy mematikan proses background di container** (generate lokal aman —
    ia di laptop).
+
+## 7. Pelajaran token Coolify (4 Des 2026)
+- `PersonalAccessToken` butuh `tokenable_type = 'App\Models\User'` (id user
+  nyata, di sini id=0 = beriklan.agency@gmail.com). Kalau diisi
+  `App\Models\Team` → API balas `{"message":"Unauthenticated."}` (middleware
+  ApiAbility memanggil `$request->user()` → null).
+- `abilities` JSON string: `["read","write","delete","deploy","root"]`.
+  `root` melompati cek ability; `coversWholeTeam` tetap harus true.
+- Mint lewat `php artisan tinker --execute="require '/tmp/mint.php';"` (file
+  di-copy ke container) — quoting langsung lewat ssh rusak.
+- **Ecabut token setelah dipakai** (`PersonalAccessToken::find(id)->delete()`).
+- Endpoint `POST /api/v1/deploy` sempat balas 500 → jalur yang lebih andal:
+  deploy manual dari container (`git pull` → `npm --prefix site run build` →
+  `wrangler pages deploy dist --project-name valleycity --branch main`).
+  Situs live = **Cloudflare Pages** (bukan nginx di VPS).
+
+## 8. Lever metrik SEO (audit 4 Des 2026, angka GSC 14 Nov–1 Des)
+Baseline: 19 klik / 915 tayang / CTR 2,08% / pos 11,2 · 124 query (48 di
+halaman 1) · 154 tayang · 100/694 keyword punya halaman.
+
+| Lever | Bukti | Yang dikerjakan 4 Des |
+|---|---|---|
+| **CTR** (paling cepat) | 330 tayang di 6 halaman high-impression dengan ~0 klik | judul brand-first di beranda, FAQPage + judul intent di /simulasi-kpr/, meta cleaner |
+| **Brand** | query "valley city view" pos 3 (113 tayang, 4 klik); SERP direbut ~10 URL lain | pagination noindex+canonical, `sameAs` (FB/IG/TikTok), 731 artikel → link ke beranda |
+| **Indexasi** | 83 URL "Discovered - currently not indexed" (inspeksi 15 Nov); artikel di /blog/10 cuma 1 inbound link | HUB di /blog/ (158+ link), `noindex,follow` (bukan nofollow) supaya equity tetap mengalir, canonical untuk artikel kembar (BPHTB 2025→2026) |
+| **Volume** | 731 draft, kuota 8/hari ramp-gate → 91 hari mengosongkan backlog | kuota SENGAJA dikunci 8 (keputusan user: 1 produk/1 alamat → artikel kembar lebih merusak). Naikkan hanya kalau index_rate ≥ 85% stabil |
+| **Di luarOtomatisasi** | GBP, backlink, WhatsApp, speed | manual — lihat laporan |
+
+Penting: 100/694 keyword punya halaman. Sisa keyword banyak yang sinonim
+("for sale", "jadul", "ready stock", "take over") → 17 slug ditolak gate
+duplikat (Jaccard ≥ 0,55). Itu CORRECT: jangan dipaksa terbit.
