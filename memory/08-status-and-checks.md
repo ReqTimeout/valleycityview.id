@@ -60,10 +60,31 @@ curl -s https://valleycityview.id/blog/perumahan-dekat-tol-baros/ | grep -c FAQP
   commit HANYA `site/src/collections/blog`.
 
 ## 5. Artefak laporan
-- Laporan PDF 30 hari (12 halaman, 16:9 1440×810 pt): `reports/` di repo
-  (untracked). Generator: `/tmp/seo-report/build.mjs` + `render.mjs`
-  (Chromium print-to-PDF). Sumber data: dump `state.json`/`queue.json`/`config.json`
-  dari container.
+- Laporan PDF 30 hari (21 halaman, 16:9 1440×810 pt):
+  `reports/2026-12-04-Laporan-Performa-SEO-Valley-Cityview-30-Hari.pdf`
+  (1,37 MB). **Generator ikut disimpan di repo**: `reports/build-laporan.mjs` +
+  `reports/render-laporan.mjs` → bisa di-regenerate kapan saja.
+- Cara regenerate:
+  ```sh
+  # 1) tarik data runtime dari container
+  NC=$(cat /tmp/vcv-c.txt)
+  for f in state queue config runs keywords; do
+    ssh ubuntu@167.114.184.98 "sudo docker exec $NC cat /app/data/$f.json" > /tmp/$f.json
+  done
+  # 2) salin file live llms (untuk ukuran di laporan)
+  curl -s https://valleycityview.id/llms.txt -o /tmp/seo-report/llms-live.txt
+  curl -s https://valleycityview.id/llms-full.txt -o /tmp/seo-report/llms-full-live.txt
+  # 3) build + render (Chromium print-to-PDF, cek overflow per halaman)
+  node /tmp/seo-report/build.mjs && node /tmp/seo-report/render3.mjs
+  ```
+- Isi 21 halaman: cover, ringkasan eksekutif, status sistem, metrik utama,
+  tayang & klik harian, **klik (drill-down per halaman/query/posisi)**,
+  posisi & cakupan indeks, **llms.txt & AI Search (apa itu + apa yang
+  diubah)**, publikasi otomatis, **status publish & progress (tayang/draf/
+  ditolak + backlog)**, peluang #1, halaman teratas, pipeline otomatis,
+  **lampiran 694 keyword (6 halaman, badge T/D/M/X)**, rekomendasi, metodologi.
+- **Model tidak bisa baca PDF** — setelah render, Always cek PNG per halaman
+  (p*.png) + cek overflow (isi < tinggi halaman - padding bawah).
 - Format acuan: PDF "Marketing Report - Valley Cityview - Meta Ads (5 Nov – 3 Des 2026)"
   (file ada di root repo, untracked) — deck Canva: cover + KPI + tabel + chart +
   temuan + rekomendasi + metodologi.
