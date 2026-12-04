@@ -2,12 +2,17 @@
 title: "Harga Perumahan Di Jawa Barat: 5 Panduan Praktis"
 slug: "harga-perumahan-di-jawa-barat"
 description: "Membandingkan harga perumahan di Jawa Barat gampang bikin pusing: satu iklan berteriak \"cicilan 1 jutaan\", brosur lain menulis ang"
-date: "2026-12-03"
+date: 2026-12-04
+updated: 2026-12-04
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Harga Perumahan Di Jawa Barat: 5 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Membandingkan harga perumahan di Jawa Barat gampang bikin pusing: satu iklan berteriak "cicilan 1 jutaan", brosur lain menulis angka yang jauh berbeda. Kuncinya cuma satu—hitung cicilan terhadap gaji bulananmu, bukan terhadap kata-kata di spanduk.

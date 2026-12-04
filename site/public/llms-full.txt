@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
-# Generated: 2026-12-03
-# Articles: 154
-# Sitemap URLs: 0
+# Generated: 2026-12-04
+# Articles: 155
+# Sitemap URLs: 174
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,60 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (154)
+## Articles (155)
+
+### Harga Perumahan Di Jawa Barat: 5 Panduan Praktis
+URL: https://valleycityview.id/blog/harga-perumahan-di-jawa-barat
+Category: harga
+Published: 2026-12-04
+Description: Membandingkan harga perumahan di Jawa Barat gampang bikin pusing: satu iklan berteriak "cicilan 1 jutaan", brosur lain menulis ang
+
+FAQ:
+  1. Apakah benar cicilan Valley Cityview Rp 3.871.000 per bulan?
+     → Ya, untuk harga Rp 599.000.000 dengan tenor 20 tahun. Angka final di akad bisa berbeda tergantung skema bank yang kamu pilih, jadi minta simulasinya tertulis dari tim penjualan.
+  2. Berapa uang muka yang harus saya siapkan?
+     → Besaran uang muka dihitung tim penjualan sesuai skema KPR yang kamu ambil. Yang bisa kamu pegang sekarang: booking fee Rp 5.000.000 dan bisa dicicil, jadi tidak perlu menyiapkan semuanya sekaligus.
+  3. Apakah harga perumahan di Jawa Barat di Padalarang akan naik?
+     → Tidak ada yang bisa menjamin itu, termasuk penjual. Belilah karena kamu butuh tempat tinggal dan cicilannya muat di anggaran, bukan karena janji kenaikan harga.
+  4. Berapa lama perjalanan ke Stasiun KCIC Padalarang dan kampus Unjani Cimahi?
+     → Sekitar 15 menit ke Stasiun KCIC Padalarang dan 10 menit ke kampus Unjani Cimahi pada kondisi lalu lintas normal. Ujilah sendiri pada jam berangkat kerja sebelum memutuskan.
+  5. Apakah saya bisa membeli kalau penghasilan saya belum besar?
+     → Bagi Rp 3.871.000 dengan penghasilan bulanan tetapmu. Kalau hasilnya melewati sepertiga, pertimbangkan tenor lebih panjang, uang muka lebih besar, atau tunda dulu—dan diskusikan angkanya dengan tim penjualan.
+
+Body:
+Membandingkan harga perumahan di Jawa Barat gampang bikin pusing: satu iklan berteriak "cicilan 1 jutaan", brosur lain menulis angka yang jauh berbeda. Kuncinya cuma satu—hitung cicilan terhadap gaji bulananmu, bukan terhadap kata-kata di spanduk.
+
+Harga perumahan di Jawa Barat lebih ditentukan akses daripada luas bangunan
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+
+Kalau kamu membandingkan harga perumahan di Jawa Barat, hal pertama yang biasanya mengubah angka adalah jarak ke titik angkut, bukan luas tanahnya. Dua rumah dengan bangunan sama bisa berbeda jauh nilainya hanya karena satu berada 15 menit dari Stasiun KCIC Padalarang, sementara yang lain harus menembus dua kali kemacetan untuk sampai ke sana.
+
+Valley Cityview di Desa Laksanamekar, Padalarang, duduk di kelas yang bisa diukur: 15 menit ke Stasiun KCIC Padalarang dan 10 menit ke kampus Unjani Cimahi. Bangunannya 45 meter persegi di atas lahan 72 meter persegi, dua kamar tidur, satu kamar mandi. Ukuran segini cukup untuk pasangan muda dengan satu anak, dan masih menyisakan halaman untuk jemuran serta motor.
+
+Contoh yang bisa kamu kerjakan minggu ini: minta tim penjualan mengirim rute dari lokasi ke stasiun, lalu tempuh sendiri rute itu pada jam 06.30 pagi. Kalau perjalanan masih di bawah 20 menit saat jam berangkat kerja, angka harga perumahan di Jawa Barat yang ditawarkan masuk akal. Kalau melar jadi 45 menit, kamu sedang membayar ilusi peta.
+
+Cicilan Rp 3.871.000 per bulan, tenor 20 tahun: apa artinya bagi gaji kamu
+
+Dengan harga Rp 599.000.000 dan tenor 20 tahun, cicilan Valley Cityview Rp 3.871.000 per bulan. Angka itu bukan angka brosur—itu angka yang harus keluar dari rekeningmu setiap bulan selama dua dekade, termasuk saat kamu sedang tidak enak badan atau anak masuk sekolah.
+
+Cara paling jujur mengujinya: bagi Rp 3.871.000 dengan penghasilan bulanan tetapmu. Kalau hasilnya di atas sepertiga, jangan paksakan. Otoritas Jasa Keuangan lewat kanal literasi keuangannya (https://sikapiuangmu.sumber resmi) berulang kali mengingatkan bahwa cicilan utang yang menumpuk di atas sepertiga penghasilan adalah sumber masalah rumah tangga, bukan sekadar soal disiplin.
+
+Perhatikan juga bahwa "cicilan 1 jutaan" di iklan biasanya berasal dari tenor yang lebih panjang atau uang muka yang jauh lebih besar—dua hal yang tidak selalu tersedia untuk pembeli rumah pertama. Minta penjual menuliskan skema KPR yang kamu dapat di atas kertas, lalu bandingkan dengan kemampuanmu sendiri, bukan dengan tetangga.
+
+Cara mengecek harga perumahan di Jawa Barat tanpa tertipu iklan
+
+Booking fee Valley Cityview Rp 5.000.000 dan bisa dicicil. Itu angka yang wajar untuk mengunci unit, tetapi jangan transfer sebelum kamu melakukan 
+
+[... truncated, full article at https://valleycityview.id/blog/harga-perumahan-di-jawa-barat]
+
+---
 
 ### Jual Beli Rumah Cimahi: 6 Panduan Praktis
 URL: https://valleycityview.id/blog/jual-beli-rumah-cimahi
