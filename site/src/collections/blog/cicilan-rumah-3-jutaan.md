@@ -2,12 +2,17 @@
 title: "Cicilan Rumah 3 Jutaan: 9 Panduan Praktis"
 slug: "cicilan-rumah-3-jutaan"
 description: "Panduan cicilan rumah 3 jutaan untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-12-03"
+date: 2026-12-04
+updated: 2026-12-04
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Cicilan Rumah 3 Jutaan: 9 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - bukit-indah-residence-cimahi
+  - cara-beli-rumah-pertama
+  - cicilan-kpr-rumah-di-bandung
 ---
 
 Cicilan rumah 3 jutaan sering dipakai iklan properti untuk menarik klik. Di Valley Cityview, angka itu bukan slogan: unit 45/72 m² di Laksanamekar, Padalarang, punya cicilan Rp 3.871.000 per bulan dengan tenor 20 tahun.

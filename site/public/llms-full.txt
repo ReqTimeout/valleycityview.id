@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-04
-# Articles: 157
-# Sitemap URLs: 176
+# Articles: 158
+# Sitemap URLs: 178
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (157)
+## Articles (158)
 
 ### Cara Beli Rumah Pertama: 7 Panduan Praktis
 URL: https://valleycityview.id/blog/cara-beli-rumah-pertama
@@ -72,6 +72,57 @@ Survei Lokasi pada Jam Berangkat Kerja
 Cara beli rumah pertama tidak selesai di ruang marketing. Datang ke Laksanamekar pada hari kerja pagi, lalu ukur sendiri rute ke Stasiun KCIC Padalarang yang tercatat 15 menit dan ke kampus 
 
 [... truncated, full article at https://valleycityview.id/blog/cara-beli-rumah-pertama]
+
+---
+
+### Cicilan Rumah 3 Jutaan: 9 Panduan Praktis
+URL: https://valleycityview.id/blog/cicilan-rumah-3-jutaan
+Category: harga
+Published: 2026-12-04
+Description: Panduan cicilan rumah 3 jutaan untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+  1. Cicilan Rp 3.871.000 itu sudah termasuk biaya apa saja?
+     → Angka itu adalah cicilan pokok KPR dari harga Rp 599.000.000 dengan tenor 20 tahun. Biaya akad di awal, serta pengeluaran bulanan seperti listrik, air, dan iuran lingkungan, dihitung terpisah.
+  2. Berapa uang muka yang perlu saya siapkan?
+     → Besar uang muka tergantung skema bank yang kamu pilih, jadi minta simulasinya secara tertulis ke tim penjualan. Booking fee Rp 5.000.000 bukan uang muka, melainkan biaya menahan unit yang bisa dicicil.
+  3. Booking fee Rp 5.000.000 bisa dicicil, maksudnya bagaimana?
+     → Pembayarannya boleh diangsur dalam beberapa kali, bukan wajib lunas di hari pertama. Tanyakan jadwal angsuran dan batas waktunya, lalu sesuaikan dengan tanggal gajianmu.
+  4. Apakah angka cicilan rumah 3 jutaan ini bisa berubah di tengah jalan?
+     → Kalau KPR-mu memakai suku bunga tetap sepanjang tenor, angsuran bulanan tidak berubah. Kalau memakai skema bunga mengambang, angsuran bisa menyesuaikan suku bunga pasar, jadi tanyakan jenisnya sebelum akad.
+  5. Benar 15 menit ke Stasiun KCIC Padalarang?
+     → Itu klaim waktu tempuh pada kondisi lalu lintas normal, bukan jaminan. Datang sendiri pada jam berangkat kerja, ukur dengan ponsel, lalu putuskan apakah angka itu masih masuk akal untuk rutinitas harianmu.
+
+Body:
+Cicilan rumah 3 jutaan sering dipakai iklan properti untuk menarik klik. Di Valley Cityview, angka itu bukan slogan: unit 45/72 m² di Laksanamekar, Padalarang, punya cicilan Rp 3.871.000 per bulan dengan tenor 20 tahun.
+
+Apa Arti Cicilan Rumah 3 Jutaan di Valley Cityview
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Angka Rp 3.871.000 per bulan itu berasal dari harga KPR Rp 599.000.000 dengan tenor 20 tahun. Artinya, selama dua dekade ke depan, uang yang keluar tiap bulan tetap di bawah empat juta. Masih masuk kategori cicilan rumah 3 jutaan, tetapi kali ini ada rincian yang bisa kamu periksa sendiri, bukan sekadar tulisan besar di spanduk.
+
+Unit yang dijual bertipe 45/72 m²: bangunan 45 meter persegi di atas lahan 72 meter persegi, dengan 2 kamar tidur dan 1 kamar mandi. Untuk pasangan yang baru menikah atau keluarga dengan satu anak, luas ini cukup untuk mulai hidup, bukan untuk pamer ruang tamu yang jarang dipakai.
+
+Yang bisa kamu kerjakan minggu ini: telepon tim penjualan dan minta tiga angka dituliskan, bukan diucapkan lewat telepon. Minta harga unit, besar uang muka, dan cicilan per bulan pada tenor 20 tahun. Kalau ketiganya sama dengan yang kamu baca di iklan, kamu punya dasar untuk lanjut. Kalau berbeda, kamu baru saja menghemat beberapa akhir pekan.
+
+Cek Rasio Cicilan Sebelum Tanda Tangan
+
+Prinsip lama yang tetap relevan: total cicilan utang sebaiknya tidak lebih dari sekitar sepertiga penghasilan bulanan. Otoritas Jasa Keuangan lewat portal literasi keuangannya berulang kali menekankan pentingnya menghitung kemampuan bayar sebelum mengambil kredit, dan KPR tidak dikecualikan dari prinsip itu ([sumber resmi)).
+
+Coba hitung sendiri dengan angka yang kamu punya. Ambil take home pay bulan lalu, lalu bagi dengan Rp 3.871.000. Kalau hasilnya tiga atau lebih, artinya cicilan menyerap sepertiga penghasilan atau kurang — posisi yang masih bisa bernapas. Kalau hasilnya dua, separuh gaji habis untuk rumah, dan kamu akan menyesal pada bulan keenam saat servis motor datang bersamaan dengan tagihan listrik.
+
+Ada satu hal yang sering dilewat: penghasilan rumah tangga bisa berubah. Kalau kamu dan pasangan sama-sama bekerja, hitung rasio cicilan rumah 3 jutaan ini dari penghasilan yang paling kecil saja, bukan dari gabungan keduanya. Cara itu terasa konservatif, tapi membuat kamu tetap bisa bayar saat salah satu kehilangan pekerjaan.
+
+Biaya di Luar Cicilan yang Sering Terlewat
+
+Booking fee di Valley Cityview Rp 5.000.000 dan bisa dicicil. Artinya, kamu tidak perlu menyiapkan uang sebesar itu sekaligus untuk mengunci unit. Tapi booking fee bukan uang muka, dan bukan pula biaya akad; ia hanya menahan unit supaya tidak dijual ke orang lain sementara kamu mengurus peng
+
+[... truncated, full article at https://valleycityview.id/blog/cicilan-rumah-3-jutaan]
 
 ---
 
