@@ -2,12 +2,17 @@
 title: "Rasio Cicilan Terhadap Gaji: 8 Panduan Praktis"
 slug: "rasio-cicilan-terhadap-gaji"
 description: "Rasio cicilan terhadap gaji adalah pembagi paling jujur sebelum Anda tanda tangan KPR: cicilan Valley Cityview Rp 3"
-date: "2026-12-03"
+date: 2026-12-04
+updated: 2026-12-04
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Rasio Cicilan Terhadap Gaji: 8 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - bukit-indah-residence-cimahi
+  - cara-beli-rumah-pertama
 ---
 
 Rasio cicilan terhadap gaji adalah pembagi paling jujur sebelum Anda tanda tangan KPR: cicilan Valley Cityview Rp 3.871.000 per bulan dibanding penghasilan bersih bulanan Anda, bukan dibanding janji iklan.

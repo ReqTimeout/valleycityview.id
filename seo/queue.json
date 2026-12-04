@@ -1746,15 +1746,16 @@
       "intent": "berapa persen gaji yang boleh habis untuk cicilan",
       "priority": 90,
       "demand_signal": "high",
-      "status": "draft",
+      "status": "published",
       "geo": null,
       "city": null,
       "provinsi": null,
       "local_anchor": null,
       "local_buyer": null,
       "added_by": "manual",
-      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-12-04",
-      "generatedAt": "2026-11-16"
+      "notes": "disetujui 2026-11-13T07:51:34+00:00 | published 2026-12-04",
+      "generatedAt": "2026-11-16",
+      "publishedAt": "2026-12-04"
     },
     {
       "keyword": "gaji 4 juta bisa ambil KPR berapa",

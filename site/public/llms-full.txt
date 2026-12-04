@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-04
-# Articles: 160
-# Sitemap URLs: 180
+# Articles: 161
+# Sitemap URLs: 181
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (160)
+## Articles (161)
 
 ### Apakah Gaji 5 Juta Bisa KPR Rumah: 5 Panduan Praktis
 URL: https://valleycityview.id/blog/apakah-gaji-5-juta-bisa-kpr-rumah
@@ -341,6 +341,63 @@ Bank Apa yang Layak Anda Telepon Minggu Ini
 Mulai dari bank rekanan developer. Mereka sudah membaca berkas proyek ini berkali-kali, tahu seluk-beluk dokumennya, dan biasanya punya alur persetujuan lebih pendek. Minta daftar bank rekanan ke tim penjualan sebelum Anda mendatangi kant
 
 [... truncated, full article at https://valleycityview.id/blog/kpr-rumah-murah-bank-apa]
+
+---
+
+### Rasio Cicilan Terhadap Gaji: 8 Panduan Praktis
+URL: https://valleycityview.id/blog/rasio-cicilan-terhadap-gaji
+Category: kpr
+Published: 2026-12-04
+Description: Rasio cicilan terhadap gaji adalah pembagi paling jujur sebelum Anda tanda tangan KPR: cicilan Valley Cityview Rp 3
+
+FAQ:
+  1. Berapa cicilan Valley Cityview per bulan?
+     → Cicilan Valley Cityview Rp 3.871.000 per bulan dengan tenor 20 tahun. Angka ini dihitung dari harga Rp 599.000.000. Cicilan tetap sampai tenor berakhir, jadi rasio cicilan terhadap gaji Anda hanya berubah jika penghasilan berubah.
+  2. Berapa booking fee-nya dan apakah bisa dicicil?
+     → Booking fee Rp 5.000.000 dan bisa dicicil. Tetap masukkan angka ini ke arus kas awal Anda. Jangan sampai booking fee menggerus dana darurat yang seharusnya tetap utuh.
+  3. Rasio cicilan terhadap gaji berapa yang aman?
+     → Di bawah 30 persen masih lapang, 30 sampai 35 persen perlu kehati-hatian, di atas 40 persen biasanya memicu pertanyaan tambahan dari bank. Hitung dari penghasilan bersih bulan paling sepi, bukan bulan terbaik.
+  4. Apakah harga Rp 599.000.000 sudah termasuk biaya lain?
+     → Belum tentu. Biaya akad, dokumen, dan pengurusan lain biasanya terpisah. Minta rincian tertulis ke tim penjualan sebelum menghitung beban bulanan secara final.
+  5. Berapa jarak ke stasiun dan kampus?
+     → Sekitar 15 menit ke Stasiun KCIC Padalarang dan 10 menit ke kampus Unjani Cimahi. Uji sendiri pada jam berangkat kerja agar gambaran rutinitas harian Anda lebih akurat.
+
+Body:
+Rasio cicilan terhadap gaji adalah pembagi paling jujur sebelum Anda tanda tangan KPR: cicilan Valley Cityview Rp 3.871.000 per bulan dibanding penghasilan bersih bulanan Anda, bukan dibanding janji iklan.
+
+Rasio cicilan terhadap gaji: angka yang jarang muncul di brosur
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+
+Brosur perumahan hampir selalu menampilkan angsuran, bukan beban. Anda melihat angka bulanan yang rapi, tapi tidak melihat berapa persen angka itu memakan penghasilan. Padahal keputusan ada di meja analis kredit, dan di sana rasio cicilan terhadap gaji jadi bahan pertimbangan pertama.
+
+Dengan harga Rp 599.000.000 dan tenor 20 tahun, cicilan Valley Cityview Rp 3.871.000 per bulan. Angka itu tetap sampai tenor berakhir. Yang berubah adalah penghasilan, biaya hidup, dan jumlah tanggungan. Karena itu rasio cicilan terhadap gaji sebaiknya dihitung ulang setiap ada perubahan pendapatan, bukan sekali saat akad.
+
+Patokan yang sering dipakai: rasio cicilan terhadap gaji di bawah 30 persen masih lapang, 30 sampai 35 persen perlu kehati-hatian, di atas 40 persen biasanya memicu pertanyaan tambahan dari bank. Otoritas Jasa Keuangan menegaskan bank wajib menilai kemampuan bayar calon debitur, bukan hanya agunan ([sumber resmi)). Angka yang Anda bagi sendiri akan diuji lagi oleh tim kredit.
+
+Coba hitung sendiri malam ini. Buka slip gaji terakhir, ambil angka yang benar-benar masuk rekening, lalu bagi Rp 3.871.000 dengan angka itu. Kalau hasilnya 0,25, seperempat gaji habis untuk cicilan sebelum listrik, transportasi, dan makan.
+
+Menghitung rasio cicilan terhadap gaji tanpa alat bantu
+
+Mulai dari angka bersih, bukan gaji bruto. Potongan BPJS, pajak, dan pinjaman lain sudah keluar dari rekening. Kalau penghasilan Anda campuran antara gaji tetap dan bonus, pakai gaji tetapnya untuk versi konservatif.
+
+Kedua, masukkan biaya di luar cicilan. Booking fee Rp 5.000.000 bisa dicicil, tapi tetap keluar dari kantong di awal. Tambahkan biaya akad, balik nama, dan pengurusan dokumen, plus pajak bumi dan bangunan tahunan yang muncul setelah serah terima. Setelah itu baru lihat sisa uang bulanan.
+
+Ketiga, sisakan ruang untuk kejadian tak enak. Rasio yang bagus bukan yang paling kecil, tapi yang masih menyisakan uang untuk servis kendaraan, obat, atau kehilangan pekerjaan sementara.
+
+Contoh konkretnya begini. Kalau cicilan Rp 3.871.000 menempati sepertiga penghasilan bersih, sisa dua pertiga harus menutup seluruh hidup. Untuk satu orang mungkin cukup. Untuk pasangan dengan satu anak dan orang tua yang ikut ditanggung, rasio cicilan terhadap gaji yang sama terasa jauh lebih berat.
+
+Kenapa angka Rp 3.871.000 terasa berbeda di tiap kantong
+
+Cicilan yang sama bisa terasa ringan 
+
+[... truncated, full article at https://valleycityview.id/blog/rasio-cicilan-terhadap-gaji]
 
 ---
 
