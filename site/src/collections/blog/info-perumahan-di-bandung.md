@@ -3,7 +3,7 @@ title: "Info Perumahan di Bandung: Yang Perlu Dicek Sebelum Membeli"
 slug: "info-perumahan-di-bandung"
 description: "Daftar periksa sebelum membeli rumah di Bandung: status lahan, akses, legalitas, cicilan, dan biaya tersembunyi."
 date: "2025-07-02"
-updated: "2025-07-02"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/info-perumahan-di-bandung.html"
 wpId: 901
@@ -198,3 +198,7 @@ imageAlt: "Info Perumahan di Bandung: Yang Perlu Dicek Sebelum Membeli — Visua
 <figure><img src="/media/curated/unit-4.webp" alt="Carport beratap kisi dari dalam rumah" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

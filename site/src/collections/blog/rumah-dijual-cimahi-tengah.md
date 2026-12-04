@@ -3,7 +3,7 @@ title: "Rumah Dijual Cimahi Tengah: 5 Panduan Praktis"
 slug: "rumah-dijual-cimahi-tengah"
 description: "Banyak orang mencari rumah dijual cimahi tengah, namun lahan terbangun di sini sangat terbatas"
 date: 2026-12-02
-updated: 2026-12-02
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -94,5 +94,6 @@ Setor uang tanda jadi Rp 5.000.000 untuk mengunci satu unit spesifik di cluster 
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

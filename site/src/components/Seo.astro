@@ -9,10 +9,13 @@ interface Props {
   /** Path of the current page, e.g. "/blog/harga-rumah/". */
   path?: string;
   image?: string;
+  imageAlt?: string;
   type?: 'website' | 'article';
   publishedTime?: string;
   modifiedTime?: string;
   noindex?: boolean;
+  /** Override meta robots, mis. "noindex, follow" untuk halaman paginasi. */
+  robots?: string;
   /** Extra JSON-LD blocks. */
   schemas?: Record<string, unknown>[];
 }
@@ -27,6 +30,7 @@ const {
   publishedTime,
   modifiedTime,
   noindex = false,
+  robots = '',
   schemas = [],
 } = Astro.props;
 
@@ -54,8 +58,9 @@ const baseline = noindex ? [] : [webPageSchema({ title: fullTitle, description, 
 <title>{fullTitle}</title>
 <meta name="description" content={description} />
 <link rel="canonical" href={canonical} />
-{noindex && <meta name="robots" content="noindex, nofollow" />}
-{!noindex && <meta name="robots" content="index, follow, max-image-preview:large" />}
+{robots && <meta name="robots" content={robots} />}
+{!robots && noindex && <meta name="robots" content="noindex, follow" />}
+{!robots && !noindex && <meta name="robots" content="index, follow, max-image-preview:large" />}
 
 <meta property="og:site_name" content={site.name} />
 <meta property="og:locale" content={site.locale} />

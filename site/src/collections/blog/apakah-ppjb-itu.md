@@ -76,5 +76,6 @@ Periksa kesesuaian luas bangunan dan tanah tipe 45/72, harga total Rp 599.000.00
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

@@ -3,7 +3,7 @@ title: "Daftar Perumahan Elit di Bandung: Apa yang Membuatnya Mahal"
 slug: "daftar-perumahan-elit-di-bandung"
 description: "Apa yang membuat satu kawasan lebih mahal dari kawasan lain: lokasi, fasilitas, atau nama pengembangnya."
 date: "2025-07-02"
-updated: "2025-07-02"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/daftar-perumahan-elit-di-bandung.html"
 wpId: 869
@@ -165,3 +165,7 @@ imageAlt: "Daftar Perumahan Elit di Bandung: Apa yang Membuatnya Mahal — Visua
 <figure><img src="/media/curated/unit-7.webp" alt="Ruang dengan jendela clerestory menghadap luar" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

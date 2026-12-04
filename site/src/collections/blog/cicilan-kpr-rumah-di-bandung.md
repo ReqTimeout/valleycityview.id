@@ -3,7 +3,7 @@ title: "Cicilan KPR Rumah Di Bandung: 5 Panduan Praktis"
 slug: "cicilan-kpr-rumah-di-bandung"
 description: "Banyak orang mencari cicilan kpr rumah di bandung dengan harapan angka bulanan tidak mencekik"
 date: 2026-11-23
-updated: 2026-11-23
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["harga"]
@@ -92,5 +92,6 @@ Banyak pembeli menyaring 'rumah di Bandung Barat' tanpa menetapkan kecamatan, la
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

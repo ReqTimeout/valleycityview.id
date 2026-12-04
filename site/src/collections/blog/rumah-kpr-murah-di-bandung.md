@@ -3,7 +3,7 @@ title: "Rumah KPR Murah Di Bandung: 8 Panduan Praktis"
 slug: "rumah-kpr-murah-di-bandung"
 description: "Mencari rumah kpr murah di bandung sering kali membingungkan karena banyak pilihan yang terlihat mirip"
 date: 2026-11-21
-updated: 2026-11-21
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["kpr"]
@@ -92,5 +92,6 @@ Siapkan dana booking sebesar Rp 5.000.000 untuk mengamankan unit pilihan Anda. H
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

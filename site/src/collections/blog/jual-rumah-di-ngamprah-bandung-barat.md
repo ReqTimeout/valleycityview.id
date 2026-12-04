@@ -3,7 +3,7 @@ title: "Jual Rumah Di Ngamprah Bandung Barat: 7 Panduan Praktis"
 slug: "jual-rumah-di-ngamprah-bandung-barat"
 description: "Banyak orang mencari jual rumah di ngamprah bandung barat tanpa tahu data dasarnya"
 date: 2026-11-28
-updated: 2026-11-28
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Desain tipe 45/72 menyediakan ruang fungsional bagi pasangan muda atau keluarga 
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

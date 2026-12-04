@@ -3,7 +3,7 @@ title: "Jual Rumah Murah Daerah Padalarang Bandung Barat: 7 Panduan Praktis"
 slug: "jual-rumah-murah-daerah-padalarang-bandung-barat"
 description: "Panduan jual rumah murah daerah padalarang bandung barat untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara m..."
 date: 2026-11-20
-updated: 2026-11-20
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Desain tipe 45/72 memaksimalkan ruang fungsional bagi pasangan muda yang baru me
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

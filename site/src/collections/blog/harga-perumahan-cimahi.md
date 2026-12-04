@@ -3,7 +3,7 @@ title: "Harga Perumahan Cimahi: 9 Panduan Praktis"
 slug: "harga-perumahan-cimahi"
 description: "Panduan harga perumahan cimahi untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
 date: 2026-11-27
-updated: 2026-11-27
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["harga"]
@@ -92,5 +92,6 @@ Sangat cocok karena jarak tempuh ke kampus dan rumah sakit relatif dekat via ger
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

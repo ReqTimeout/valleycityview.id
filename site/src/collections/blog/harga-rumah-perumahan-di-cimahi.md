@@ -3,7 +3,7 @@ title: "Harga Rumah Perumahan Di Cimahi: 9 Panduan Praktis"
 slug: "harga-rumah-perumahan-di-cimahi"
 description: "Panduan harga rumah perumahan di cimahi untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
 date: 2026-11-25
-updated: 2026-11-25
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["harga"]
@@ -92,5 +92,6 @@ Jarak dari Laksanamekar ke RS Dustira cukup terjangkau untuk komuter harian. Ban
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

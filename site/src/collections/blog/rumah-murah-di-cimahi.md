@@ -3,7 +3,7 @@ title: "Rumah Murah di Cimahi: Opsi di Bawah Rp 600 Juta"
 slug: "rumah-murah-di-cimahi"
 description: "Rumah di bawah Rp 600 juta di Cimahi dan Padalarang — apa yang Anda dapat dan apa yang perlu diterima."
 date: "2025-05-23"
-updated: "2025-05-23"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/rumah-murah-di-cimahi.html"
 wpId: 637
@@ -146,3 +146,7 @@ imageAlt: "Rumah Murah di Cimahi: Opsi di Bawah Rp 600 Juta — Visualisasi sisi
 <figure><img src="/media/curated/knowledge-1.webp" alt="Jalan masuk menuju kawasan Padalarang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee Rp 5 juta bisa dicicil. <a href="https://wa.me/6285775556783?text=Halo%2C%20saya%20tertarik%20dengan%20rumah%20di%20Valley%20Cityview.%20Boleh%20minta%20informasinya%3F" data-wa="blog" target="_blank" rel="noopener">Hubungi tim marketing Valley Cityview via WhatsApp</a> — unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

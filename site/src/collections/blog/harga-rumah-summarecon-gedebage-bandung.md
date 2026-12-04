@@ -3,7 +3,7 @@ title: "Harga Rumah Summarecon Gedebage Bandung: Rincian dan Bandingkan"
 slug: "harga-rumah-summarecon-gedebage-bandung"
 description: "Rincian harga rumah Summarecon Gedebage Bandung, lalu perbandingannya dengan Hunian di Padalarang untuk budget yang sama."
 date: "2025-07-02"
-updated: "2025-07-02"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/harga-rumah-summarecon-gedebage-bandung.html"
 wpId: 895
@@ -205,3 +205,7 @@ imageAlt: "Harga Rumah Summarecon Gedebage Bandung: Rincian dan Bandingkan — F
 <figure><img src="/media/curated/unit-7.webp" alt="Ruang dengan jendela clerestory menghadap luar" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

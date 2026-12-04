@@ -3,7 +3,7 @@ title: "Harga Perumahan Mandalika Cimahi: 6 Panduan Praktis"
 slug: "harga-perumahan-mandalika-cimahi"
 description: "Harga perumahan mandalika cimahi sering menjadi rujukan awal bagi pencari hunian di wilayah perbatasan"
 date: 2026-11-24
-updated: 2026-11-24
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["harga"]
@@ -92,5 +92,6 @@ Pastikan slip gaji atau surat keterangan usaha menunjukkan penghasilan minimal R
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

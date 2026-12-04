@@ -3,7 +3,7 @@ title: "Rumah Dekat KCIC Bandung: Hunian untuk yang Bekerja di Sekitar Padalaran
 slug: "rumah-dekat-kcic-bandung"
 description: "Hunian dekat kereta cepat Padalarang: jarak tempuh, harga, dan pilihan yang tersedia di Laksanamekar."
 date: "2025-07-03"
-updated: "2025-07-03"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/rumah-dekat-kcic-bandung.html"
 wpId: 916
@@ -178,3 +178,7 @@ imageAlt: "Rumah Dekat KCIC Bandung: Hunian untuk yang Bekerja di Sekitar Padala
 <figure><img src="/media/curated/design-24.webp" alt="Visualisasi tampak depan unit tipe 45/72 (render, bukan foto)" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

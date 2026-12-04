@@ -3,7 +3,7 @@ title: "Perumahan Murah di Bandung: Batas Harga yang Wajar di 2026"
 slug: "perumahan-murah-di-bandung"
 description: "Rentang harga rumah terjangkau di Bandung dan environs, serta apa yang membedakan unit yang layak dengan yang sekadar murah."
 date: "2025-06-20"
-updated: "2025-06-20"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-murah-di-bandung.html"
 wpId: 806
@@ -191,3 +191,7 @@ Area hijau dan taman terbuka
 
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

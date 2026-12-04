@@ -181,11 +181,17 @@ export function assembleMdx({ llmBody, prices, moneyLink, related, faq, meta, st
     : `\n\nLihat juga: [${moneyLink.anchor}](${moneyLink.url}).`;
 
   const safeRel = (related || []).filter((r) => r.slug && r.slug !== meta.slug).slice(0, 2);
-  const bacaJuga =
-    safeRel.length >= 2
-      ? '\n\n## Baca juga\n\n' +
-        safeRel.map((r) => `- [${r.title || capitalize(r.slug)}](/blog/${r.slug}/)`).join('\n')
-      : '';
+  // Link brand ke beranda. Tanpa ini 0 dari 748 artikel menunjuk ke beranda:
+  // equity 156 artikel terkubur di artikel, sementara query brand
+  // "valley city view" direbut ~10 URL lain (halaman paginasi, /privacy/).
+  // Anchor pakai nama brand → sinyal entitas untuk beranda.
+  const hasHomeLink = /\]\(\/(?:#|\)|"|\s)/.test(bodyWithCta);
+  const relatedItems = safeRel.map((r) => `- [${r.title || capitalize(r.slug)}](/blog/${r.slug}/)`);
+  const items = [
+    ...(hasHomeLink ? [] : ['- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)']),
+    ...relatedItems,
+  ];
+  const bacaJuga = items.length ? `\n\n## Baca juga\n\n${items.join('\n')}` : '';
 
   const bodyFinal = bodyWithCta + moneyLine + bacaJuga;
 

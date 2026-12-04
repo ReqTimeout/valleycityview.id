@@ -3,7 +3,7 @@ title: "Perumahan Permata Cimahi Bandung: Lokasi dan Huniannya"
 slug: "perumahan-permata-cimahi-bandung"
 description: "Tinjauan Hunian di kawasan Permata Cimahi — lokasi, unit yang tersedia, dan harga di kelasnya."
 date: "2025-06-18"
-updated: "2025-06-18"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-permata-cimahi-bandung.html"
 wpId: 789
@@ -217,3 +217,7 @@ Berada di lokasi strategis dekat pusat kota dan stasiun, banyak tersedia rumah s
 
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

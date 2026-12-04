@@ -3,7 +3,7 @@ title: "Perumahan di Bandung dengan Cicilan 3 Juta: Apakah Realistis?"
 slug: "perumahan-di-bandung-cicilan-3-juta"
 description: "Hitungan sederhana: berapa harga rumah yang bisa dibeli dengan cicilan Rp 3 juta per bulan, dan berapa harga yang benar-benar tersisa."
 date: "2025-06-20"
-updated: "2025-06-20"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-di-bandung-cicilan-3-juta.html"
 wpId: 820
@@ -191,3 +191,7 @@ imageAlt: "Perumahan di Bandung dengan Cicilan 3 Juta: Apakah Realistis? — Vis
 <figure><img src="/media/curated/unit-6.webp" alt="Kamar dengan deret jendela tinggi" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

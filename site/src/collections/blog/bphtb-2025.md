@@ -4,6 +4,7 @@ slug: "bphtb-2025"
 description: "Panduan bphtb 2025 untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
 date: "2026-11-16"
 author: "Tim Valley Cityview"
+canonical: "/blog/bphtb-2026/"
 status: draft
 tags: ["legalitas"]
 cover: "/media/curated/denah-45-72.webp"
@@ -76,5 +77,6 @@ Tidak, bank tidak akan mencairkan kredit sebelum bukti setor BPHTB diterima kare
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

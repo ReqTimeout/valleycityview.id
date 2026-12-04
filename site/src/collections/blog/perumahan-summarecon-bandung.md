@@ -3,7 +3,7 @@ title: "Perumahan Summarecon Bandung: Hunian Premium di Kota Mandiri"
 slug: "perumahan-summarecon-bandung"
 description: "Apa yang dimaksud kawasan Summarecon Bandung, berapa harga hunian di sana, dan apa alternatifnya di Padalarang."
 date: "2025-07-03"
-updated: "2025-07-03"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-summarecon-bandung.html"
 wpId: 935
@@ -201,3 +201,7 @@ imageAlt: "Perumahan Summarecon Bandung: Hunian Premium di Kota Mandiri — Visu
 <figure><img src="/media/curated/detail-3.webp" alt="Area cuci dengan pintu ke taman" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

@@ -3,7 +3,7 @@ title: "Jual Rumah Cimahi Bandung: 9 Panduan Praktis"
 slug: "jual-rumah-cimahi-bandung"
 description: "Panduan jual rumah cimahi bandung untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
 date: 2026-12-03
-updated: 2026-12-03
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Banyak calon pembeli berpenghasilan Rp 4-10 juta per bulan memilih area pinggir 
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

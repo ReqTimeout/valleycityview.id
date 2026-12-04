@@ -3,7 +3,7 @@ title: "Rumah Yang Dijual Di Bandung: 8 Panduan Praktis"
 slug: "rumah-yang-dijual-di-bandung"
 description: "Panduan rumah yang dijual di bandung untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
 date: 2026-11-30
-updated: 2026-11-30
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Tipe 45/72 menyediakan ruang hidup yang efisien untuk pasangan dengan satu atau 
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

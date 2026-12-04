@@ -3,7 +3,7 @@ title: "Harga Rumah Minimalis Bandung: 5 Panduan Praktis"
 slug: "harga-rumah-minimalis-bandung"
 description: "Mencari harga rumah minimalis bandung sering membingungkan karena rentang angkanya sangat lebar"
 date: 2026-11-22
-updated: 2026-11-22
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["harga"]
@@ -92,5 +92,6 @@ Padalarang menawarkan waktu tempuh ke kota Bandung yang lebih singkat berkat inf
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

@@ -3,7 +3,7 @@ title: "Perumahan Murah di Cihanjuang Cimahi: Opsi dengan Akses ke Kota"
 slug: "perumahan-murah-di-cihanjuang-cimahi"
 description: "Opsi hunian terjangkau di Cihanjuang Cimahi dan sekitarannya, dibanding Ciawi dan Padalarang yang aksesnya lebih dekat ke kota."
 date: "2025-05-25"
-updated: "2025-05-25"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-murah-di-cihanjuang-cimahi.html"
 wpId: 699
@@ -150,3 +150,7 @@ imageAlt: "Perumahan Murah di Cihanjuang Cimahi: Opsi dengan Akses ke Kota — V
 <figure><img src="/media/curated/unit-4.webp" alt="Carport beratap kisi dari dalam rumah" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee Rp 5 juta bisa dicicil. <a href="https://wa.me/6285775556783?text=Halo%2C%20saya%20tertarik%20dengan%20rumah%20di%20Valley%20Cityview.%20Boleh%20minta%20informasinya%3F" data-wa="blog" target="_blank" rel="noopener">Hubungi tim marketing Valley Cityview via WhatsApp</a> — unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

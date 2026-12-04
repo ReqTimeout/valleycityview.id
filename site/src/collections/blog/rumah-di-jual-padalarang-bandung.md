@@ -3,7 +3,7 @@ title: "Rumah Di Jual Padalarang Bandung: 7 Panduan Praktis"
 slug: "rumah-di-jual-padalarang-bandung"
 description: "Banyak orang mencari rumah di jual padalarang bandung, namun sering lupa menghitung biaya tersembunyi"
 date: 2026-12-01
-updated: 2026-12-01
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Desain tipe 45/72 sangat sesuai bagi pekerja pabrik dan logistik yang ingin berh
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

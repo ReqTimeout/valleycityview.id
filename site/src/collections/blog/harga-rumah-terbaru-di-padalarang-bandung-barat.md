@@ -3,7 +3,7 @@ title: "Harga Rumah Terbaru Di Padalarang Bandung Barat: 7 Panduan Praktis"
 slug: "harga-rumah-terbaru-di-padalarang-bandung-barat"
 description: "Harga rumah terbaru di Padalarang Bandung Barat sering membingungkan bagi pembeli pertama"
 date: 2026-11-18
-updated: 2026-11-18
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["harga"]
@@ -88,5 +88,6 @@ Koridor utama memang padat antara pukul 06.30 sampai 08.30 pagi setiap hari kerj
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

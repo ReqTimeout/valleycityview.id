@@ -3,7 +3,7 @@ title: "Jual Rumah Cibeureum Cimahi Selatan: 6 Panduan Praktis"
 slug: "jual-rumah-cibeureum-cimahi-selatan"
 description: "Panduan jual rumah cibeureum cimahi selatan untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
 date: 2026-12-01
-updated: 2026-12-01
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Perumahan ini berada dalam radius mudah menuju Universitas Jenderal Achmad Yani 
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

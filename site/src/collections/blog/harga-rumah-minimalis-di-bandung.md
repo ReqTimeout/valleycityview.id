@@ -3,7 +3,7 @@ title: "Harga Rumah Minimalis di Bandung: Kelas Harga dan Contohnya"
 slug: "harga-rumah-minimalis-di-bandung"
 description: "Berapa harga rumah minimalis di Bandung pada tiap kelas, dan apa yang membedakan rumah 45 m² dengan yang 72 m²."
 date: "2025-07-02"
-updated: "2025-07-02"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/harga-rumah-minimalis-di-bandung.html"
 wpId: 889
@@ -177,3 +177,7 @@ imageAlt: "Harga Rumah Minimalis di Bandung: Kelas Harga dan Contohnya — Visua
 <figure><img src="/media/curated/detail-5.webp" alt="Lereng dan jalur tol di sekitar Padalarang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

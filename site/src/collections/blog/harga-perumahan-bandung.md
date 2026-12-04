@@ -3,7 +3,7 @@ title: "Harga Perumahan Bandung: 5 Panduan Praktis"
 slug: "harga-perumahan-bandung"
 description: "Panduan harga perumahan bandung untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
 date: 2026-11-27
-updated: 2026-11-27
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["harga"]
@@ -92,5 +92,6 @@ Jika Anda bekerja di Cimahi atau Jakarta via Tol Purbaleunyi, Padalarang jauh le
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

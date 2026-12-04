@@ -97,5 +97,6 @@ Angka itu dihitung untuk tenor 20 tahun. Rincian bunga dan biaya di depan perlu 
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan KPR Rumah Di Bandung: 5 Panduan Praktis](/blog/cicilan-kpr-rumah-di-bandung/)

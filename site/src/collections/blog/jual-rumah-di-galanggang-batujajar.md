@@ -3,7 +3,7 @@ title: "Jual Rumah Di Galanggang Batujajar: 6 Panduan Praktis"
 slug: "jual-rumah-di-galanggang-batujajar"
 description: "Jika Anda mencari opsi jual rumah di galanggang batujajar, cek dulu koridor selatan Bandung Barat"
 date: 2026-11-30
-updated: 2026-11-30
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Pembeli sering membandingkan kedua kecamatan ini, namun Padalarang memiliki kone
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

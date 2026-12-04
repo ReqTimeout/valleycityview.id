@@ -3,7 +3,7 @@ title: "Perumahan di Cimahi dan Sekitar Bandung: Perbandingan Lokasi"
 slug: "perumahan-di-cimahi-bandung"
 description: "Perbandingan harga dan akses kawasan Cimahi, Padalarang, dan Bandung Barat untuk pembeli rumah pertama."
 date: "2025-06-18"
-updated: "2025-06-18"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-di-cimahi-bandung.html"
 wpId: 766
@@ -194,3 +194,7 @@ imageAlt: "Perumahan di Cimahi dan Sekitar Bandung: Perbandingan Lokasi — Visu
 <figure><img src="/media/curated/unit-5.webp" alt="Kamar kosong dengan jendela sudut" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

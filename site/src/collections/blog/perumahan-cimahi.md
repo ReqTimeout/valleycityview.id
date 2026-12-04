@@ -3,7 +3,7 @@ title: "Perumahan di Cimahi: Kriteria Dasar sebelum Menentukan Lokasi"
 slug: "perumahan-cimahi"
 description: "Lima pertanyaan yang menentukan Anda mencari hunian di Cimahi atau Padalarang, sebelum melihat harga."
 date: "2025-06-18"
-updated: "2025-06-18"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-cimahi.html"
 wpId: 783
@@ -192,3 +192,7 @@ imageAlt: "Perumahan di Cimahi: Kriteria Dasar sebelum Menentukan Lokasi — Vis
 <figure><img src="/media/curated/unit-5.webp" alt="Kamar kosong dengan jendela sudut" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

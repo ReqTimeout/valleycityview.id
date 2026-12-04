@@ -3,7 +3,7 @@ title: "Cluster Emily Summarecon Bandung: Harga dan Alternatif di Padalarang"
 slug: "cluster-emily-summarecon-bandung"
 description: "Rincian harga rumah di Cluster Emily Summarecon Bandung, lalu perbandingan dengan Hunian view lembah di Padalarang."
 date: "2025-07-05"
-updated: "2025-07-05"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/cluster-emily-summarecon-bandung.html"
 wpId: 997
@@ -162,3 +162,7 @@ imageAlt: "Cluster Emily Summarecon Bandung: Harga dan Alternatif di Padalarang 
 <figure><img src="/media/curated/unit-6.webp" alt="Kamar dengan deret jendela tinggi" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

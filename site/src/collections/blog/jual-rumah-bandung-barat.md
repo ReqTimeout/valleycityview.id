@@ -3,7 +3,7 @@ title: "Jual Rumah Bandung Barat: 7 Panduan Praktis"
 slug: "jual-rumah-bandung-barat"
 description: "Ketika mencari opsi jual rumah bandung barat, banyak pembeli pertama terjebak pada luas lahan tanpa memahami dinamika wilayah"
 date: 2026-12-02
-updated: 2026-12-02
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Bank biasanya meminta bukti penghasilan stabil antara Rp 4 hingga 10 juta per bu
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

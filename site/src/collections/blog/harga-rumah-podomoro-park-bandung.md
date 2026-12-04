@@ -3,7 +3,7 @@ title: "Harga Rumah Podomoro Park Bandung: Rincian Biaya"
 slug: "harga-rumah-podomoro-park-bandung"
 description: "Rincian harga rumah di Podomoro Park Bandung beserta simulasi cicilannya, tanpa angka yang dilebih-lebihkan."
 date: "2025-07-03"
-updated: "2025-07-03"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/harga-rumah-podomoro-park-bandung.html"
 wpId: 946
@@ -184,3 +184,7 @@ imageAlt: "Harga Rumah Podomoro Park Bandung: Rincian Biaya — Visualisasi kama
 <figure><img src="/media/curated/detail-7.webp" alt="Ruang terang dengan jendela tinggi" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

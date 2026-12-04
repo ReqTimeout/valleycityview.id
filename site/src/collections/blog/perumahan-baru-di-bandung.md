@@ -3,7 +3,7 @@ title: "Perumahan Baru di Bandung: Apa yang Perlu Diperhatikan"
 slug: "perumahan-baru-di-bandung"
 description: "Keunggulan dan risiko membeli unit baru di Bandung, dari status pembangunan sampai rencana akses jalan."
 date: "2025-07-01"
-updated: "2025-07-01"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-baru-di-bandung.html"
 wpId: 835
@@ -191,3 +191,7 @@ imageAlt: "Perumahan Baru di Bandung: Apa yang Perlu Diperhatikan — Visualisas
 <figure><img src="/media/curated/design-24.webp" alt="Visualisasi tampak depan unit tipe 45/72 (render, bukan foto)" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

@@ -3,7 +3,7 @@ title: "Perumahan di Cimahi: Rekomendasi Hunian untuk Keluarga Awal"
 slug: "perumahan-di-cimahi"
 description: "Pilihan hunian di Cimahi dan Padalarang untuk keluarga yang baru memulai, dari Rp 599 juta."
 date: "2025-05-25"
-updated: "2025-05-25"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-di-cimahi.html"
 wpId: 653
@@ -148,3 +148,7 @@ imageAlt: "Perumahan di Cimahi: Rekomendasi Hunian untuk Keluarga Awal — Visua
 <figure><img src="/media/curated/unit-5.webp" alt="Kamar kosong dengan jendela sudut" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee Rp 5 juta bisa dicicil. <a href="https://wa.me/6285775556783?text=Halo%2C%20saya%20tertarik%20dengan%20rumah%20di%20Valley%20Cityview.%20Boleh%20minta%20informasinya%3F" data-wa="blog" target="_blank" rel="noopener">Hubungi tim marketing Valley Cityview via WhatsApp</a> — unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

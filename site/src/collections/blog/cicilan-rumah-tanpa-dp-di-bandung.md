@@ -3,7 +3,7 @@ title: "Cicilan Rumah Tanpa DP di Bandung: Syarat dan Risikonya"
 slug: "cicilan-rumah-tanpa-dp-di-bandung"
 description: "Bagaimana skema tanpa uang muka bekerja, syarat pengajuannya, dan bagian yang biasanya tidak disebut di materi promosi."
 date: "2025-07-02"
-updated: "2025-07-02"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/cicilan-rumah-tanpa-dp-di-bandung.html"
 wpId: 857
@@ -173,3 +173,7 @@ imageAlt: "Cicilan Rumah Tanpa DP di Bandung: Syarat dan Risikonya — Visualisa
 <figure><img src="/media/curated/unit-3.webp" alt="Dapur dengan pintu langsung ke halaman belakang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

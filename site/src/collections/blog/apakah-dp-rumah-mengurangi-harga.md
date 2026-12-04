@@ -80,5 +80,6 @@ Cek slip gaji, hitung cicilan Rp 3.871.000 per bulan, dan survei lokasi saat jam
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan KPR Rumah Di Bandung: 5 Panduan Praktis](/blog/cicilan-kpr-rumah-di-bandung/)

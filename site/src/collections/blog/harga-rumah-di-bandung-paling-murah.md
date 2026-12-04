@@ -3,7 +3,7 @@ title: "Harga Rumah Di Bandung Paling Murah: 7 Panduan Praktis"
 slug: "harga-rumah-di-bandung-paling-murah"
 description: "Mencari harga rumah di bandung paling murah sering membuat calon pembeli bingung"
 date: 2026-11-20
-updated: 2026-11-20
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["harga"]
@@ -92,5 +92,6 @@ Hubungi tim marketing untuk menjadwalkan survei lokasi tipe 45/72 dalam tujuh ha
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

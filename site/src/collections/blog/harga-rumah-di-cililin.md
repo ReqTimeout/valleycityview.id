@@ -3,7 +3,7 @@ title: "Harga Rumah Di Cililin: 7 Panduan Praktis"
 slug: "harga-rumah-di-cililin"
 description: "Banyak calon pembeli mencari harga rumah di cililin karena penasaran dengan pasar Bandung Barat"
 date: 2026-11-21
-updated: 2026-11-21
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["harga"]
@@ -92,5 +92,6 @@ Proses kepemilikan dimulai dengan pembayaran awal Rp 5.000.000 saja untuk mengam
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

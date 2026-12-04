@@ -3,7 +3,7 @@ title: "Perumahan Dekat Stasiun Whoosh Padalarang: 9 Panduan Praktis"
 slug: "perumahan-dekat-stasiun-whoosh-padalarang"
 description: "Perumahan dekat stasiun whoosh padalarang sering dijual dengan janji lima belas menit"
 date: 2026-11-16
-updated: 2026-11-16
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Tipe 45/72 berarti luas bangunan 45 meter persegi dengan tanah 72 meter persegi,
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

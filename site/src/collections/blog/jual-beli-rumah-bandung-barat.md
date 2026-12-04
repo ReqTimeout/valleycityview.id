@@ -3,7 +3,7 @@ title: "Jual Beli Rumah Bandung Barat: 6 Panduan Praktis"
 slug: "jual-beli-rumah-bandung-barat"
 description: "Panduan jual beli rumah bandung barat untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
 date: 2026-11-28
-updated: 2026-11-28
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Lokasi Laksanamekar menawarkan ruang hidup lebih luas dengan tanah milik sendiri
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

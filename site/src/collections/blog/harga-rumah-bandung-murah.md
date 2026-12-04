@@ -3,7 +3,7 @@ title: "Harga Rumah Bandung Murah: 8 Panduan Praktis"
 slug: "harga-rumah-bandung-murah"
 description: "Satu pertanyaan sering muncul saat mencari harga rumah bandung murah: apakah angka yang terlihat di iklan benar-benar terjangkau"
 date: 2026-11-21
-updated: 2026-11-21
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["harga"]
@@ -92,5 +92,6 @@ Lembang menawarkan pemandangan pegunungan tetapi akses transportasi umum sangat 
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

@@ -3,7 +3,7 @@ title: "Rumah Cicilan Murah Di Bandung: 8 Panduan Praktis"
 slug: "rumah-cicilan-murah-di-bandung"
 description: "Rumah cicilan murah di bandung sering jadi jebakan jika hitungan dasar diabaikan"
 date: 2026-11-23
-updated: 2026-11-23
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["harga"]
@@ -92,5 +92,6 @@ Langkah pertama adalah melakukan survei lokasi untuk memverifikasi kondisi lingk
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

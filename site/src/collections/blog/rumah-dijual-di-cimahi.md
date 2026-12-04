@@ -3,7 +3,7 @@ title: "Rumah Dijual di Cimahi: Cara Menemukan Unit yang Sesuai"
 slug: "rumah-dijual-di-cimahi"
 description: "Cara mencari rumah dijual di Cimahi dan Padalarang yang sesuai budget, termasuk hal-hal nonnegotiable yang perlu dicek."
 date: "2025-05-23"
-updated: "2025-05-23"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/rumah-dijual-di-cimahi.html"
 wpId: 631
@@ -148,3 +148,7 @@ imageAlt: "Rumah Dijual di Cimahi: Cara Menemukan Unit yang Sesuai — Visualisa
 <figure><img src="/media/curated/unit-3.webp" alt="Dapur dengan pintu langsung ke halaman belakang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee Rp 5 juta bisa dicicil. <a href="https://wa.me/6285775556783?text=Halo%2C%20saya%20tertarik%20dengan%20rumah%20di%20Valley%20Cityview.%20Boleh%20minta%20informasinya%3F" data-wa="blog" target="_blank" rel="noopener">Hubungi tim marketing Valley Cityview via WhatsApp</a> — unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

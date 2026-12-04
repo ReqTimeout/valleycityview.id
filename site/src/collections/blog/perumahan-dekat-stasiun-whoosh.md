@@ -3,7 +3,7 @@ title: "Perumahan Dekat Stasiun Whoosh: 7 Panduan Praktis"
 slug: "perumahan-dekat-stasiun-whoosh"
 description: "Perumahan dekat stasiun whoosh di Padalarang menawarkan waktu tempuh ke Jakarta di bawah satu jam"
 date: 2026-11-17
-updated: 2026-11-17
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Keunggulan utamanya adalah kedekatan dengan infrastruktur transportasi modern be
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

@@ -16,6 +16,10 @@ const blog = defineCollection({
     // Set from ../audit/posts.json (Fase 10 gate): duplicate-topic posts
     // 301 to their canonical post instead of rendering.
     redirectTo: z.string().optional(),
+    // URL kanonik alternatif (tanpa garis miring di akhir). Dipakai untuk
+    // menggabungkan artikel yang isinya nyaris sama (mis. artikel BPHTB
+    // tahun lama vs tahun terbaru) supaya sinyal tidak tersebar ke dua URL.
+    canonical: z.string().optional(),
     cover: z.string().optional(),
     // Image SEO (port sbdental): alt unik "judul — caption aset". Wajib ada di
     // schema — key di luar zod di-strip diam-diam (lihat catatan related).

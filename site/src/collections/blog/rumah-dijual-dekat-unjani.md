@@ -3,7 +3,7 @@ title: "Rumah Dijual Dekat Unjani: 6 Panduan Praktis"
 slug: "rumah-dijual-dekat-unjani"
 description: "Saat mencari rumah dijual dekat unjani, banyak keluarga muda Cimahi bingung memilih unit baru"
 date: 2026-12-03
-updated: 2026-12-03
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Pastikan dokumen jual beli mencakup sertifikat hak milik atas nama pengembang se
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

@@ -28,6 +28,15 @@ export async function getStaticPaths({ paginate }: { paginate: PaginateFunction 
 const { page } = Astro.props as { page: Page<CollectionEntry<'blog'>> };
 const posts = page.data;
 
+// Daftar lengkap SEMUA artikel terbit. Dipakai sebagai "hub" di halaman 1:
+// tanpa ini, artikel di halaman 10 hanya punya 1 inbound link (halaman
+// paginasinya) — Google discovers tapi chooses not to index ("Discovered -
+// currently not indexed" = 83 URL). Satu hub terindeks memberi setiap
+// artikel inbound link dari halaman yang sudah kuat.
+const allPublished = (
+  await getCollection('blog', ({ data }) => data.status === 'publish' && !data.redirectTo)
+).sort((a, b) => (b.data.updated || b.data.date).getTime() - (a.data.updated || a.data.date).getTime());
+
 const formatDate = (date: Date) =>
   new Intl.DateTimeFormat('id-ID', {
     day: 'numeric',
@@ -44,8 +53,13 @@ const [featured, ...rest] = page.currentPage === 1 ? posts : [];
 const cards = page.currentPage === 1 ? rest : posts;
 
 const path = page.currentPage === 1 ? '/blog/' : `/blog/${page.currentPage}/`;
+// Halaman 2+ canonical ke halaman 1: tidak ada konten unik di sana, dan
+// sebelumnya /blog/6/ & /blog/10/ mengambil query brand "valley city view".
+const canonicalPath = '/blog/';
 
-const schemas = [
+// Schema Blog hanya di halaman 1. Di halaman 2..N schema-nya menduplikasi
+// blogPost yang sama persis -> 60+ salinan markup untuk satu blog.
+const schemas = page.currentPage === 1 ? [
   {
     '@context': 'https://schema.org',
     '@type': 'Blog',
@@ -62,7 +76,7 @@ const schemas = [
       image: `${site.origin}${post.data.cover ?? '/media/curated/design-45.webp'}`,
     })),
   },
-];
+] : [];
 ---
 
 <Base
@@ -70,7 +84,7 @@ const schemas = [
     ? 'Blog Hunian di Cimahi & Padalarang'
     : `Blog Hunian di Cimahi & Padalarang — Halaman ${page.currentPage}`}
   description="Panduan memilih hunian di Cimahi, Padalarang, dan Bandung Barat — harga, cicilan KPR, akses, dan tips agar keputusan beli rumah tidak menyesal."
-  path={path}
+  path={canonicalPath}
   schemas={schemas}
 >
   <Seo
@@ -79,7 +93,8 @@ const schemas = [
       ? 'Blog Hunian di Cimahi & Padalarang'
       : `Blog Hunian di Cimahi & Padalarang — Halaman ${page.currentPage}`}
     description="Panduan memilih hunian di Cimahi, Padalarang, dan Bandung Barat — harga, cicilan KPR, akses, dan tips agar keputusan beli rumah tidak menyesal."
-    path={path}
+    path={canonicalPath}
+    robots={page.currentPage > 1 ? 'noindex, follow' : ''}
     schemas={schemas}
   />
 
@@ -199,6 +214,37 @@ const schemas = [
           )
         }
       </nav>
+
+      {/*
+        HUB INDEKS — daftar lengkap artikel terbit.
+        fenced: 748 artikel dengan tepat 1 inbound link (halaman paginasinya)
+        membuat Google "Discovered - currently not indexed". Satu halaman
+        terindeks yang memuat semua tautan memberi setiap artikel sinyal
+        crawl + equity yang jauh lebih baik. noindex,follow TIDAK dipakai di
+        sini — halaman ini justru harus terindeks.
+      */}
+      {page.currentPage === 1 && allPublished.length > 0 && (
+        <section class="section blog-hub">
+          <div class="shell">
+            <h2 class="blog-hub__title">Daftar lengkap artikel ({allPublished.length})</h2>
+            <p class="blog-hub__lead">
+              Harga, cicilan KPR, legalitas, akses lokasi, dan proses beli — semua
+              dalam satu daftar. Pilih topik yang paling dekat dengan pertanyaan
+              Anda.
+            </p>
+            <details class="blog-hub__box">
+              <summary>Tampilkan semua {allPublished.length} artikel</summary>
+              <ul class="blog-hub__list">
+                {allPublished.map((post) => (
+                  <li>
+                    <a href={`/blog/${post.data.slug}/`}>{post.data.title}</a>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          </div>
+        </section>
+      )}
     </div>
   </section>
 
@@ -221,6 +267,51 @@ const schemas = [
 </Base>
 
 <style>
+
+  .blog-hub {
+    padding-block: var(--s-6);
+  }
+
+  .blog-hub__title {
+    font-size: var(--text-2xl);
+    margin-bottom: var(--s-2);
+  }
+
+  .blog-hub__lead {
+    color: var(--text-muted);
+    max-width: 62ch;
+    margin-bottom: var(--s-4);
+  }
+
+  .blog-hub__box {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: var(--s-4);
+    background: var(--surface);
+  }
+
+  .blog-hub__box summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .blog-hub__list {
+    margin-top: var(--s-4);
+    columns: 3 240px;
+    column-gap: var(--s-5);
+    list-style: none;
+    padding: 0;
+  }
+
+  .blog-hub__list li {
+    break-inside: avoid;
+    padding-block: var(--s-1);
+    font-size: var(--text-sm);
+  }
+
+  .blog-hub__list a:hover {
+    text-decoration: underline;
+  }
 
   .blog-head {
     position: relative;

@@ -3,7 +3,7 @@ title: "Harga Rumah Bandung City Light: 6 Panduan Praktis"
 slug: "harga-rumah-bandung-city-light"
 description: "Banyak calon pembeli mencari harga rumah bandung city light untuk membandingkan opsi di Bandung Barat"
 date: 2026-12-02
-updated: 2026-12-02
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["harga"]
@@ -92,5 +92,6 @@ Pilih Padalarang jika prioritas Anda adalah akses kerja ke Bandung atau Cimahi v
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

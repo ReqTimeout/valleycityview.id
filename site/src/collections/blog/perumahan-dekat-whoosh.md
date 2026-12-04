@@ -3,7 +3,7 @@ title: "Perumahan Dekat Whoosh: 5 Panduan Praktis"
 slug: "perumahan-dekat-whoosh"
 description: "Perumahan dekat whoosh di Laksanamekar menawarkan akses cepat ke stasiun Padalarang"
 date: 2026-12-03
-updated: 2026-12-03
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Kawasan ini menyerap banyak pekerja muda industri dan pergudangan yang sebelumny
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

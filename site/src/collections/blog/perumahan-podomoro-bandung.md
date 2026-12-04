@@ -3,7 +3,7 @@ title: "Perumahan Podomoro Bandung: Mana yang Lebih Cocok untuk Anda?"
 slug: "perumahan-podomoro-bandung"
 description: "Perbandingan antar klaster Podomoro di Bandung berdasarkan harga, akses, dan tipe unit."
 date: "2025-07-03"
-updated: "2025-07-03"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-podomoro-bandung.html"
 wpId: 940
@@ -211,3 +211,7 @@ Area hijau dan taman terbuka
 
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

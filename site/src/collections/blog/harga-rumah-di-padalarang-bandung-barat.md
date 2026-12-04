@@ -3,7 +3,7 @@ title: "Harga Rumah Di Padalarang Bandung Barat: 8 Panduan Praktis"
 slug: "harga-rumah-di-padalarang-bandung-barat"
 description: "Panduan harga rumah di padalarang bandung barat untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membanding..."
 date: 2026-11-18
-updated: 2026-11-18
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["harga"]
@@ -92,5 +92,6 @@ Koridor jalan raya Padalarang-Cimahi memang padat pada jam sibuk pagi hari. Namu
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

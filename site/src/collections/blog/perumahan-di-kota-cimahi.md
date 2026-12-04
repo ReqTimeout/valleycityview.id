@@ -3,7 +3,7 @@ title: "Perumahan di Kota Cimahi: Apa yang Bisa Anda Dapatkan di Sana"
 slug: "perumahan-di-kota-cimahi"
 description: "Kawasan Cimahi Tengah, apartemen dan rumah, serta rentang harga yang bisa diharapkan di area kota."
 date: "2025-06-18"
-updated: "2025-06-18"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-di-kota-cimahi.html"
 wpId: 746
@@ -190,3 +190,7 @@ imageAlt: "Perumahan di Kota Cimahi: Apa yang Bisa Anda Dapatkan di Sana — Fot
 <figure><img src="/media/curated/knowledge-1.webp" alt="Jalan masuk menuju kawasan Padalarang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

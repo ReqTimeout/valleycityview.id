@@ -3,7 +3,7 @@ title: "Jual Rumah Bandung Tengah Kota: 9 Panduan Praktis"
 slug: "jual-rumah-bandung-tengah-kota"
 description: "Banyak orang mencari \"jual rumah bandung tengah kota\", namun pasokan baru justru terkonsentrasi di koridor selatan Padalarang"
 date: 2026-11-30
-updated: 2026-11-30
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Jaraknya sangat dekat dengan pusat pemerintahan dan bisnis Cimahi melalui jalur 
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

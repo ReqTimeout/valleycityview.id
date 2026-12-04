@@ -3,7 +3,7 @@ title: "KPR di Bandung: Cara Menghitung Cicilan dan Memilih Tenor"
 slug: "kpr-di-bandung"
 description: "Langkah menghitung cicilan KPR sendiri, memilih tenor, dan menentukan uang muka yang tidak memberatkan bulanan Anda."
 date: "2025-07-02"
-updated: "2025-07-02"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/kpr-di-bandung.html"
 wpId: 907
@@ -180,3 +180,7 @@ imageAlt: "KPR di Bandung: Cara Menghitung Cicilan dan Memilih Tenor — Visuali
 <figure><img src="/media/curated/unit-3.webp" alt="Dapur dengan pintu langsung ke halaman belakang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

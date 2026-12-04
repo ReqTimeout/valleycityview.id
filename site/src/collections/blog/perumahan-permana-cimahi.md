@@ -3,7 +3,7 @@ title: "Perumahan Permana Cimahi: Hunian di Cimahi Utara"
 slug: "perumahan-permana-cimahi"
 description: "Lokasi, unit, dan harga Permana Cimahi di Cimahi Utara, serta jaraknya ke jalur tol dan pusat kota."
 date: "2025-06-16"
-updated: "2025-06-16"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-permana-cimahi.html"
 wpId: 739
@@ -172,3 +172,7 @@ imageAlt: "Perumahan Permana Cimahi: Hunian di Cimahi Utara — Visualisasi hala
 <figure><img src="/media/curated/detail-7.webp" alt="Ruang terang dengan jendela tinggi" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

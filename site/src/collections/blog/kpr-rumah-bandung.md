@@ -3,7 +3,7 @@ title: "KPR Rumah di Bandung: Langkah dari Simulasi sampai Ajukan"
 slug: "kpr-rumah-bandung"
 description: "Langkah praktis: dari simulasi angka, cek berkas, sampai pengajuan KPR Anda."
 date: "2025-07-01"
-updated: "2025-07-01"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/kpr-rumah-bandung.html"
 wpId: 829
@@ -189,3 +189,7 @@ imageAlt: "KPR Rumah di Bandung: Langkah dari Simulasi sampai Ajukan — Visuali
 <figure><img src="/media/curated/detail-5.webp" alt="Lereng dan jalur tol di sekitar Padalarang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

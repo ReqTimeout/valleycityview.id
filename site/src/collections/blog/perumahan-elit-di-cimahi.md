@@ -3,7 +3,7 @@ title: "Perumahan Elit di Cimahi: Klasifikasi Harga dan Fasilitas"
 slug: "perumahan-elit-di-cimahi"
 description: "Kelas harga dan fasilitas di perumahan elit Cimahi, serta opsi yang memiliki view sama tetapi bisa diakses lebih murah."
 date: "2025-05-25"
-updated: "2025-05-25"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-elit-di-cimahi.html"
 wpId: 680
@@ -174,3 +174,7 @@ imageAlt: "Perumahan Elit di Cimahi: Klasifikasi Harga dan Fasilitas — Visuali
 <figure><img src="/media/curated/detail-7.webp" alt="Ruang terang dengan jendela tinggi" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee Rp 5 juta bisa dicicil. <a href="https://wa.me/6285775556783?text=Halo%2C%20saya%20tertarik%20dengan%20rumah%20di%20Valley%20Cityview.%20Boleh%20minta%20informasinya%3F" data-wa="blog" target="_blank" rel="noopener">Hubungi tim marketing Valley Cityview via WhatsApp</a> — unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

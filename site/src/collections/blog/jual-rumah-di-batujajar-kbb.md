@@ -3,7 +3,7 @@ title: "Jual Rumah Di Batujajar Kbb: 8 Panduan Praktis"
 slug: "jual-rumah-di-batujajar-kbb"
 description: "Jika Anda mencari jual rumah di batujajar kbb, pahami dulu bahwa pasokan hunian baru terkonsentrasi di koridor selatan"
 date: 2026-11-29
-updated: 2026-11-29
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Lokasi ini berada di pita pertumbuhan selatan yang terhubung langsung via tol Pa
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

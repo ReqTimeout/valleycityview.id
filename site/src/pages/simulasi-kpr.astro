@@ -8,18 +8,58 @@ import KprSimulator from '../components/KprSimulator.svelte';
 import { site, waLink, waMessages } from '../data/site';
 
 const p = site.pricing;
+
+// FAQ dicerminkan sebagai schema.org/FAQPage. Halaman ini punya impressions
+// tertinggi kedua (59) dengan 0 klik — rich result + cuplikan yang menjawab
+// pertanyaan adalah lever CTR paling murah di halaman intent tinggi.
+const faq = [
+  {
+    q: 'Berapa cicilan KPR rumah Valley Cityview per bulan?',
+    a: 'Dengan harga KPR Rp 599.000.000, tenor 20 tahun, dan bunga acuan 4,75 %, cicilannya sekitar Rp 3.871.000 per bulan. Angka ini sama persis dengan perhitungan di simulator di atas.',
+  },
+  {
+    q: 'Harga rumah Valley Cityview berapa, dan berapa uang mukanya?',
+    a: 'Harga KPR unit tipe 45/72 adalah Rp 599.000.000. Geser slider uang muka di simulator untuk melihat cicilan pada berapa pun jumlah uang muka, lalu bawa hasilnya ke tim kami supaya dicocokkan dengan profil bank Anda.',
+  },
+  {
+    q: 'Apakah booking fee Valley Cityview bisa dicicil?',
+    a: 'Bisa. Booking fee Rp 5.000.000 bisa dicicil. Minta jadwal cicilannya secara tertulis ke tim penjualan supaya tidak ada selisih paham di kemudian hari.',
+  },
+  {
+    q: 'Berapa luas rumah dan berapa kamarnya?',
+    a: 'Bangunan 45 m² di atas lahan 72 m², dengan dua kamar tidur dan satu kamar mandi. Punya carport dan halaman depan dan belakang.',
+  },
+  {
+    q: 'Di mana lokasi Valley Cityview dan seberapa jauh dari Padalarang dan Cimahi?',
+    a: 'Berada di Desa Laksanamekar, Padalarang, Cimahi. Sekitar 15 menit ke Stasiun KCIC Padalarang dan 10 menit ke kampus Unjani Cimahi. Uji sendiri jarak tempuhnya pada jam berangkat kerja, bukan hari Minggu.',
+  },
+] as const;
+
+const schemas = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: item.a },
+    })),
+  },
+];
 ---
 
 <Base
-  title="Simulasi KPR Valley Cityview — Hitung Cicilannya Sendiri"
-  description="Hitung cicilan KPR rumah Valley Cityview tipe 45/72 m² di Padalarang, Cimahi. Harga Rp 599 juta, cicilan sekitar Rp 3.871.000 per bulan. Geser sendiri angkanya."
+  title="Simulasi Cicilan KPR — Hitung Sendiri | Valley Cityview"
+  description="Hitung cicilan KPR rumah Valley Cityview tipe 45/72 m² di Padalarang, Cimahi: Rp 599 juta, cicilan Rp 3.871.000/bulan tenor 20 tahun. Geser uang muka dan bunganya sendiri."
   path="/simulasi-kpr/"
+  schemas={schemas}
 >
   <Seo
     slot="head"
-    title="Simulasi KPR Valley Cityview — Hitung Cicilannya Sendiri"
-    description="Hitung cicilan KPR rumah Valley Cityview tipe 45/72 m² di Padalarang, Cimahi. Harga Rp 599 juta, cicilan sekitar Rp 3.871.000 per bulan. Geser sendiri angkanya."
+    title="Simulasi Cicilan KPR — Hitung Sendiri | Valley Cityview"
+    description="Hitung cicilan KPR rumah Valley Cityview tipe 45/72 m² di Padalarang, Cimahi: Rp 599 juta, cicilan Rp 3.871.000/bulan tenor 20 tahun. Geser uang muka dan bunganya sendiri."
     path="/simulasi-kpr/"
+    schemas={schemas}
   />
 
   <section class="section kpr-hero">
@@ -88,6 +128,21 @@ const p = site.pricing;
         </div>
       </div>
 
+
+      <div class="section-head" data-reveal>
+        <p class="eyebrow">Pertanyaan Umum</p>
+        <h2>Yang paling sering ditanya soal cicilan</h2>
+      </div>
+
+      <div class="faq-list" data-reveal>
+        {faq.map((item) => (
+          <div class="faq-item">
+            <h3>{item.q}</h3>
+            <p>{item.a}</p>
+          </div>
+        ))}
+      </div>
+
       <div class="kpr-cta" data-reveal>
         <div>
           <h3>Mau tahu angkanya untuk profil bank Anda?</h3>
@@ -106,6 +161,22 @@ const p = site.pricing;
 </Base>
 
 <style>
+
+  .faq-list {
+    display: grid;
+    gap: var(--s-4);
+    margin-block: var(--s-4) var(--s-6);
+  }
+
+  .faq-item {
+    border-left: 3px solid var(--accent);
+    padding-left: var(--s-4);
+  }
+
+  .faq-item h3 {
+    font-size: var(--text-lg);
+    margin-bottom: var(--s-2);
+  }
 
   .kpr-hero {
     position: relative;

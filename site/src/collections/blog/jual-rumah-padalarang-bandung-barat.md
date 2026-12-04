@@ -3,7 +3,7 @@ title: "Jual Rumah Padalarang Bandung Barat: 9 Panduan Praktis"
 slug: "jual-rumah-padalarang-bandung-barat"
 description: "Saat mencari opsi jual rumah padalarang bandung barat, banyak pembeli pertama terjebak pada harga saja"
 date: 2026-11-28
-updated: 2026-11-28
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Koridor utama memang padat pada jam sibuk 06.30 hingga 08.30 pagi setiap hari ke
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

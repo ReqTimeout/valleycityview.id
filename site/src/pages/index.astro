@@ -165,6 +165,14 @@ const schemas = [
       longitude: 107.546,
     },
     openingHours: 'Mo-Sa 09:00-18:00',
+    // sameAs = entity reinforcement. Query brand "valley city view" punya
+    // SERP dengan ~10 URL lain (halaman paginasi, /privacy/, artikel) —
+    // tanpa sameAs, sinyal entitas brand tersebar ke mana-mana.
+    sameAs: [
+      site.social.facebook,
+      site.social.instagram,
+      site.social.tiktok,
+    ],
   },
   {
     '@context': 'https://schema.org',
@@ -179,7 +187,7 @@ const schemas = [
 ---
 
 <Base
-  title="Perumahan Valley Cityview di Cimahi — Rumah 45/72 dari Rp 599 Juta"
+  title="Valley Cityview Padalarang — Perumahan Tipe 45/72 dari Rp 599 Juta"
   description="Valley Cityview, perumahan tipe 45/72 m² di Laksanamekar, Padalarang, Cimahi. 15 menit ke KCIC, panorama lembah hijau, KPR Rp 599 juta, cicilan Rp 3.871.000 per bulan."
   path="/"
   image="/media/curated/design-45.webp"
@@ -188,7 +196,7 @@ const schemas = [
 >
   <Seo
     slot="head"
-    title="Perumahan Valley Cityview di Cimahi — Rumah 45/72 dari Rp 599 Juta"
+    title="Valley Cityview Padalarang — Perumahan Tipe 45/72 dari Rp 599 Juta"
     description="Valley Cityview, perumahan tipe 45/72 m² di Laksanamekar, Padalarang, Cimahi. 15 menit ke KCIC, panorama lembah hijau, KPR Rp 599 juta, cicilan Rp 3.871.000 per bulan."
     path="/"
     image="/media/curated/hero-unit-depan.webp"

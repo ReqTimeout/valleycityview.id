@@ -3,7 +3,7 @@ title: "Jual Rumah Di Sarijadi Bandung Paling Murah: 6 Panduan Praktis"
 slug: "jual-rumah-di-sarijadi-bandung-paling-murah"
 description: "Pencarian \"jual rumah di sarijadi bandung paling murah\" sering mengarah ke Bandung Barat"
 date: 2026-11-25
-updated: 2026-11-25
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Pembeli yang menyaring tanpa menetapkan kecamatan biasanya menemukan keseimbanga
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

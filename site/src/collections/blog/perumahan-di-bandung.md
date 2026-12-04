@@ -3,7 +3,7 @@ title: "Perumahan di Bandung: Rekomendasi Lokasi untuk Keluarga Baru"
 slug: "perumahan-di-bandung"
 description: "Pemilihan kawasan untuk keluarga baru: terdekat ke kerja, paling murah, dan paling mudah dihuni."
 date: "2025-06-19"
-updated: "2025-06-19"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-di-bandung.html"
 wpId: 793
@@ -188,3 +188,7 @@ imageAlt: "Perumahan di Bandung: Rekomendasi Lokasi untuk Keluarga Baru — Foto
 <figure><img src="/media/curated/knowledge-1.webp" alt="Jalan masuk menuju kawasan Padalarang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

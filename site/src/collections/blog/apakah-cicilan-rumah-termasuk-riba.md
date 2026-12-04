@@ -92,5 +92,6 @@ Tanyakan akad yang dipakai, total pembayaran sampai lunas, jadwal serah terima, 
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan KPR Rumah Di Bandung: 5 Panduan Praktis](/blog/cicilan-kpr-rumah-di-bandung/)

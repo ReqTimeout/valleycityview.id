@@ -3,7 +3,7 @@ title: "Rumah di Cimahi: Menilai Kelayakan Harga dan Lokasinya"
 slug: "rumah-daerah-cimahi"
 description: "Kapan harga rumah di Cimahi bisa disebut masuk akal, dan peta akses yang perlu dicek lebih dulu."
 date: "2025-06-16"
-updated: "2025-06-16"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/rumah-daerah-cimahi.html"
 wpId: 733
@@ -190,3 +190,7 @@ imageAlt: "Rumah di Cimahi: Menilai Kelayakan Harga dan Lokasinya — Visualisas
 <figure><img src="/media/curated/unit-3.webp" alt="Dapur dengan pintu langsung ke halaman belakang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

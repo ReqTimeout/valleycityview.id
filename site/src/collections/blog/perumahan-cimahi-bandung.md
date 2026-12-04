@@ -3,7 +3,7 @@ title: "Perumahan di Cimahi dan Bandung: Dua Pasar Hunian yang Berbeda"
 slug: "perumahan-cimahi-bandung"
 description: "Kunci perbedaan pasar hunian Cimahi dan Bandung: harga, luas lahan, dan fasilitas yang dijual."
 date: "2025-06-18"
-updated: "2025-06-18"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-cimahi-bandung.html"
 wpId: 754
@@ -196,3 +196,7 @@ imageAlt: "Perumahan di Cimahi dan Bandung: Dua Pasar Hunian yang Berbeda — Vi
 <figure><img src="/media/curated/unit-5.webp" alt="Kamar kosong dengan jendela sudut" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

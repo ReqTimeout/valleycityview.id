@@ -3,7 +3,7 @@ title: "Rumah Dijual di Baros Cimahi: Strategi Membeli di Area Padalarang"
 slug: "rumah-dijual-di-baros-cimahi"
 description: "Harga rumah di Baros Cimahi dan Padalarang, plus tips memeriksa kondisi bangunan dan status lahan sebelum membayar."
 date: "2025-06-18"
-updated: "2025-06-18"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/rumah-dijual-di-baros-cimahi.html"
 wpId: 760
@@ -186,3 +186,7 @@ imageAlt: "Rumah Dijual di Baros Cimahi: Strategi Membeli di Area Padalarang —
 <figure><img src="/media/curated/unit-3.webp" alt="Dapur dengan pintu langsung ke halaman belakang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

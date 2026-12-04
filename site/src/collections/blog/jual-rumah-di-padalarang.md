@@ -3,7 +3,7 @@ title: "Jual Rumah Di Padalarang: 5 Panduan Praktis"
 slug: "jual-rumah-di-padalarang"
 description: "Panduan jual rumah di padalarang untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
 date: 2026-12-03
-updated: 2026-12-03
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Kawasan industri selatan menyerap banyak tenaga kerja muda yang ingin lepas dari
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

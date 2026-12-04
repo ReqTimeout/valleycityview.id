@@ -3,7 +3,7 @@ title: "Perumahan di Bandung: Menilai Lokasi, Harga, dan Fasilitas"
 slug: "perumahan-bandung"
 description: "Cara menilai satu kawasan perumahan di Bandung: jarak ke kerja, harga per meter, dan fasilitas yang benar-benar dipakai sehari-hari."
 date: "2025-06-20"
-updated: "2025-06-20"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-bandung.html"
 wpId: 799
@@ -191,3 +191,7 @@ imageAlt: "Perumahan di Bandung: Menilai Lokasi, Harga, dan Fasilitas — Visual
 <figure><img src="/media/curated/knowledge-1.webp" alt="Jalan masuk menuju kawasan Padalarang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

@@ -3,7 +3,7 @@ title: "Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya"
 slug: "bukit-indah-residence-cimahi"
 description: "Lokasi, unit yang tersedia, dan sisi yang jarang dibahas soal Bukit Indah Residence Cimahi, dibandingkan dengan kawasan Padalarang di Cimahi Barat."
 date: "2025-05-25"
-updated: "2025-05-25"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/bukit-indah-residence-cimahi.html"
 wpId: 647
@@ -138,3 +138,7 @@ imageAlt: "Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya — Vi
 <figure><img src="/media/curated/detail-5.webp" alt="Lereng dan jalur tol di sekitar Padalarang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee Rp 5 juta bisa dicicil. <a href="https://wa.me/6285775556783?text=Halo%2C%20saya%20tertarik%20dengan%20rumah%20di%20Valley%20Cityview.%20Boleh%20minta%20informasinya%3F" data-wa="blog" target="_blank" rel="noopener">Hubungi tim marketing Valley Cityview via WhatsApp</a> — unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

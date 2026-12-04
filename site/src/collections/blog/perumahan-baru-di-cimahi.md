@@ -3,7 +3,7 @@ title: "Perumahan Baru di Cimahi: Unit Siap Huni dan Unit yang Masih Dikerjakan"
 slug: "perumahan-baru-di-cimahi"
 description: "Perumahan Baru di Cimahi: Unit Siap Huni dan Unit yang Masih Dikerjakan sering muncul dalam satu halaman penawaran"
 date: "2025-05-09"
-updated: "2026-11-16"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["panduan"]
@@ -81,5 +81,6 @@ Cicilan Rp 3.871.000 per bulan memakan sekitar 77 persen dari penghasilan Rp 5 j
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

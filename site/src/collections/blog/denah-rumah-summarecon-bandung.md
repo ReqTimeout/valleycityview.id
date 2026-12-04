@@ -3,7 +3,7 @@ title: "Denah Rumah Summarecon Bandung dan Denah Rumah Tipe 45/72"
 slug: "denah-rumah-summarecon-bandung"
 description: "Perbandingan denah: Layout rumah di Summarecon dengan denah tipe 45/72 yang memakai halaman depan dan belakang."
 date: "2025-07-05"
-updated: "2025-07-05"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/denah-rumah-summarecon-bandung.html"
 wpId: 1008
@@ -176,3 +176,7 @@ imageAlt: "Denah Rumah Summarecon Bandung dan Denah Rumah Tipe 45/72 — Visuali
 <figure><img src="/media/curated/unit-5.webp" alt="Kamar kosong dengan jendela sudut" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

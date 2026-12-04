@@ -4,6 +4,7 @@ slug: "peraturan-bphtb-terbaru-2025"
 description: "Membaca peraturan bphtb terbaru 2025 membantu Anda menghitung biaya pajak sebelum akad kredit"
 date: "2026-11-16"
 author: "Tim Valley Cityview"
+canonical: "/blog/bphtb-2026/"
 status: draft
 tags: ["legalitas"]
 cover: "/media/curated/denah-45-72.webp"
@@ -76,5 +77,6 @@ Beberapa pemerintah daerah memberikan keringanan atau pembebasan BPHTB untuk pem
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

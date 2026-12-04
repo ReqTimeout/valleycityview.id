@@ -3,7 +3,7 @@ title: "Rumah Dijual Cimahi Utara: 5 Panduan Praktis"
 slug: "rumah-dijual-cimahi-utara"
 description: "Ketika mencari rumah dijual cimahi utara, banyak keluarga muda bingung membedakan harga tanah kota dengan biaya hunian baru di per"
 date: 2026-12-02
-updated: 2026-12-02
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Sangat cocok bagi Anda yang bekerja di Cimahi namun mencari alternatif hunian ya
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

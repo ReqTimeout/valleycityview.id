@@ -3,7 +3,7 @@ title: "Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda"
 slug: "cicilan-rumah-bandung"
 description: "Cara menghitung cicilan KPR dari harga rumah, agar angka yang Anda periksa tidak hanya terasa menarik di brosur."
 date: "2025-07-01"
-updated: "2025-07-02"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/cicilan-rumah-bandung.html"
 wpId: 841
@@ -185,3 +185,7 @@ imageAlt: "Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda â
 <figure><img src="/media/curated/detail-5.webp" alt="Lereng dan jalur tol di sekitar Padalarang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang â€” tipe 45/72 dari Rp 599 juta](/#unit)

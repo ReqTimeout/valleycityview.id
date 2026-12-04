@@ -3,7 +3,7 @@ title: "Harga Rumah di Cimahi: Rincian Harga dan Cicilannya"
 slug: "harga-rumah-cimahi"
 description: "Rincian harga rumah di Cimahi dan Padalarang beserta simulasi cicilan KPR untuk tiap kelas harga, supaya angkanya bisa Anda periksa sendiri."
 date: "2025-05-25"
-updated: "2025-05-25"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/harga-rumah-cimahi.html"
 wpId: 693
@@ -196,3 +196,7 @@ imageAlt: "Harga Rumah di Cimahi: Rincian Harga dan Cicilannya — Foto lahan Va
 <figure><img src="/media/curated/unit-5.webp" alt="Kamar kosong dengan jendela sudut" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee Rp 5 juta bisa dicicil. <a href="https://wa.me/6285775556783?text=Halo%2C%20saya%20tertarik%20dengan%20rumah%20di%20Valley%20Cityview.%20Boleh%20minta%20informasinya%3F" data-wa="blog" target="_blank" rel="noopener">Hubungi tim marketing Valley Cityview via WhatsApp</a> — unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

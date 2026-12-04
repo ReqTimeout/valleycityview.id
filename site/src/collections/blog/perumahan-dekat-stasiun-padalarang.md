@@ -3,7 +3,7 @@ title: "Perumahan Dekat Stasiun Padalarang: 8 Panduan Praktis"
 slug: "perumahan-dekat-stasiun-padalarang"
 description: "Panduan perumahan dekat stasiun padalarang untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
 date: 2026-11-16
-updated: 2026-11-16
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Untuk mengunci unit, Anda membayar booking Rp 5.000.000, lalu sisa harga Rp 599.
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

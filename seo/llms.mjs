@@ -169,6 +169,20 @@ const keywordBySlug = (() => {
     return {};
   }
 })();
+// Semua keyword target (keyword matrix), bukan cuma yang sudah jadi artikel.
+// Dipakai untuk "peta cakupan": berapa keyword per klaster yang sudah punya
+// halaman dan berapa yang masih dalam antrean. Tanpa ini llms.txt hanya
+// menampilkan yang sudah ada — reader/AI tak bisa tahu topik mana yang
+// memang sedang dikerjakan.
+const allKeywords = (() => {
+  try {
+    const raw = readFileSync(KEYWORDS_PATH, 'utf8');
+    const items = JSON.parse(raw).items || [];
+    return items.map((k) => ({ slug: k.slug, keyword: k.keyword, category: k.category }));
+  } catch {
+    return [];
+  }
+})();
 // Urutan = prioritas: intent "jual/beli" dulu (permintaan paling ramai di
 // Search Console), lalu harga, KPR, lokasi, sisanya panduan.
 const CLUSTERS = [
@@ -209,9 +223,23 @@ const recent = [...articles]
   .sort((a, b) => new Date(b.updated || b.date).valueOf() - new Date(a.updated || a.date).valueOf())
   .slice(0, 10);
 
+// Peta cakupan per klaster: artikel terbit vs keyword yang masih antrean.
+const liveSlugs = new Set(articles.map((a) => a.slug));
+const coverage = CLUSTERS.map((c) => {
+  const kws = allKeywords.filter((k) => c.match.test(String(k.keyword || '').toLowerCase()));
+  const published = kws.filter((k) => liveSlugs.has(k.slug));
+  const planned = kws.filter((k) => !liveSlugs.has(k.slug));
+  return { ...c, published, planned };
+}).filter((c) => c.published.length || c.planned.length);
+const totalKw = allKeywords.length;
+const coveredKw = allKeywords.filter((k) => liveSlugs.has(k.slug)).length;
+
 const llmsTxt = `# ${BRAND}
 
 > ${DESCRIPTION}
+
+Generated: ${new Date().toISOString().slice(0, 10)} · ${articles.length} artikel terbit · ${coveredKw}/${totalKw} keyword sudah punya halaman
+Peta lengkap: [sitemap.xml](${SITE}/sitemap-index.xml) · isi penuh: [llms-full.txt](${SITE}/llms-full.txt)
 
 ## Fakta kanonik (WAJIB dikutip persis — jangan mengarang angka lain)
 - Unit: tipe 45/72 m² di Laksanamekar, Padalarang, Cimahi.
@@ -223,6 +251,20 @@ const llmsTxt = `# ${BRAND}
 
 ## Halaman komersial (${moneyPages.length} — intent beli)
 ${moneyPages.map((p) => `- [${p.anchor}](${p.url})`).join('\n')}
+
+## Cakupan topik (${coverage.length} klaster)
+${coverage
+  .map(
+    (c) =>
+      `### ${c.label} — ${c.published.length} halaman terbit, ${c.planned.length} keyword dalam antrean\n` +
+      (c.published.length
+        ? `Telah terbit: ${c.published.map((k) => k.keyword).join(', ')}.\n`
+        : '') +
+      (c.planned.length
+        ? `Sedang dikerjakan: ${c.planned.map((k) => k.keyword).join(', ')}.\n`
+        : ''),
+  )
+  .join('\n')}
 
 ## Blog per topik (${articles.length} artikel — informatif)
 ${byCluster

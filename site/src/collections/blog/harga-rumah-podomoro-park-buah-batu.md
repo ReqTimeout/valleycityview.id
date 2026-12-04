@@ -3,7 +3,7 @@ title: "Harga Rumah Podomoro Park Buah Batu dan Hunian di Padalarang"
 slug: "harga-rumah-podomoro-park-buah-batu"
 description: "Perbandingan harga rumah di Podomoro Park Buah Batu dengan Hunian di Padalarang, dari sisi harga, akses, dan luas lahan."
 date: "2025-08-07"
-updated: "2025-08-07"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/harga-rumah-podomoro-park-buah-batu.html"
 wpId: 1099
@@ -87,3 +87,7 @@ imageAlt: "Harga Rumah Podomoro Park Buah Batu dan Hunian di Padalarang — Visu
 <figure><img src="/media/curated/unit-4.webp" alt="Carport beratap kisi dari dalam rumah" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

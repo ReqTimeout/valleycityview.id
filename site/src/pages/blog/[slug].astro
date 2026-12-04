@@ -71,7 +71,11 @@ const faqPairs = (() => {
   return out;
 })();
 
-const path = `/blog/${post.data.slug}/`;
+const canonicalSlug = post.data.canonical || post.data.slug;
+const canonicalPath = `/blog/${canonicalSlug}/`;
+
+
+const path = canonicalPath;
 
 /*
   Galeri proyek untuk single post — memakai SELURUH aset visual yang sudah
@@ -122,6 +126,10 @@ const galleryShots = galleryKeys
     caption: shot.caption,
   }));
 
+// URL kanonik: kalau frontmatter menyebut slug lain, seluruh sinyal halaman
+// ini (canonical, og:url) diarahkan ke URL itu. Dipakai untuk artikel yang
+// nyaris duplikat (varian tahun lama) — tanpa ini Google mengindeks dua
+// halaman dengan isi sama persis.
 const schemas = [
   {
     '@context': 'https://schema.org',

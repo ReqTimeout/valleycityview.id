@@ -3,7 +3,7 @@ title: "Harga Cicilan Rumah di Bandung: Angka yang Perlu Disiapkan"
 slug: "harga-cicilan-rumah-di-bandung"
 description: "Berapa cicilan KPR di tiap kelas harga, dan berapa total yang harus dibayar sampai rumah selesai."
 date: "2025-07-02"
-updated: "2025-07-02"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/harga-cicilan-rumah-di-bandung.html"
 wpId: 883
@@ -155,3 +155,7 @@ imageAlt: "Harga Cicilan Rumah di Bandung: Angka yang Perlu Disiapkan — Visual
 <figure><img src="/media/curated/detail-5.webp" alt="Lereng dan jalur tol di sekitar Padalarang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

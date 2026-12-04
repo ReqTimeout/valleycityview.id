@@ -3,7 +3,7 @@ title: "Harga Rumah Di Dekat Pasar Batujajar Bandung Barat: 6 Panduan Praktis"
 slug: "harga-rumah-di-dekat-pasar-batujajar-bandung-barat"
 description: "Harga rumah di dekat pasar batujajar bandung barat sering menjadi patokan awal bagi pencari hunian"
 date: 2026-11-25
-updated: 2026-11-25
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["harga"]
@@ -92,5 +92,6 @@ Pembeli sering menimbang antara Padalarang dan Lembang tanpa menetapkan kecamata
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

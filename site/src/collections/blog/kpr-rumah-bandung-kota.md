@@ -3,7 +3,7 @@ title: "KPR Rumah di Bandung Kota: Syarat, Cicilan, dan Tips Memilih Bank"
 slug: "kpr-rumah-bandung-kota"
 description: "Syarat pengajuan KPR, perbandingan simulate dari beberapa bank, dan tips memilih tenure yang aman untuk penghasilan Anda."
 date: "2025-07-03"
-updated: "2025-07-03"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/kpr-rumah-bandung-kota.html"
 wpId: 929
@@ -194,3 +194,7 @@ imageAlt: "KPR Rumah di Bandung Kota: Syarat, Cicilan, dan Tips Memilih Bank —
 <figure><img src="/media/curated/unit-5.webp" alt="Kamar kosong dengan jendela sudut" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

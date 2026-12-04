@@ -3,7 +3,7 @@ title: "Harga Rumah Murah Di Kabupaten Bandung: 7 Panduan Praktis"
 slug: "harga-rumah-murah-di-kabupaten-bandung"
 description: "Mencari harga rumah murah di kabupaten bandung sering membuat calon pembeli bingung"
 date: 2026-11-26
-updated: 2026-11-26
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["harga"]
@@ -92,5 +92,6 @@ Padalarang menawarkan akses jalan tol yang lebih langsung dibanding Lembang. Tip
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

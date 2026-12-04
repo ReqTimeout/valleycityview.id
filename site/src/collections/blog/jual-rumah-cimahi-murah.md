@@ -3,7 +3,7 @@ title: "Jual Rumah Cimahi Murah: 5 Panduan Praktis"
 slug: "jual-rumah-cimahi-murah"
 description: "Mencari jual rumah cimahi murah sering kali berakhir pada kebingungan antara harga tanah dan biaya hidup"
 date: 2026-11-21
-updated: 2026-11-21
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Posisi perumahan sangat mendukung bagi mereka yang bekerja di sektor kesehatan a
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

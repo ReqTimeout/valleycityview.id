@@ -3,7 +3,7 @@ title: "Daftar Harga Rumah di Summarecon Bandung dan Bandingkan dengan Padalaran
 slug: "daftar-harga-rumah-di-summarecon-bandung"
 description: "Kelas harga di Summarecon Bandung, lalu apa yang Anda dapat dengan budget yang sama di Cimahi Barat."
 date: "2025-07-05"
-updated: "2025-07-05"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/daftar-harga-rumah-di-summarecon-bandung.html"
 wpId: 1002
@@ -168,3 +168,7 @@ imageAlt: "Daftar Harga Rumah di Summarecon Bandung dan Bandingkan dengan Padala
 <figure><img src="/media/curated/detail-5.webp" alt="Lereng dan jalur tol di sekitar Padalarang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

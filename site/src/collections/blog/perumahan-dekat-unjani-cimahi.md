@@ -3,7 +3,7 @@ title: "Perumahan Dekat Unjani Cimahi: Opsi Hunian untuk Pegawai dan Mahasiswa"
 slug: "perumahan-dekat-unjani-cimahi"
 description: "Pilihan hunian di dekat Kampus Unjani Cimahi, termasuk Valley Cityview di Laksanamekar yang sekitar 10 menit ke kampus."
 date: "2025-06-13"
-updated: "2025-06-15"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perumahan-dekat-unjani-cimahi.html"
 wpId: 708
@@ -200,3 +200,7 @@ imageAlt: "Perumahan Dekat Unjani Cimahi: Opsi Hunian untuk Pegawai dan Mahasisw
 <figure><img src="/media/curated/knowledge-1.webp" alt="Jalan masuk menuju kawasan Padalarang" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

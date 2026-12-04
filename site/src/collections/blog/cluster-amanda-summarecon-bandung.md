@@ -3,7 +3,7 @@ title: "Cluster Amanda Summarecon Bandung: Harga dan Alternatif di Cimahi Barat"
 slug: "cluster-amanda-summarecon-bandung"
 description: "Rincian harga Cluster Amanda Summarecon Bandung dan pilihan di Padalarang dengan luas lahan dan harga yang lebih ringan."
 date: "2025-07-03"
-updated: "2025-07-03"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/cluster-amanda-summarecon-bandung.html"
 wpId: 989
@@ -166,3 +166,7 @@ imageAlt: "Cluster Amanda Summarecon Bandung: Harga dan Alternatif di Cimahi Bar
 <figure><img src="/media/curated/design-24.webp" alt="Visualisasi tampak depan unit tipe 45/72 (render, bukan foto)" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

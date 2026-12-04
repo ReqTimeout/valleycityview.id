@@ -3,7 +3,7 @@ title: "Rumah di Cimahi: Kriteria Harga, Lokasi, dan Akses"
 slug: "rumah-cimahi"
 description: "Cara menilai rumah di Cimahi dan Padalarang: harga per meter, jarak ke kerja, dan status lahan."
 date: "2025-06-18"
-updated: "2025-06-18"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/rumah-cimahi.html"
 wpId: 777
@@ -192,3 +192,7 @@ imageAlt: "Rumah di Cimahi: Kriteria Harga, Lokasi, dan Akses — Visualisasi ta
 <figure><img src="/media/curated/unit-5.webp" alt="Kamar kosong dengan jendela sudut" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

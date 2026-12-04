@@ -3,7 +3,7 @@ title: "Rumah Dijual Bandung Sariwangi Murah: 8 Panduan Praktis"
 slug: "rumah-dijual-bandung-sariwangi-murah"
 description: "Panduan rumah dijual bandung sariwangi murah untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkan..."
 date: 2026-11-17
-updated: 2026-11-17
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 status: publish
 tags: ["lokasi"]
@@ -92,5 +92,6 @@ Padalarang menawarkan potensi kenaikan nilai lebih tinggi berkat infrastruktur j
 
 ## Baca juga
 
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
 - [Bukit Indah Residence Cimahi: Lokasi, Harga, dan Kekurangannya](/blog/bukit-indah-residence-cimahi/)
 - [Cicilan Rumah Bandung: Berapa yang Realistis untuk Penghasilan Anda](/blog/cicilan-rumah-bandung/)

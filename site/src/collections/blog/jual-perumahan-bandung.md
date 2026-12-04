@@ -3,7 +3,7 @@ title: "Rumah Dijual di Bandung: Cara Membandingkan Opsi yang Layak"
 slug: "jual-perumahan-bandung"
 description: "Metode membandingkan rumah yang dijual di Bandung: harga per meter, kondisi bangunan, dan biaya perbaikan yang akan muncul menyusul."
 date: "2025-07-03"
-updated: "2025-07-03"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/jual-perumahan-bandung.html"
 wpId: 922
@@ -193,3 +193,7 @@ Area hijau dan taman terbuka
 
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

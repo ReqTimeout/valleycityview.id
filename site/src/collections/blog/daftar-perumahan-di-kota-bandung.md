@@ -3,7 +3,7 @@ title: "Daftar Perumahan di Kota Bandung: Lokasi, Harga, dan Aksesnya"
 slug: "daftar-perumahan-di-kota-bandung"
 description: "Kawasan perumahan utama di Kota Bandung, dikelompokkan menurut akses ke kota dan harga jual rata-ratanya."
 date: "2025-07-02"
-updated: "2025-07-02"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/daftar-perumahan-di-kota-bandung.html"
 wpId: 863
@@ -175,3 +175,7 @@ imageAlt: "Daftar Perumahan di Kota Bandung: Lokasi, Harga, dan Aksesnya — Fot
 <figure><img src="/media/curated/detail-3.webp" alt="Area cuci dengan pintu ke taman" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)

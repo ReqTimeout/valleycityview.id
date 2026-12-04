@@ -3,7 +3,7 @@ title: "Perum Nusa Hijau Cimahi: Lokasi, Unit, dan Harga"
 slug: "perum-nusa-hijau-cimahi"
 description: "Lokasi, tipe unit, dan harga Perum Nusa Hijau Cimahi, plus perbandingan dengan Hunian di Padalarang."
 date: "2025-06-15"
-updated: "2025-06-15"
+updated: "2026-12-04"
 author: "Tim Valley Cityview"
 legacyUrl: "/perum-nusa-hijau-cimahi.html"
 wpId: 727
@@ -186,3 +186,7 @@ imageAlt: "Perum Nusa Hijau Cimahi: Lokasi, Unit, dan Harga — Visualisasi kama
 <figure><img src="/media/curated/unit-5.webp" alt="Kamar kosong dengan jendela sudut" loading="lazy" /></figure>
 <h2>Booking hanya Rp 5 juta</h2>
 <p>Booking fee bisa dicicil. Unit yang tersedia kami kabari setelah Anda menghubungi kami.</p>
+
+## Baca juga
+
+- [Valley Cityview Padalarang — tipe 45/72 dari Rp 599 juta](/#unit)
