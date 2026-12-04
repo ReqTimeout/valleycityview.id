@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-04
-# Articles: 156
-# Sitemap URLs: 174
+# Articles: 157
+# Sitemap URLs: 176
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (156)
+## Articles (157)
 
 ### Cara Beli Rumah Pertama: 7 Panduan Praktis
 URL: https://valleycityview.id/blog/cara-beli-rumah-pertama
@@ -125,6 +125,63 @@ Cara mengecek harga perumahan di Jawa Barat tanpa tertipu iklan
 Booking fee Valley Cityview Rp 5.000.000 dan bisa dicicil. Itu angka yang wajar untuk mengunci unit, tetapi jangan transfer sebelum kamu melakukan 
 
 [... truncated, full article at https://valleycityview.id/blog/harga-perumahan-di-jawa-barat]
+
+---
+
+### KPR Rumah Murah Bank Apa: 6 Panduan Praktis
+URL: https://valleycityview.id/blog/kpr-rumah-murah-bank-apa
+Category: kpr
+Published: 2026-12-04
+Description: Panduan kpr rumah murah bank apa untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+  1. KPR rumah murah bank apa yang paling mudah disetujui?
+     → Tidak ada satu bank yang paling mudah untuk semua orang. Bank rekanan developer umumnya paling cepat karena sudah mengenal dokumen proyek, tetapi persetujuan tetap bergantung pada rasio cicilan Rp 3.871.000 terhadap penghasilan Anda.
+  2. Penghasilan saya pas-pasan, masih bisa ambil unit Rp 599.000.000?
+     → Bisa atau tidaknya ditentukan rasio, bukan perasaan. Bandingkan cicilan Rp 3.871.000 dengan penghasilan bersih bulanan; kalau porsinya di atas sekitar sepertiga, siapkan uang muka lebih besar atau tunda pengajuan.
+  3. Booking fee Rp 5.000.000 itu wajib lunas di depan?
+     → Booking fee Rp 5.000.000 bisa dicicil. Tanyakan jumlah angsurannya dan apakah dana itu diperhitungkan sebagai bagian uang muka atau berdiri sendiri.
+  4. Apakah tenor 20 tahun bisa lebih panjang?
+     → Tenor yang tersedia hingga 20 tahun. Memilih tenor terpanjang menurunkan cicilan bulanan, tetapi total bunga yang dibayar sepanjang kredit ikut membesar, jadi hitung keduanya sebelum memutuskan.
+  5. Apakah harga Rp 599.000.000 sudah termasuk semua biaya KPR?
+     → Belum. Biaya provisi, appraisal, notaris, dan BPHTB biasanya di luar harga unit. Untuk legalitas dan rincian dokumen, tanyakan langsung ke tim penjualan agar informasinya sesuai berkas proyek.
+
+Body:
+KPR rumah murah bank apa yang mau membiayai unit seharga Rp 599.000.000? Hampir semua bank besar punya produknya. Yang menentukan diterima atau ditolak bukan nama bank, melainkan rasio cicilan terhadap gaji Anda.
+
+KPR Rumah Murah Bank Apa yang Menerima Berkas Anda
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+
+Analis kredit tidak melihat merek bank di brosur, tapi angka di slip gaji Anda. Saat mengajukan KPR rumah murah, ada tiga hal yang diperiksa: penghasilan tetap, riwayat kredit, dan kesiapan uang muka. Nilai unitnya sendiri jarang jadi soal selama plafonnya masuk.
+
+Dengan harga Rp 599.000.000 dan tenor 20 tahun, cicilan Valley Cityview Rp 3.871.000 per bulan. Angka itu yang harus Anda bawa ke meja analis, bukan angka harga. Kalau cicilan bulanan melewati sekitar sepertiga penghasilan bersih, berkas biasanya kembali tanpa kabar.
+
+Coba kerjakan minggu ini: ambil slip gaji tiga bulan terakhir, jumlahkan, bagi tiga, lalu bagi lagi dengan Rp 3.871.000. Kalau hasilnya tiga atau lebih, rasio Anda di bawah 33 persen dan posisi Anda cukup aman untuk mulai melamar KPR rumah murah ke dua bank sekaligus.
+
+Kalau hasilnya di bawah tiga, jangan buru-buru menyalahkan bank. Tenor sudah mentok di 20 tahun, jadi ruang perbaikan ada di uang muka, pelunasan kartu kredit, dan pemilihan bank yang lebih longgar menilai penghasilan tidak tetap.
+
+Cicilan Rp 3.871.000 per Bulan: Uji Sendiri Sebelum ke Bank
+
+Cicilan bukan satu-satunya uang yang keluar. Ada biaya provisi, appraisal, BPHTB, notaris, dan akad yang dibayar di muka. Tanyakan rincian itu sebelum memilih bank, karena selisih biaya depan antar bank sering lebih besar daripada selisih bunganya.
+
+Otoritas Jasa Keuangan lewat kanal literasi Sikapi Uangmu) menekankan bahwa kredit harus disesuaikan dengan kemampuan bayar, bukan dengan plafon maksimal yang ditawarkan. Terjemahan praktisnya sederhana: jangan mengambil cicilan tertinggi yang disetujui.
+
+Hitung sisa hidup setelah cicilan. Setelah Rp 3.871.000 keluar, sisihkan transport harian ke Cimahi atau Padalarang, listrik, air, dan dana darurat. Kalau uang habis sebelum tanggal 25, artinya unit Rp 599.000.000 ini belum waktunya untuk Anda, bukan berarti mustahil.
+
+Booking fee Rp 5.000.000 bisa dicicil, jadi tanyakan berapa kali angsuran, apakah dipotong dari uang muka, dan apa konsekuensinya kalau KPR ditolak. Pertanyaan ini murah, tapi jawabannya menentukan rencana keuangan tiga bulan ke depan.
+
+Bank Apa yang Layak Anda Telepon Minggu Ini
+
+Mulai dari bank rekanan developer. Mereka sudah membaca berkas proyek ini berkali-kali, tahu seluk-beluk dokumennya, dan biasanya punya alur persetujuan lebih pendek. Minta daftar bank rekanan ke tim penjualan sebelum Anda mendatangi kant
+
+[... truncated, full article at https://valleycityview.id/blog/kpr-rumah-murah-bank-apa]
 
 ---
 

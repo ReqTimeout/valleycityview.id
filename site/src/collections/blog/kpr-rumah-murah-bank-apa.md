@@ -2,12 +2,17 @@
 title: "KPR Rumah Murah Bank Apa: 6 Panduan Praktis"
 slug: "kpr-rumah-murah-bank-apa"
 description: "Panduan kpr rumah murah bank apa untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-12-03"
+date: 2026-12-04
+updated: 2026-12-04
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "KPR Rumah Murah Bank Apa: 6 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - bukit-indah-residence-cimahi
+  - cara-beli-rumah-pertama
+  - cicilan-kpr-rumah-di-bandung
 ---
 
 KPR rumah murah bank apa yang mau membiayai unit seharga Rp 599.000.000? Hampir semua bank besar punya produknya. Yang menentukan diterima atau ditolak bukan nama bank, melainkan rasio cicilan terhadap gaji Anda.
