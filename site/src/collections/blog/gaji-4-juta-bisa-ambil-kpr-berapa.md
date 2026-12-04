@@ -2,12 +2,17 @@
 title: "Gaji 4 Juta Bisa Ambil KPR Berapa: 9 Panduan Praktis"
 slug: "gaji-4-juta-bisa-ambil-kpr-berapa"
 description: "Panduan gaji 4 juta bisa ambil KPR berapa untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-12-03"
+date: 2026-12-04
+updated: 2026-12-04
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Gaji 4 Juta Bisa Ambil KPR Berapa: 9 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - bukit-indah-residence-cimahi
+  - cara-beli-rumah-pertama
 ---
 
 Gaji 4 juta bisa ambil KPR berapa? Jawaban jujurnya: untuk unit seharga Rp 599.000.000 dengan cicilan Rp 3.871.000 per bulan, penghasilan 4 juta belum lolos sendirian. Ini cara menghitungnya sebelum Anda bayar booking fee.

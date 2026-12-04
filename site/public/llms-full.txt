@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-04
-# Articles: 161
-# Sitemap URLs: 181
+# Articles: 162
+# Sitemap URLs: 182
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (161)
+## Articles (162)
 
 ### Apakah Gaji 5 Juta Bisa KPR Rumah: 5 Panduan Praktis
 URL: https://valleycityview.id/blog/apakah-gaji-5-juta-bisa-kpr-rumah
@@ -231,6 +231,59 @@ Biaya di Luar Cicilan yang Sering Terlewat
 Booking fee di Valley Cityview Rp 5.000.000 dan bisa dicicil. Artinya, kamu tidak perlu menyiapkan uang sebesar itu sekaligus untuk mengunci unit. Tapi booking fee bukan uang muka, dan bukan pula biaya akad; ia hanya menahan unit supaya tidak dijual ke orang lain sementara kamu mengurus peng
 
 [... truncated, full article at https://valleycityview.id/blog/cicilan-rumah-3-jutaan]
+
+---
+
+### Gaji 4 Juta Bisa Ambil KPR Berapa: 9 Panduan Praktis
+URL: https://valleycityview.id/blog/gaji-4-juta-bisa-ambil-kpr-berapa
+Category: kpr
+Published: 2026-12-04
+Description: Panduan gaji 4 juta bisa ambil KPR berapa untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+  1. Gaji 4 juta bisa ambil KPR berapa kalau dibantu pasangan?
+     → Gabungkan dulu penghasilan tetap Anda dan pasangan, lalu hitung rasionya terhadap cicilan Rp 3.871.000 per bulan. Kalau total penghasilan rumah tangga membuat rasio turun ke sekitar 30 sampai 35 persen, peluangnya jauh lebih terbuka. Angka pastinya tetap ditentukan bank lewat proses simulasi dan verifikasi dokumen.
+  2. Booking fee Rp 5.000.000 itu sudah termasuk uang muka?
+     → Belum. Booking fee adalah biaya pemesanan awal yang bisa dicicil, sedangkan uang muka diatur sebagai pos terpisah. Tanyakan rinciannya langsung ke tim penjualan supaya Anda tidak salah menyiapkan dana.
+  3. Cicilan Rp 3.871.000 per bulan itu angka tetap sampai lunas?
+     → Angka Rp 3.871.000 per bulan adalah cicilan yang tercatat untuk tenor 20 tahun pada harga Rp 599.000.000. Rincian bunga, skema angsuran, dan ketentuan bank perlu Anda konfirmasi langsung ke tim penjualan dan pihak bank sebelum akad.
+  4. Berapa lama jarak ke Stasiun KCIC Padalarang dan kampus Unjani?
+     → Dari perumahan di Laksanamekar, Stasiun KCIC Padalarang sekitar 15 menit dan kampus Unjani Cimahi sekitar 10 menit. Sebaiknya Anda mencoba rute tersebut pada jam sibuk berangkat kerja agar gambaran waktunya realistis.
+  5. Kalau belum sanggup, apa yang sebaiknya dilakukan sekarang?
+     → Hitung rasio cicilan Anda dengan slip gaji bulan ini, lalu bandingkan dengan Rp 3.871.000. Kalau jaraknya masih jauh, fokuskan enam sampai dua Belas bulan ke depan untuk menambah dana dan memperbaiki riwayat kredit sebelum mengajukan KPR.
+
+Body:
+Gaji 4 juta bisa ambil KPR berapa? Jawaban jujurnya: untuk unit seharga Rp 599.000.000 dengan cicilan Rp 3.871.000 per bulan, penghasilan 4 juta belum lolos sendirian. Ini cara menghitungnya sebelum Anda bayar booking fee.
+
+Gaji 4 Juta Bisa Ambil KPR Berapa: Angka yang Harus Dihadapi
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+
+Pertanyaan "gaji 4 juta bisa ambil KPR berapa" sebenarnya bukan soal harga rumah, tapi soal rasio. Bank umumnya membatasi cicilan maksimal sekitar 30 sampai 35 persen dari penghasilan tetap per bulan, dan panduan rasio utang seperti ini bisa Anda cek di portal edukasi OJK). Artinya, jawabannya adalah sekitar sepertiga gaji Anda, bukan sebesar yang tertulis di brosur.
+
+Dengan harga Rp 599.000.000 dan tenor 20 tahun, cicilan Valley Cityview Rp 3.871.000 per bulan. Kalau penghasilan bulanan Anda 4 juta, angka itu setara hampir 97 persen gaji. Sisa untuk makan, transport, dan tagihan bulanan praktis tidak ada. Inilah perhitungan yang jarang muncul di iklan "cicilan 1 jutaan".
+
+Coba kerjakan minggu ini: ambil tiga slip gaji terakhir, jumlahkan gaji pokok plus tunjangan yang benar-benar tetap masuk, lalu kalikan 0,3. Hasilnya adalah batas cicilan yang wajar buat Anda. Bandingkan dengan Rp 3.871.000, dan Anda akan tahu sendiri di mana posisinya.
+
+Menghitung Rasio Cicilan Sendiri Sebelum Menghubungi Developer
+
+Rumusnya cuma pembagian: cicilan bulanan dibagi total penghasilan tetap, lalu dikali 100. Kalau hasilnya di atas 35, bank akan meminta penjelasan tambahan atau langsung menolak. Untuk unit 45/72 m² dengan 2 kamar tidur dan 1 kamar mandi ini, angka cicilannya sudah Anda pegang: Rp 3.871.000 per bulan.
+
+Yang sering terlewat adalah penghasilan rumah tangga. Bagi yang masih menimbang gaji 4 juta bisa ambil KPR berapa, langkah pertama adalah menggabungkan penghasilan tetap Anda dan pasangan sebelum menyimpulkan bahwa KPR ini mustahil. Rasio hampir 97 persen tadi bisa turun jauh ketika ada dua sumber penghasilan, meski Anda tetap perlu menghitung ulang dengan angka riil, bukan perkiraan.
+
+Langkah konkretnya: telepon tim penjualan Valley Cityview, tanyakan skema uang muka, dokumen yang diminta bank, dan konfirmasi bahwa booking fee Rp 5.000.000 bisa dicicil. Catat semua jawabannya di satu lembar, lalu bawa ke bank untuk simulasi. Jangan bayar apa pun sebelum rasio Anda sendiri masuk akal.
+
+Kalau Gaji Sendiri Tidak Cukup, Ini yang Bisa Diubah
+
+Ada empat hal yang biasanya disesuaikan: tenor, uang muka, sumber penghasilan, dan waktu. Tenor di penawaran ini sudah mencapai 20 tahun, jadi ruang memanjangkan angsuran hampir tidak ada. Yang tersisa adalah memperbesar uang muka atau menambah penghasilan tetap, misalnya lewat pekerjaan sampingan yang
+
+[... truncated, full article at https://valleycityview.id/blog/gaji-4-juta-bisa-ambil-kpr-berapa]
 
 ---
 
