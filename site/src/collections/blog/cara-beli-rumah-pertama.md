@@ -2,12 +2,17 @@
 title: "Cara Beli Rumah Pertama: 7 Panduan Praktis"
 slug: "cara-beli-rumah-pertama"
 description: "Cara beli rumah pertama yang aman dimulai dari menghitung cicilan terhadap gaji, bukan percaya iklan"
-date: "2026-12-03"
+date: 2026-12-04
+updated: 2026-12-04
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["panduan"]
 cover: "/media/curated/hero-3.webp"
 imageAlt: "Cara Beli Rumah Pertama: 7 Panduan Praktis — Visualisasi ruang kerja dan sudut baca dengan jendela tinggi"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-kpr-rumah-di-bandung
+  - cicilan-rumah-bandung
 ---
 
 Cara beli rumah pertama yang aman dimulai dari menghitung cicilan terhadap gaji, bukan percaya iklan. Panduan ini memakai contoh konkret Valley Cityview di Padalarang agar keputusanmu berdiri di atas angka.
