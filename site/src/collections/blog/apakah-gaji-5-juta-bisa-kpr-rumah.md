@@ -2,12 +2,17 @@
 title: "Apakah Gaji 5 Juta Bisa KPR Rumah: 5 Panduan Praktis"
 slug: "apakah-gaji-5-juta-bisa-kpr-rumah"
 description: "Panduan apakah gaji 5 juta bisa kpr rumah untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-12-03"
+date: 2026-12-04
+updated: 2026-12-04
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Apakah Gaji 5 Juta Bisa KPR Rumah: 5 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - bukit-indah-residence-cimahi
+  - cara-beli-rumah-pertama
+  - cicilan-kpr-rumah-di-bandung
 ---
 
 Apakah gaji 5 juta bisa KPR rumah? Jawaban singkatnya: bisa diajukan, tetapi tidak otomatis disetujui—cicilan Rp 3.871.000 per bulan setara 77 persen gaji 5 juta, jadi bank akan menghitung ulang.

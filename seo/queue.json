@@ -1708,15 +1708,16 @@
       "intent": "gaji 5 juta cukup tidak untuk cicilan Rp 3.871.000 — hitung rasio (77%, di atas batas bank ~35%) dan berapa penghasilan rumah tangga yang sebenarnya dibutuhkan",
       "priority": 90,
       "demand_signal": "high",
-      "status": "draft",
+      "status": "published",
       "geo": null,
       "city": null,
       "provinsi": null,
       "local_anchor": null,
       "local_buyer": null,
       "added_by": "manual",
-      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-12-04",
-      "generatedAt": "2026-11-16"
+      "notes": "disetujui 2026-11-13T07:51:34+00:00 | published 2026-12-04",
+      "generatedAt": "2026-11-16",
+      "publishedAt": "2026-12-04"
     },
     {
       "keyword": "cara menghitung kemampuan bayar KPR",

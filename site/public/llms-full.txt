@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-04
-# Articles: 158
-# Sitemap URLs: 178
+# Articles: 159
+# Sitemap URLs: 179
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,60 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (158)
+## Articles (159)
+
+### Apakah Gaji 5 Juta Bisa KPR Rumah: 5 Panduan Praktis
+URL: https://valleycityview.id/blog/apakah-gaji-5-juta-bisa-kpr-rumah
+Category: kpr
+Published: 2026-12-04
+Description: Panduan apakah gaji 5 juta bisa kpr rumah untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+  1. Gaji 5 juta bisa KPR rumah seharga Rp 599.000.000?
+     → Bisa diajukan, tetapi kemungkinan besar tidak lolos sebagai pengajuan tunggal. Cicilan Rp 3.871.000 per bulan setara sekitar 77 persen gaji 5 juta, jauh di atas batas nyaman bank. Anda perlu penghasilan tambahan atau pengajuan bersama pasangan.
+  2. Berapa cicilan per bulan unit ini?
+     → Cicilan Valley Cityview Rp 3.871.000 per bulan dengan tenor 20 tahun. Angka itu belum termasuk biaya lain di luar cicilan pokok, jadi tanyakan rinciannya ke tim penjualan.
+  3. Berapa booking fee dan apakah bisa dicicil?
+     → Booking fee Rp 5.000.000 dan bisa dicicil. Pembayaran tanda jadi ini membantu mengunci unit, tetapi tidak menggantikan penilaian bank atas kemampuan bayar Anda.
+  4. Berapa luas unit dan berapa kamar?
+     → Luas bangunan 45 m² di atas lahan 72 m², dengan 2 kamar tidur dan 1 kamar mandi. Ukuran ini cocok untuk pasangan dengan satu anak, tapi cek langsung tata ruangnya saat survei.
+  5. Berapa jarak ke stasiun dan kampus?
+     → Sekitar 15 menit ke Stasiun KCIC Padalarang dan 10 menit ke kampus Unjani Cimahi. Waktu tempuh ini perlu Anda uji sendiri pada jam berangkat kerja, bukan saat lalu lintas sepi.
+
+Body:
+Apakah gaji 5 juta bisa KPR rumah? Jawaban singkatnya: bisa diajukan, tetapi tidak otomatis disetujui—cicilan Rp 3.871.000 per bulan setara 77 persen gaji 5 juta, jadi bank akan menghitung ulang.
+
+Apakah Gaji 5 Juta Bisa KPR Rumah: Hitungan Jujurnya
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+
+Pertanyaan ini paling sering masuk ke tim penjualan, dan jawabannya perlu dipisah jadi dua: lolos pengajuan bank, dan sanggup membayar tiap bulan selama 20 tahun. Dengan harga Rp 599.000.000 dan tenor 20 tahun, cicilan Valley Cityview Rp 3.871.000 per bulan. Jika penghasilan Anda gaji 5 juta, cicilan itu memakan sekitar 77 persen pendapatan—jauh di atas batas nyaman yang biasa dipakai bank, yakni sekitar sepertiga penghasilan.
+
+Jadi, apakah gaji 5 juta bisa KPR rumah ini secara tunggal? Kemungkinan besar tidak, bukan karena unitnya bermasalah, tapi karena rasio cicilan terlalu tinggi. Bank tidak menilai semangat Anda; mereka menilai sisa uang setelah cicilan. Kalau cicilan sudah mengambil tiga perempat penghasilan, sisa untuk makan, transport, listrik, dan dana darurat terlalu tipis untuk lolos analisa kredit.
+
+Coba lakukan minggu ini: buka slip gaji terakhir, catat penghasilan bersih setelah potongan, lalu kalikan 30 persen. Kalau hasilnya di bawah Rp 3.871.000, pengajuan tunggal akan berat. Kalau Anda punya pasangan dengan penghasilan tetap, hitung ulang dengan penghasilan gabungan sebelum menyimpulkan apa pun.
+
+Booking fee Rp 5.000.000 yang bisa dicicil memang membantu arus kas awal, tetapi tidak mengubah rasio bulanan. Jangan tertukar antara mampu membayar tanda jadi dan mampu mencicil dua puluh tahun.
+
+Cara Menghitung Rasio Cicilan Sebelum Menghubungi Developer
+
+Mulai dari penghasilan rumah tangga, bukan hanya gaji Anda. Kalau pasangan punya penghasilan tetap, gabungkan karena bank menghitungnya dalam pengajuan bersama. Ini langkah pertama yang sering dilewatkan orang yang bertanya apakah gaji 5 juta bisa KPR rumah.
+
+Kurangi cicilan yang sudah berjalan: motor, paylater, kartu kredit. Angka sisa itulah yang dipakai bank. Kalau cicilan lama sudah memakan 15 persen penghasilan, ruang Anda makin sempit, sekalipun penghasilan gabungan terlihat cukup.
+
+Rasio cicilan KPR sebaiknya di bawah 35 persen. Untuk unit 45 m²/72 m² dengan cicilan Rp 3.871.000, penghasilan rumah tangga perlu jauh di atas gaji 5 juta—kasarannya tiga kali cicilan. Coba hitung sendiri dengan angka Anda, jangan dengan angka contoh di iklan.
+
+Uji juga dengan pengeluaran nyata. Catat semua pengeluaran tujuh hari, lalu bandingkan dengan sisa setelah cicilan. Kalau catatan Anda menunjukkan uang habis sebelum tanggal tua, jawaban atas pertanyaan apakah gaji 5 juta bisa KPR rumah ini sudah jelas dari buk
+
+[... truncated, full article at https://valleycityview.id/blog/apakah-gaji-5-juta-bisa-kpr-rumah]
+
+---
 
 ### Cara Beli Rumah Pertama: 7 Panduan Praktis
 URL: https://valleycityview.id/blog/cara-beli-rumah-pertama
