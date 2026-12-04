@@ -2,12 +2,17 @@
 title: "Cara Menghitung Kemampuan Bayar KPR: 6 Panduan Praktis"
 slug: "cara-menghitung-kemampuan-bayar-kpr"
 description: "Cara menghitung kemampuan bayar KPR sebaiknya dimulai dari mutasi rekening sendiri, bukan dari brosur"
-date: "2026-12-03"
+date: 2026-12-04
+updated: 2026-12-04
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Cara Menghitung Kemampuan Bayar KPR: 6 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - bukit-indah-residence-cimahi
+  - cara-beli-rumah-pertama
 ---
 
 Cara menghitung kemampuan bayar KPR sebaiknya dimulai dari mutasi rekening sendiri, bukan dari brosur. Sebelum percaya pada angka cicilan yang terdengar ringan, tentukan dulu batas angsuran yang benar-benar sanggup kamu bayar tiap bulan.

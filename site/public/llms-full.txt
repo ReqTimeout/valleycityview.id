@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-04
-# Articles: 159
-# Sitemap URLs: 179
+# Articles: 160
+# Sitemap URLs: 180
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (159)
+## Articles (160)
 
 ### Apakah Gaji 5 Juta Bisa KPR Rumah: 5 Panduan Praktis
 URL: https://valleycityview.id/blog/apakah-gaji-5-juta-bisa-kpr-rumah
@@ -125,6 +125,61 @@ Survei Lokasi pada Jam Berangkat Kerja
 Cara beli rumah pertama tidak selesai di ruang marketing. Datang ke Laksanamekar pada hari kerja pagi, lalu ukur sendiri rute ke Stasiun KCIC Padalarang yang tercatat 15 menit dan ke kampus 
 
 [... truncated, full article at https://valleycityview.id/blog/cara-beli-rumah-pertama]
+
+---
+
+### Cara Menghitung Kemampuan Bayar KPR: 6 Panduan Praktis
+URL: https://valleycityview.id/blog/cara-menghitung-kemampuan-bayar-kpr
+Category: kpr
+Published: 2026-12-04
+Description: Cara menghitung kemampuan bayar KPR sebaiknya dimulai dari mutasi rekening sendiri, bukan dari brosur
+
+FAQ:
+  1. Cicilan Rp 3.871.000 per bulan itu sudah termasuk apa saja?
+     → Angka tersebut adalah cicilan atas harga Rp 599.000.000 dengan tenor 20 tahun. Komponen bunga dan biaya lain di luar cicilan sebaiknya kamu minta tertulis ke tim penjualan agar tidak ada pos yang terlewat.
+  2. Berapa penghasilan yang ideal untuk mengambil unit ini?
+     → Pakai patokan sepertiga: cicilan sebaiknya tidak lebih dari sepertiga penghasilan bersih, sehingga penghasilan yang dibutuhkan sekitar tiga kali angka cicilan. Coba hitung sendiri dengan slip gaji, karena cara menghitung kemampuan bayar KPR yang benar selalu berbasis angka nyata.
+  3. Booking fee Rp 5.000.000 apakah benar bisa dicicil?
+     → Bisa dicicil sesuai skema yang ditawarkan pengembang. Konfirmasi jadwal dan jumlah angsurannya sebelum kamu membayar, supaya tidak mengganggu arus kas bulanan.
+  4. Apakah tenor 20 tahun bisa diperpendek?
+     → Skema tenor dibicarakan dengan tim penjualan dan bank penyalur. Perlu diingat, tenor lebih pendek menaikkan cicilan bulanan, jadi uji dulu dengan cara menghitung kemampuan bayar KPR sebelum memilih.
+  5. Kenapa lokasi harus disurvei pada jam berangkat kerja?
+     → Karena jarak 15 menit ke Stasiun KCIC Padalarang dan 10 menit ke kampus Unjani Cimahi diukur pada kondisi tertentu. Menguji rute sendiri pada jam sibuk memberi gambaran yang lebih jujur daripada brosur.
+
+Body:
+Cara menghitung kemampuan bayar KPR sebaiknya dimulai dari mutasi rekening sendiri, bukan dari brosur. Sebelum percaya pada angka cicilan yang terdengar ringan, tentukan dulu batas angsuran yang benar-benar sanggup kamu bayar tiap bulan.
+
+Cara Menghitung Kemampuan Bayar KPR dari Rekening Sendiri
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Cara menghitung kemampuan bayar KPR yang paling jujur tidak memakai proyeksi "nanti gaji naik", tetapi memakai data yang sudah terjadi. Buka mutasi rekening tiga bulan terakhir, lalu catat pemasukan bersih yang benar-benar masuk. Kalau penghasilanmu campuran gaji dan komisi, pakai angka terendah yang pernah masuk, bukan rata-rata terbaik.
+
+Langkah kedua adalah mendaftar pengeluaran wajib: transport, makan, listrik dan air, pulsa, plus cicilan lama kalau ada. Jumlahkan semuanya. Sisa pemasukan bersih dikurangi pengeluaran wajib itulah ruang angsuran yang realistis, dan biasanya angkanya lebih kecil dari yang kamu bayangkan.
+
+Contoh konkret yang bisa dikerjakan minggu ini: unduh mutasi 90 hari dari aplikasi bank, tandai tiga transaksi terbesar, lalu jumlahkan pengeluaran wajib. Setelah itu baru lihat brosur.
+
+Patokan rasionya sederhana, total cicilan utang sebaiknya tidak lebih dari sepertiga penghasilan bersih. Panduan perencanaan keuangan dari Sikapi Uangmu OJK (https://sikapiuangmu.sumber resmi) menempatkan porsi cicilan utang sebagai pos yang harus dijaga agar tidak menekan kebutuhan pokok. Kalau ruang angsuranmu di bawah patokan itu, artinya belum waktunya mengambil tenor panjang.
+
+Menguji Cicilan Rp 3.871.000 per Bulan dengan Angka Sendiri
+
+Dengan harga Rp 599.000.000 dan tenor 20 tahun, cicilan Valley Cityview Rp 3.871.000 per bulan. Angka itu adalah hasil skema yang ditawarkan pengembang, jadi tugasmu berikutnya adalah menguji apakah angka tersebut muat di anggaran bulanan.
+
+Caranya tidak rumit. Kalau cicilan harus berada di bawah sepertiga penghasilan bersih, maka penghasilan yang dibutuhkan sekitar tiga kali angka cicilan. Coba hitung sendiri memakai slip gaji bulan ini, bukan memakai perkiraan tahun depan.
+
+Jangan berhenti di angka cicilan. Booking fee Rp 5.000.000 bisa dicicil, tetapi tetap ada biaya pengurusan yang muncul di awal akad. Minta rinciannya secara tertulis ke tim penjualan, lalu masukkan ke hitunganmu sebelum memutuskan.
+
+Rasio cicilan terhadap penghasilan adalah alat kontrol, bukan formalitas. Kalau hasilnya mepet, memperpanjang tenor bukan solusi otomatis karena total bunga yang dibayar ikut membesar.
+
+Menghitung Sisa Hidup Setelah Angsuran, Bukan Hanya Angsurannya
+
+Banyak orang berhenti pada pertanyaan "sanggup tidak bayar cicilan", padahal pertanyaan yang lebih tepat: setelah cicilan keluar, sis
+
+[... truncated, full article at https://valleycityview.id/blog/cara-menghitung-kemampuan-bayar-kpr]
 
 ---
 
