@@ -2,12 +2,17 @@
 title: "Cara Pembelian Rumah Pertama: 6 Panduan Praktis"
 slug: "cara-pembelian-rumah-pertama"
 description: "Memahami cara pembelian rumah pertama memang terasa rumit kalau belum pernah menjalaninya"
-date: "2026-11-16"
+date: 2026-12-05
+updated: 2026-12-05
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["panduan"]
 cover: "/media/curated/hero-3.webp"
 imageAlt: "Cara Pembelian Rumah Pertama: 6 Panduan Praktis — Visualisasi ruang kerja dan sudut baca dengan jendela tinggi"
+related:
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - bukit-indah-residence-cimahi
+  - bunga-tetap-dan-bunga-floating-kpr
 ---
 
 Memahami cara pembelian rumah pertama memang terasa rumit kalau belum pernah menjalaninya. Prosesnya punya urutan jelas dari awal sampai serah terima kunci. Artikel ini mengurai setiap tahap supaya Anda tahu apa yang perlu disiapkan.
