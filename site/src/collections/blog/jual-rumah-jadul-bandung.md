@@ -2,12 +2,17 @@
 title: "Jual Rumah Jadul Bandung: 8 Panduan Praktis"
 slug: "jual-rumah-jadul-bandung"
 description: "Orang yang mencari jual rumah jadul bandung sering mengabaikan potensi wilayah baru"
-date: "2026-11-16"
+date: 2026-12-05
+updated: 2026-12-05
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Jadul Bandung: 8 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - bukit-indah-residence-cimahi
+  - bunga-tetap-dan-bunga-floating-kpr
 ---
 
 Orang yang mencari jual rumah jadul bandung sering mengabaikan potensi wilayah baru. Di Bandung Barat, koridor selatan tumbuh pesat berkat infrastruktur tol modern.
