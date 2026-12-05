@@ -2,12 +2,17 @@
 title: "Jual Rumah KPR Bandung: 8 Panduan Praktis"
 slug: "jual-rumah-kpr-bandung"
 description: "Panduan jual rumah kpr bandung untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-16"
+date: 2026-12-05
+updated: 2026-12-05
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah KPR Bandung: 8 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - bukit-indah-residence-cimahi
+  - bunga-tetap-dan-bunga-floating-kpr
 ---
 
 Ketika mencari jual rumah kpr bandung, banyak pembeli terfokus pada harga. Namun, lokasi menentukan kenyamanan jangka panjang. Memahami peta wilayah membantu Anda memilih unit yang tepat sejak awal.
