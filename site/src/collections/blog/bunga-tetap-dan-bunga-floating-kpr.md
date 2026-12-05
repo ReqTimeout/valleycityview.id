@@ -2,12 +2,17 @@
 title: "Bunga Tetap Dan Bunga Floating KPR: 8 Panduan Praktis"
 slug: "bunga-tetap-dan-bunga-floating-kpr"
 description: "Bunga tetap dan bunga floating KPR adalah dua skema yang menentukan besar cicilan Anda tiap bulan"
-date: "2026-12-03"
+date: 2026-12-05
+updated: 2026-12-05
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Bunga Tetap Dan Bunga Floating KPR: 8 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - bukit-indah-residence-cimahi
+  - cara-beli-rumah-pertama
 ---
 
 Bunga tetap dan bunga floating KPR adalah dua skema yang menentukan besar cicilan Anda tiap bulan. Memahami bedanya membuat Anda bisa menebak kapan cicilan naik dan seberapa besar kenaikannya.
