@@ -2,12 +2,17 @@
 title: "Rumah Dijual Murah Di Kabupaten Bandung: 5 Panduan Praktis"
 slug: "rumah-dijual-murah-di-kabupaten-bandung"
 description: "Mencari rumah dijual murah di kabupaten bandung sering berujung pada daftar panjang tanpa titik mulai yang jelas"
-date: "2026-11-16"
+date: 2026-12-05
+updated: 2026-12-05
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Dijual Murah Di Kabupaten Bandung: 5 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - bukit-indah-residence-cimahi
+  - bunga-tetap-dan-bunga-floating-kpr
 ---
 
 Mencari rumah dijual murah di kabupaten bandung sering berujung pada daftar panjang tanpa titik mulai yang jelas. Padahal lokasi menentukan hampir segalanya — dari harga sampai waktu tempuh harian Anda.
