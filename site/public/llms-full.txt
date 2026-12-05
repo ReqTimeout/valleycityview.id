@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-05
-# Articles: 163
-# Sitemap URLs: 183
+# Articles: 164
+# Sitemap URLs: 184
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (163)
+## Articles (164)
 
 ### Bunga Tetap Dan Bunga Floating KPR: 8 Panduan Praktis
 URL: https://valleycityview.id/blog/bunga-tetap-dan-bunga-floating-kpr
@@ -68,6 +68,57 @@ Cara Menyiapkan Anggaran Saat Bunga Floating Tiba
 Prinsipnya bukan menebak arah suku bunga, tapi menyiapkan bantalan. Sebelum tanda ta
 
 [... truncated, full article at https://valleycityview.id/blog/bunga-tetap-dan-bunga-floating-kpr]
+
+---
+
+### Syarat Pengajuan KPR Rumah Pertama: 5 Panduan Praktis
+URL: https://valleycityview.id/blog/syarat-pengajuan-kpr-rumah-pertama
+Category: kpr
+Published: 2026-12-05
+Description: Syarat pengajuan KPR rumah pertama sering terdengar rumit, padahal intinya tiga hal: penghasilan tetap, riwayat kredit bersih, dan
+
+FAQ:
+  1. Berapa penghasilan minimal untuk mengajukan KPR Valley Cityview?
+     → Bank umumnya memakai rasio cicilan sekitar 30 sampai 35 persen dari penghasilan bersih. Dengan cicilan Rp 3.871.000 per bulan, penghasilan bersih yang nyaman berada di atas tiga kali angka itu. Angka pastinya tetap ditentukan bank lewat verifikasi.
+  2. Apakah booking fee Rp 5.000.000 bisa dicicil?
+     → Ya, booking fee Rp 5.000.000 bisa dicicil. Tanyakan skema cicilannya dan pastikan apakah dana kembali penuh bila pengajuan KPR ditolak.
+  3. Berapa lama tenor yang tersedia?
+     → Tenor hingga 20 tahun. Dengan tenor 20 tahun, cicilan Rp 3.871.000 per bulan, tetapi total bunga yang dibayar lebih besar dibanding tenor yang lebih pendek.
+  4. Apakah riwayat kredit bisa dicek sendiri?
+     → Bisa. Anda dapat meminta laporan informasi debitur lewat aplikasi resmi OJK atau datang langsung ke kantor OJK. Lakukan pengecekan sebelum mengajukan, supaya ada waktu melunasi tunggakan kecil.
+  5. Apa saja berkas yang harus disiapkan?
+     → KTP, kartu keluarga, slip gaji tiga bulan terakhir, rekening koran enam bulan, NPWP, dan surat keterangan kerja. Untuk wiraswasta, tambahkan laporan keuangan usaha. Minta checklist tertulis dari tim penjualan agar tidak ada yang terlewat.
+
+Body:
+Syarat pengajuan KPR rumah pertama sering terdengar rumit, padahal intinya tiga hal: penghasilan tetap, riwayat kredit bersih, dan uang muka yang siap. Berikut cara memeriksanya sendiri sebelum mendaftar ke bank.
+
+Syarat Pengajuan KPR Rumah Pertama yang Benar-Benar Diperiksa Bank
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+
+Bank tidak menilai iklan "cicilan ringan", mereka menilai angka di rekening Anda. Syarat pengajuan KPR rumah pertama yang paling menentukan ada tiga: penghasilan bersih per bulan, total cicilan yang sudah berjalan, dan sisa uang setelah semua kewajiban dibayar. Berkas tebal tidak menutupi rasio yang terlalu berat.
+
+Ambil contoh yang terukur. Dengan harga Rp 599.000.000 dan tenor 20 tahun, cicilan Valley Cityview Rp 3.871.000 per bulan. Kalau penghasilan bersih bulanan Anda tiga kali lipat angka itu, rasio cicilan berada di kisaran 33 persen — masih di batas yang biasa diterima bank, tapi tidak lapang. Kalau penghasilan Anda hanya dua kali lipat, jangan paksakan; bank hampir pasti meminta tenor lebih panjang atau uang muka lebih besar.
+
+Riwayat kredit adalah saringan kedua. Bank membuka catatan pinjaman Anda lewat sistem layanan informasi keuangan, jadi satu tagihan kartu kredit yang telat sebulan bisa terlihat. Sebagai gambaran soal rasio utang dan penilaian kelayakan kredit, portal literasi keuangan OJK) merangkum prinsipnya. Minggu ini, buka aplikasi kartu kredit atau pinjaman Anda dan cek apakah ada tunggakan kecil yang belum dilunasi. Lunasi dulu, lalu tunggu satu sampai dua siklus penagihan sebelum mengajukan.
+
+Terakhir, uang muka dan biaya di luar cicilan. Booking fee Rp 5.000.000 di Valley Cityview bisa dicicil, tapi tanyakan apakah dana itu masuk ke harga atau hangus bila pengajuan ditolak. Catat juga biaya akad, provisi, dan BPHTB yang dibayar di depan — bukan bagian dari cicilan bulanan, tapi tetap keluar dari kantong Anda.
+
+Menakar Cicilan Rp 3.871.000 per Bulan terhadap Gaji Anda
+
+Coba hitung sendiri di kertas. Tulis penghasilan bersih bulanan, kurangi cicilan yang sudah ada (motor, pinjaman online, kartu kredit), lalu sisipkan angka Rp 3.871.000. Kalau sisa uang setelah dikurangi semua cicilan tidak cukup untuk makan, transportasi, dan listrik, pengajuan akan tetap ditolak meski berkasnya lengkap.
+
+Rasio yang lazim dipakai bank sekitar 30 sampai 35 persen dari penghasilan bersih. Artinya, untuk cicilan Rp 3.871.000 per bulan, penghasilan bersih yang nyaman berada di atas tiga kali angka tersebut. Kalau pas-pasan, pertimbangkan tenor lebih panjang — tapi ingat, tenor 20 tahun berarti Anda membayar bunga selama 240 bulan, dan total uang yang keluar akan jauh lebih besar dari harga Rp 599.000.000.
+
+Ada pos yang sering lupa di
+
+[... truncated, full article at https://valleycityview.id/blog/syarat-pengajuan-kpr-rumah-pertama]
 
 ---
 

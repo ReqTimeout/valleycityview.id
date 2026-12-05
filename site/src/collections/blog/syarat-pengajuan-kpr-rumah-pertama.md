@@ -2,12 +2,17 @@
 title: "Syarat Pengajuan KPR Rumah Pertama: 5 Panduan Praktis"
 slug: "syarat-pengajuan-kpr-rumah-pertama"
 description: "Syarat pengajuan KPR rumah pertama sering terdengar rumit, padahal intinya tiga hal: penghasilan tetap, riwayat kredit bersih, dan"
-date: "2026-12-03"
+date: 2026-12-05
+updated: 2026-12-05
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Syarat Pengajuan KPR Rumah Pertama: 5 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - bukit-indah-residence-cimahi
+  - bunga-tetap-dan-bunga-floating-kpr
 ---
 
 Syarat pengajuan KPR rumah pertama sering terdengar rumit, padahal intinya tiga hal: penghasilan tetap, riwayat kredit bersih, dan uang muka yang siap. Berikut cara memeriksanya sendiri sebelum mendaftar ke bank.
