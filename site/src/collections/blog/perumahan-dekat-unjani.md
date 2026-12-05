@@ -2,12 +2,17 @@
 title: "Perumahan Dekat Unjani: 6 Panduan Praktis"
 slug: "perumahan-dekat-unjani"
 description: "Panduan perumahan dekat unjani untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-05
+updated: 2026-12-05
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Perumahan Dekat Unjani: 6 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - bukit-indah-residence-cimahi
+  - bunga-tetap-dan-bunga-floating-kpr
 ---
 
 Mencari perumahan dekat unjani sering kali terasa rumit bagi pekerja muda. Valley Cityview di Laksanamekar menawarkan solusi nyata dengan jarak tempuh yang masuk akal dan harga terjangkau untuk komuter harian.
