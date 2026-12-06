@@ -2,12 +2,17 @@
 title: "Jual Rumah Baru Bandung: 6 Panduan Praktis"
 slug: "jual-rumah-baru-bandung"
 description: "Panduan jual rumah baru bandung untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-16"
+date: 2026-12-06
+updated: 2026-12-06
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Baru Bandung: 6 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - apakah-kpr-rumah-termasuk-riba
 ---
 
 Hasil pencarian jual rumah baru bandung sering melebar sampai Bandung Barat. Kecamatan belum dipilih, jadi daftar yang muncul terlalu panjang. Menyaring lokasi lebih dulu memangkas separuh pekerjaan.
