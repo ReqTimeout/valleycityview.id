@@ -2,12 +2,17 @@
 title: "Apa Itu Cicilan Rumah KPR: 9 Panduan Praktis"
 slug: "apa-itu-cicilan-rumah-kpr"
 description: "Pertanyaan apa itu cicilan rumah kpr sering muncul saat gaji terasa cukup, tapi harga rumah terlihat jauh"
-date: "2026-11-16"
+date: 2026-12-06
+updated: 2026-12-06
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Apa Itu Cicilan Rumah KPR: 9 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - apakah-kpr-rumah-termasuk-riba
 ---
 
 Pertanyaan apa itu cicilan rumah kpr sering muncul saat gaji terasa cukup, tapi harga rumah terlihat jauh. Angka Rp 3.871.000 per bulan di Valley Cityview layak dihitung ulang dengan tenang sebelum Anda memutuskan.
