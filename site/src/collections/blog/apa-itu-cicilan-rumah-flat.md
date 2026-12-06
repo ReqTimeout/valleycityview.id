@@ -2,12 +2,17 @@
 title: "Apa Itu Cicilan Rumah Flat: 9 Panduan Praktis"
 slug: "apa-itu-cicilan-rumah-flat"
 description: "Pertanyaan apa itu cicilan rumah flat sering muncul saat pembeli pertama menghitung anggaran bulanan"
-date: "2026-11-16"
+date: 2026-12-06
+updated: 2026-12-06
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Apa Itu Cicilan Rumah Flat: 9 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - apakah-kpr-rumah-termasuk-riba
+  - bukit-indah-residence-cimahi
 ---
 
 Pertanyaan apa itu cicilan rumah flat sering muncul saat pembeli pertama menghitung anggaran bulanan. Angkanya tetap dari awal sampai lunas, tanpa kejutan di tengah jalan.
