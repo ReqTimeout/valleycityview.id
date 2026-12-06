@@ -2,12 +2,17 @@
 title: "Jual Rumah Daerah Sarijadi Bandung Paling Murah: 9 Panduan Praktis"
 slug: "jual-rumah-daerah-sarijadi-bandung-paling-murah"
 description: "Pencarian jual rumah daerah sarijadi bandung paling murah sering berujung ke Bandung Barat"
-date: "2026-11-16"
+date: 2026-12-06
+updated: 2026-12-06
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Daerah Sarijadi Bandung Paling Murah: 9 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - apakah-kpr-rumah-termasuk-riba
 ---
 
 Pencarian jual rumah daerah sarijadi bandung paling murah sering berujung ke Bandung Barat. Koridor selatan kabupaten ini menawarkan harga yang lebih masuk akal untuk pembeli pertama. Tapi sebelum survei, ada beberapa hal yang wajib Anda cek sendiri.

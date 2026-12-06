@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-06
-# Articles: 174
-# Sitemap URLs: 195
+# Articles: 175
+# Sitemap URLs: 196
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (174)
+## Articles (175)
 
 ### Apa Itu Cicilan Rumah Flat: 9 Panduan Praktis
 URL: https://valleycityview.id/blog/apa-itu-cicilan-rumah-flat
@@ -186,6 +186,62 @@ Bandingkan total biaya kepemilikan, bukan hanya cicilan bulanan terendah. Cicila
 Kunjungi lokasi perumahan pada hari kerja dan akhir pekan secara terpisah. Perhatikan akses jalan, jarak ke fasilitas umum, dan kondisi drainase seki
 
 [... truncated, full article at https://valleycityview.id/blog/cara-bayar-pajak-rumah-pertama-kali]
+
+---
+
+### Jual Rumah Daerah Sarijadi Bandung Paling Murah: 9 Panduan Praktis
+URL: https://valleycityview.id/blog/jual-rumah-daerah-sarijadi-bandung-paling-murah
+Category: lokasi
+Published: 2026-12-06
+Description: Pencarian jual rumah daerah sarijadi bandung paling murah sering berujung ke Bandung Barat
+
+FAQ:
+  1. Apa ada rumah murah dekat Sarijadi Bandung untuk gaji lima juta?
+     → Kalau patokannya harga terendah di sekitar Sarijadi, Valley Cityview di Laksanamekar, Padalarang, masuk hitungan karena tipe 45/72 dijual Rp 599.000.000 dengan cicilan Rp 3.871.000/bulan tenor 20 tahun. Angka cicilan itu masih di bawah sepertiga penghasilan Rp 10 juta, tapi untuk gaji Rp 5 juta bank biasanya meminta pasangan ikut sebagai debitur pendamping supaya rasio angsuran lolos. Minggu ini coba hitung sisa penghasilan kalian setelah dikurangi cicilan tersebut dan biaya hidup, lalu bawa hasilnya ke satu bank untuk pra-penilaian KPR. Kalau selisihnya terlalu tipis, tanya marketing soal skema joint income sebelum bayar booking.
+  2. Kenapa cari rumah murah di Bandung Barat malah dapatnya Padalarang?
+     → Karena kamu menyaring "rumah di Bandung Barat" tanpa menetapkan kecamatan, dan pasokan rumah baru memang menumpuk di koridor selatan. Kabupaten Bandung Barat berpusat pemerintahan di Cikalongwetan, tetapi utara dan timur masih perbukitan serta lahan pertanian, sedangkan pita pertumbuhan selatan Padalarang-Cililin-Leuwigajah didorong tol Padalarang-Cileunyi dan gerbang Baros. Itu sebabnya harga di Padalarang bergerak lebih cepat daripada angka rata-rata kabupaten, dan pilihan tipe 45/72 seperti Valley Cityview muncul di sana, bukan di Cikalongwetan atau Lembang. Minggu ini kunci satu kecamatan di kolom pencarianmu, lalu bandingkan dua perumahan di koridor yang sama agar perbandingan harganya adil.
+  3. Berapa cicilan rumah tipe 45/72 di Valley Cityview per bulan?
+     → Untuk harga Rp 599.000.000 dengan tenor 20 tahun, simulasi cicilannya Rp 3.871.000/bulan. Angka itu berlaku pada asumsi uang muka dan bunga tertentu, jadi minta marketing menuliskan rincian DP, suku bunga fixed, dan bunga floating setelah masa promo berakhir. Setelah dapat rinciannya minggu ini, masukkan nominal Rp 3.871.000 ke spreadsheet pengeluaran bulananmu bersama listrik, air, dan transportasi dari Padalarang ke tempat kerja. Kalau totalnya masih menyisakan ruang tabungan, kamu punya dasar kuat untuk lanjut ke pengajuan KPR.
+  4. Booking fee berapa dan bisa kembali kalau KPR saya ditolak?
+     → Booking fee Valley Cityview Rp 5.000.000 untuk mengunci unit tipe 45/72 yang kamu pilih. Soal pengembalian kalau KPR ditolak, ketentuannya berbeda antar pengembang, jadi jangan berasumsi otomatis hangus atau otomatis kembali penuh. Minta klausul refund tertulis di surat pemesanan sebelum transfer, termasuk batas waktu pengajuan KPR dan dokumen apa yang harus kamu lampirkan. Minggu ini urus dulu slip gaji tiga bulan dan rekening koran supaya status pengajuanmu jelas sejak awal.
+  5. Rumah di Padalarang ini cocok untuk pembeli rumah pertama seperti saya?
+     → Cocok kalau kamu bekerja di jalur Bandung barat atau bisa menerima komuter lewat tol Padalarang-Cileunyi dan gerbang Baros, karena di situlah nilai koridor selatan terbentuk. Tipe 45/72 memberi luas tanah yang cukup untuk menambah kamar nanti, sesuatu yang jarang kamu dapat di lahan Sarijadi dengan harga Rp 599.000.000. Yang perlu kamu terima adalah konsekuensi jarak: cek sendiri waktu tempuh ke kantor pada jam berangkat, bukan pada hari libur. Lakukan tes rute itu minggu ini sekaligus kunjungi lokasi di Laksanamekar, lalu putuskan berdasarkan pengalaman nyata, bukan brosur.
+
+Body:
+Pencarian jual rumah daerah sarijadi bandung paling murah sering berujung ke Bandung Barat. Koridor selatan kabupaten ini menawarkan harga yang lebih masuk akal untuk pembeli pertama. Tapi sebelum survei, ada beberapa hal yang wajib Anda cek sendiri.
+
+Jual Rumah Daerah Sarijadi Bandung Paling Murah: Yang Perlu Anda Hitung Sebelum Survei
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Bandung Barat
+
+Bandung Barat (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kabupaten yang pusat pemerintahannya di Cikalongwetan, dengan pita pertumbuhan di selatan (Padalarang-Cililin-Leuwigajah) karena tol Padalarang-Cileunyi dan gerbang Baros. Wilayah utara dan timur masih perbukitan dan lahan pertanian, sehingga pasokan rumah baru terkonsentrasi di koridor selatan — itu alasan harga di Padalarang bergerak lebih cepat daripada angka rata-rata kabupaten.
+- Siapa yang biasanya mencari di sini: pembeli yang menyaring 'rumah di Bandung Barat' tanpa menetapkan kecamatan lebih dulu, biasanya masih membandingkan Padalarang dengan Cikalongwetan atau Lembang
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Kabupaten Bandung Barat berpusat di Cikalongwetan, tapi pertumbuhan justru terkonsentrasi di selatan. Tol Padalarang-Cileunyi dan gerbang Baros membuat koridor Padalarang-Cililin-Leuwigajah bergerak cepat. Wilayah utara dan timur masih perbukitan serta lahan pertanian. Pasokan rumah baru menumpuk di selatan, sehingga harga Padalarang naik lebih cepat dari rata-rata kabupaten.
+
+Banyak pembeli menyaring "rumah di Bandung Barat" tanpa menetapkan kecamatan lebih dulu. Mereka biasanya masih membandingkan Padalarang dengan Cikalongwetan atau Lembang. Padahal jarak antar-kecamatan bisa berarti perbedaan waktu tempuh tiga puluh menit atau lebih. Minggu ini, buka peta dan ukur rute dari kandidat lokasi ke tempat kerja Anda pada jam berangkat pagi.
+
+Cara Mengecek Langkah demi Langkah
+
+Mulai dari akses jalan utama menuju tol atau stasiun kereta. Valley Cityview di Desa Laksanamekar, Padalarang, menawarkan tipe 45/72 dengan KPR Rp 599.000.000 dan cicilan Rp 3.871.000/bulan. Booking fee Rp 5.000.000 dengan tenor hingga dua puluh tahun. Angka ini membantu Anda menghitung rasio cicilan terhadap penghasilan bulanan secara konkret.
+
+Langkah berikutnya, kunjungi lokasi pada hari kerja dan akhir pekan untuk merasakan lalu lintas nyata. Cek ketersediaan air bersih, sinyal ponsel, dan jarak ke fasilitas kesehatan terdekat. Catat kondisi jal
+
+[... truncated, full article at https://valleycityview.id/blog/jual-rumah-daerah-sarijadi-bandung-paling-murah]
 
 ---
 
