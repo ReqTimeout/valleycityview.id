@@ -9181,15 +9181,15 @@
       "intent": "rumah di Bandung Barat — pilihan tipe 45/72 untuk pembeli rumah pertama di koridor Bandung Barat",
       "priority": 72,
       "demand_signal": "geo-matrix",
-      "status": "pending",
+      "status": "draft",
       "geo": "bandung-barat",
       "city": "Bandung Barat",
       "provinsi": "Jawa Barat",
       "local_anchor": "Kabupaten yang pusat pemerintahannya di Cikalongwetan, dengan pita pertumbuhan di selatan (Padalarang-Cililin-Leuwigajah) karena tol Padalarang-Cileunyi dan gerbang Baros. Wilayah utara dan timur masih perbukitan dan lahan pertanian, sehingga pasokan rumah baru terkonsentrasi di koridor selatan — itu alasan harga di Padalarang bergerak lebih cepat daripada angka rata-rata kabupaten.",
       "local_buyer": "pembeli yang menyaring 'rumah di Bandung Barat' tanpa menetapkan kecamatan lebih dulu, biasanya masih membandingkan Padalarang dengan Cikalongwetan atau Lembang",
       "added_by": "geo",
-      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy)",
-      "generatedAt": "2026-11-16"
+      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy) | generated 2026-12-07",
+      "generatedAt": "2026-12-07"
     },
     {
       "keyword": "moratorium perumahan jawa barat",
@@ -9829,15 +9829,15 @@
       "intent": "rumah di Cililin — pilihan tipe 45/72 untuk pembeli rumah pertama di koridor Bandung Barat",
       "priority": 72,
       "demand_signal": "geo-matrix",
-      "status": "pending",
+      "status": "draft",
       "geo": "bandung-barat",
       "city": "Bandung Barat",
       "provinsi": "Jawa Barat",
       "local_anchor": "Kabupaten yang pusat pemerintahannya di Cikalongwetan, dengan pita pertumbuhan di selatan (Padalarang-Cililin-Leuwigajah) karena tol Padalarang-Cileunyi dan gerbang Baros. Wilayah utara dan timur masih perbukitan dan lahan pertanian, sehingga pasokan rumah baru terkonsentrasi di koridor selatan — itu alasan harga di Padalarang bergerak lebih cepat daripada angka rata-rata kabupaten.",
       "local_buyer": "pembeli yang menyaring 'rumah di Bandung Barat' tanpa menetapkan kecamatan lebih dulu, biasanya masih membandingkan Padalarang dengan Cikalongwetan atau Lembang",
       "added_by": "geo",
-      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy)",
-      "generatedAt": "2026-11-16"
+      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy) | generated 2026-12-07",
+      "generatedAt": "2026-12-07"
     },
     {
       "keyword": "perumahan batujajar",
@@ -9865,15 +9865,15 @@
       "intent": "rumah di Bandung Barat — pilihan tipe 45/72 untuk pembeli rumah pertama di koridor Bandung Barat",
       "priority": 72,
       "demand_signal": "geo-matrix",
-      "status": "pending",
+      "status": "draft",
       "geo": "bandung-barat",
       "city": "Bandung Barat",
       "provinsi": "Jawa Barat",
       "local_anchor": "Kabupaten yang pusat pemerintahannya di Cikalongwetan, dengan pita pertumbuhan di selatan (Padalarang-Cililin-Leuwigajah) karena tol Padalarang-Cileunyi dan gerbang Baros. Wilayah utara dan timur masih perbukitan dan lahan pertanian, sehingga pasokan rumah baru terkonsentrasi di koridor selatan — itu alasan harga di Padalarang bergerak lebih cepat daripada angka rata-rata kabupaten.",
       "local_buyer": "pembeli yang menyaring 'rumah di Bandung Barat' tanpa menetapkan kecamatan lebih dulu, biasanya masih membandingkan Padalarang dengan Cikalongwetan atau Lembang",
       "added_by": "geo",
-      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy)",
-      "generatedAt": "2026-11-16"
+      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy) | generated 2026-12-07",
+      "generatedAt": "2026-12-07"
     },
     {
       "keyword": "rumah elit bandung",
@@ -10027,15 +10027,15 @@
       "intent": "rumah di Bandung Barat — pilihan tipe 45/72 untuk pembeli rumah pertama di koridor Bandung Barat",
       "priority": 72,
       "demand_signal": "geo-matrix",
-      "status": "pending",
+      "status": "draft",
       "geo": "bandung-barat",
       "city": "Bandung Barat",
       "provinsi": "Jawa Barat",
       "local_anchor": "Kabupaten yang pusat pemerintahannya di Cikalongwetan, dengan pita pertumbuhan di selatan (Padalarang-Cililin-Leuwigajah) karena tol Padalarang-Cileunyi dan gerbang Baros. Wilayah utara dan timur masih perbukitan dan lahan pertanian, sehingga pasokan rumah baru terkonsentrasi di koridor selatan — itu alasan harga di Padalarang bergerak lebih cepat daripada angka rata-rata kabupaten.",
       "local_buyer": "pembeli yang menyaring 'rumah di Bandung Barat' tanpa menetapkan kecamatan lebih dulu, biasanya masih membandingkan Padalarang dengan Cikalongwetan atau Lembang",
       "added_by": "geo",
-      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy)",
-      "generatedAt": "2026-11-16"
+      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy) | generated 2026-12-07",
+      "generatedAt": "2026-12-07"
     },
     {
       "keyword": "rumah milea bandung dimana",
@@ -10315,15 +10315,15 @@
       "intent": "rumah murah di Bandung Barat yang layak huni dan legalitasnya jelas, bukan murah karena cacat",
       "priority": 70,
       "demand_signal": "geo-matrix",
-      "status": "pending",
+      "status": "draft",
       "geo": "bandung-barat",
       "city": "Bandung Barat",
       "provinsi": "Jawa Barat",
       "local_anchor": "Kabupaten yang pusat pemerintahannya di Cikalongwetan, dengan pita pertumbuhan di selatan (Padalarang-Cililin-Leuwigajah) karena tol Padalarang-Cileunyi dan gerbang Baros. Wilayah utara dan timur masih perbukitan dan lahan pertanian, sehingga pasokan rumah baru terkonsentrasi di koridor selatan — itu alasan harga di Padalarang bergerak lebih cepat daripada angka rata-rata kabupaten.",
       "local_buyer": "pembeli yang menyaring 'rumah di Bandung Barat' tanpa menetapkan kecamatan lebih dulu, biasanya masih membandingkan Padalarang dengan Cikalongwetan atau Lembang",
       "added_by": "geo",
-      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy)",
-      "generatedAt": "2026-11-16"
+      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy) | generated 2026-12-07",
+      "generatedAt": "2026-12-07"
     },
     {
       "keyword": "rumah baru murah di bandung",
@@ -11197,15 +11197,15 @@
       "intent": "rumah murah di Batujajar yang layak huni dan legalitasnya jelas, bukan murah karena cacat",
       "priority": 70,
       "demand_signal": "geo-matrix",
-      "status": "pending",
+      "status": "draft",
       "geo": "bandung-barat",
       "city": "Bandung Barat",
       "provinsi": "Jawa Barat",
       "local_anchor": "Kabupaten yang pusat pemerintahannya di Cikalongwetan, dengan pita pertumbuhan di selatan (Padalarang-Cililin-Leuwigajah) karena tol Padalarang-Cileunyi dan gerbang Baros. Wilayah utara dan timur masih perbukitan dan lahan pertanian, sehingga pasokan rumah baru terkonsentrasi di koridor selatan — itu alasan harga di Padalarang bergerak lebih cepat daripada angka rata-rata kabupaten.",
       "local_buyer": "pembeli yang menyaring 'rumah di Bandung Barat' tanpa menetapkan kecamatan lebih dulu, biasanya masih membandingkan Padalarang dengan Cikalongwetan atau Lembang",
       "added_by": "geo",
-      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy)",
-      "generatedAt": "2026-11-16"
+      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16 | reset 2026-12-03 (file hilang saat redeploy) | generated 2026-12-07",
+      "generatedAt": "2026-12-07"
     },
     {
       "keyword": "biaya balik nama rumah bandung",
