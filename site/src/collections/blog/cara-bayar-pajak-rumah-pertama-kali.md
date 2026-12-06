@@ -2,12 +2,17 @@
 title: "Cara Bayar Pajak Rumah Pertama Kali: 7 Panduan Praktis"
 slug: "cara-bayar-pajak-rumah-pertama-kali"
 description: "Banyak pembeli baru mencari cara bayar pajak rumah pertama kali sebelum paham urutan transaksinya"
-date: "2026-11-16"
+date: 2026-12-06
+updated: 2026-12-06
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["panduan"]
 cover: "/media/curated/hero-3.webp"
 imageAlt: "Cara Bayar Pajak Rumah Pertama Kali: 7 Panduan Praktis — Visualisasi ruang kerja dan sudut baca dengan jendela tinggi"
+related:
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - bukit-indah-residence-cimahi
+  - bunga-tetap-dan-bunga-floating-kpr
 ---
 
 Banyak pembeli baru mencari cara bayar pajak rumah pertama kali sebelum paham urutan transaksinya. Padahal pajak muncul di tahap tertentu, bukan di awal. Urutan yang benar membuat biaya lebih terkendali sejak hari pertama.
