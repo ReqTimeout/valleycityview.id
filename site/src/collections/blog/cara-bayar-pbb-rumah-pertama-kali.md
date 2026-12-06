@@ -2,12 +2,17 @@
 title: "Cara Bayar Pbb Rumah Pertama Kali: 6 Panduan Praktis"
 slug: "cara-bayar-pbb-rumah-pertama-kali"
 description: "Banyak pembeli baru mencari cara bayar pbb rumah pertama kali sebelum paham urutan transaksinya"
-date: "2026-11-16"
+date: 2026-12-06
+updated: 2026-12-06
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["panduan"]
 cover: "/media/curated/hero-3.webp"
 imageAlt: "Cara Bayar Pbb Rumah Pertama Kali: 6 Panduan Praktis — Visualisasi ruang kerja dan sudut baca dengan jendela tinggi"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - apakah-kpr-rumah-termasuk-riba
 ---
 
 Banyak pembeli baru mencari cara bayar pbb rumah pertama kali sebelum paham urutan transaksinya. Padahal pajak muncul setelah akad dan serah terima. Urutan yang benar justru dimulai dari NUP, booking fee, pengajuan KPR, lalu akad kredit.
