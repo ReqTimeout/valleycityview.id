@@ -2,12 +2,17 @@
 title: "Apakah KPR Rumah Termasuk Riba: 6 Panduan Praktis"
 slug: "apakah-kpr-rumah-termasuk-riba"
 description: "Pertanyaan apakah kpr rumah termasuk riba sering muncul sebelum calon pembeli mengajukan pembiayaan"
-date: "2026-11-16"
+date: 2026-12-06
+updated: 2026-12-06
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Apakah KPR Rumah Termasuk Riba: 6 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - bukit-indah-residence-cimahi
+  - bunga-tetap-dan-bunga-floating-kpr
 ---
 
 Pertanyaan apakah kpr rumah termasuk riba sering muncul sebelum calon pembeli mengajukan pembiayaan. Jawabannya bergantung pada akad yang dipakai bank atau lembaga pembiayaan.
