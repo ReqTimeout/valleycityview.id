@@ -2,12 +2,17 @@
 title: "Jual Rumah Di Ngamprah: 6 Panduan Praktis"
 slug: "jual-rumah-di-ngamprah"
 description: "Pencarian jual rumah di ngamprah sering membawa pembeli ke koridor selatan Bandung Barat"
-date: "2026-11-16"
+date: 2026-12-06
+updated: 2026-12-06
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Di Ngamprah: 6 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apakah-gaji-5-juta-bisa-kpr-rumah
+  - apakah-kpr-rumah-termasuk-riba
 ---
 
 Pencarian jual rumah di ngamprah sering membawa pembeli ke koridor selatan Bandung Barat. Sebelum memutuskan, cek dulu posisi kecamatan, akses jalan, dan harga pembandingnya.
