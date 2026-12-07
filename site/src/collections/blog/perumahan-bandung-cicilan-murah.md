@@ -2,12 +2,17 @@
 title: "Perumahan Bandung Cicilan Murah: 6 Panduan Praktis"
 slug: "perumahan-bandung-cicilan-murah"
 description: "Mencari perumahan bandung cicilan murah berarti menimbang angka bulanan terhadap gaji"
-date: "2026-11-16"
+date: 2026-12-07
+updated: 2026-12-07
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Perumahan Bandung Cicilan Murah: 6 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-gaji-5-juta-bisa-kpr-rumah
 ---
 
 Mencari perumahan bandung cicilan murah berarti menimbang angka bulanan terhadap gaji. Valley Cityview di Laksanamekar, Padalarang menawarkan cicilan Rp 3.871.000 per bulan selama dua puluh tahun. Angka itu masuk akal atau tidak tergantung penghasilan Anda.
