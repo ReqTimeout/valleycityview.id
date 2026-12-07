@@ -2,12 +2,17 @@
 title: "Perumahan KPR Bandung Barat: 7 Panduan Praktis"
 slug: "perumahan-kpr-bandung-barat"
 description: "Mencari perumahan kpr bandung barat butuh kejelasan angka, bukan sekadar janji manis"
-date: "2026-11-16"
+date: 2026-12-07
+updated: 2026-12-07
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Perumahan KPR Bandung Barat: 7 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - bukit-indah-residence-cimahi
+  - harga-perumahan-cimahi
+  - harga-perumahan-di-padalarang-bandung-barat
 ---
 
 Mencari perumahan kpr bandung barat butuh kejelasan angka, bukan sekadar janji manis. Padalarang menawarkan akses tol yang mempercepat mobilitas kerja Anda setiap hari.
