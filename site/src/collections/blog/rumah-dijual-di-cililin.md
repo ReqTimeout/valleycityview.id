@@ -2,12 +2,17 @@
 title: "Rumah Dijual Di Cililin: 5 Panduan Praktis"
 slug: "rumah-dijual-di-cililin"
 description: "Panduan rumah dijual di cililin untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-16"
+date: 2026-12-07
+updated: 2026-12-07
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Dijual Di Cililin: 5 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-gaji-5-juta-bisa-kpr-rumah
 ---
 
 Rumah dijual di Cililin menarik bagi pencari hunian terjangkau. Namun, koridor selatan Bandung Barat memiliki dinamika harga unik yang perlu dipahami sebelum mengambil keputusan besar ini.
