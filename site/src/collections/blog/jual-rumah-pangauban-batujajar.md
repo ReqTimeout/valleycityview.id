@@ -2,12 +2,17 @@
 title: "Jual Rumah Pangauban Batujajar: 9 Panduan Praktis"
 slug: "jual-rumah-pangauban-batujajar"
 description: "Orang yang mencari \"jual rumah pangauban batujajar\" sering kali belum menyadari bahwa lokasi sebenarnya berada di Padalarang"
-date: "2026-11-16"
+date: 2026-12-07
+updated: 2026-12-07
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Pangauban Batujajar: 9 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-gaji-5-juta-bisa-kpr-rumah
 ---
 
 Orang yang mencari "jual rumah pangauban batujajar" sering kali belum menyadari bahwa lokasi sebenarnya berada di Padalarang. Area ini menawarkan akses tol yang lebih baik dibanding Batujajar murni, menjadikannya pilihan cerdas bagi pekerja komuter menuju Bandung atau Jakarta.
