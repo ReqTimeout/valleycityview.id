@@ -2,12 +2,17 @@
 title: "Rumah Dijual Bandung Tengah: 6 Panduan Praktis"
 slug: "rumah-dijual-bandung-tengah"
 description: "Panduan rumah dijual bandung tengah untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-16"
+date: 2026-12-07
+updated: 2026-12-07
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Dijual Bandung Tengah: 6 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-gaji-5-juta-bisa-kpr-rumah
 ---
 
 Pencarian rumah dijual bandung tengah sering melebar ke barat. Kabupaten Bandung Barat justru menawarkan pasokan unit baru yang lebih banyak di koridor selatannya. Sebelum memutuskan, ada beberapa hal lokasi yang wajib Anda periksa langsung.

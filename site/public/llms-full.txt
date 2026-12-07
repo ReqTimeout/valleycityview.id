@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-07
-# Articles: 179
-# Sitemap URLs: 200
+# Articles: 180
+# Sitemap URLs: 201
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (179)
+## Articles (180)
 
 ### Rumah Bandung Cicilan Flat: 8 Panduan Praktis
 URL: https://valleycityview.id/blog/rumah-bandung-cicilan-flat
@@ -73,6 +73,66 @@ Mulai dari booking fee karena nominalnya paling kecil. Siapkan Rp 5.000.000 hany
 Berikutnya hitung cicilan terhadap slip gaji Anda. Bagi Rp 3.871.000 dengan penghasilan bulanan, lalu lihat persentasenya. Minggu ini Anda bisa meminta simulasi KPR tenor dua
 
 [... truncated, full article at https://valleycityview.id/blog/rumah-bandung-cicilan-flat]
+
+---
+
+### Rumah Dijual Bandung Tengah: 6 Panduan Praktis
+URL: https://valleycityview.id/blog/rumah-dijual-bandung-tengah
+Category: lokasi
+Published: 2026-12-07
+Description: Panduan rumah dijual bandung tengah untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+  1. Kenapa cari rumah dijual Bandung tengah malah muncul Padalarang?
+     → Banyak pembeli mengetik "rumah di Bandung Barat" tanpa menetapkan kecamatan lebih dulu, lalu membandingkan Padalarang dengan Cikalongwetan atau Lembang. Pusat pemerintahan kabupaten memang di Cikalongwetan, tetapi pita pertumbuhannya justru di selatan — Padalarang sampai Cililin dan Leuwigajah — karena tol Padalarang-Cileunyi dan gerbang Baros menarik pembangunan ke koridor itu. Wilayah utara dan timur masih perbukitan serta lahan pertanian, sehingga pasokan rumah baru terkonsentrasi di selatan dan harga di Padalarang bergerak lebih cepat daripada angka rata-rata kabupaten. Valley Cityview berada di Laksanamekar, Padalarang, jadi masuk akal kalau pencarian Anda bermuara ke sini; minggu ini buka peta, tandai titik kantor Anda, lalu bandingkan rute dari Padalarang dan dari Cikalongwetan pada jam berangkat kerja.
+  2. Berapa harga dan cicilan rumah tipe 45/72 di Valley Cityview?
+     → Harganya Rp 599.000.000 untuk tipe 45/72, dengan simulasi cicilan Rp 3.871.000 per bulan pada tenor 20 tahun. Angka cicilan itu simulasi, bukan janji bank: hasil akhirnya bergantung pada uang muka yang Anda sanggupi, bunga saat akad, dan penilaian analis kredit terhadap penghasilan Anda. Booking fee Rp 5.000.000 menahan unit pilihan Anda selama berkas disiapkan. Minggu ini kumpulkan slip gaji tiga bulan terakhir dan rekening koran, lalu minta marketing menghitung ulang skema cicilan memakai uang muka yang benar-benar ada di tabungan Anda sekarang.
+  3. Cicilan Rp 3.871.000 per bulan aman untuk gaji saya?
+     → Bank umumnya nyaman kalau seluruh kewajiban bulanan tidak melewati sepertiga penghasilan bersih, jadi cicilan Rp 3.871.000 lebih realistis bagi rumah tangga berpenghasilan mendekati batas atas kisaran pembaca kami ketimbang yang baru mulai di angka terendah. Kalau Anda dan pasangan sama-sama bekerja, penghasilan gabungan dihitung sebagai satu kesatuan dan peluang persetujuan naik. Yang sering menjatuhkan pengajuan bukan gaji, melainkan cicilan motor dan paylater yang masih berjalan. Minggu ini cetak daftar semua cicilan aktif Anda, jumlahkan, lalu bawa angka itu ke bank untuk pra-penilaian sebelum membayar booking Rp 5.000.000.
+  4. Lebih untung beli di Padalarang atau menunggu di Lembang?
+     → Lembang dan Cikalongwetan menawarkan udara dingin serta lahan luas, tetapi koridor selatan yang tersambung tol Padalarang-Cileunyi dan gerbang Baros adalah tempat pasokan rumah baru terus bertambah, dan permintaan mengikuti akses. Karena itu harga di Padalarang naik lebih cepat daripada rata-rata kabupaten; menunda satu-dua tahun bisa berarti unit setara berharga lebih tinggi atau bergeser lebih jauh dari gerbang tol. Valley Cityview tipe 45/72 di Laksanamekar memberi bangunan 45 meter persegi di atas tanah 72 meter persegi, cukup untuk dapur dan satu kamar tambahan nanti. Minggu ini tempuh sendiri rute Laksanamekar ke gerbang tol pada pagi hari kerja, catat waktunya, lalu ulangi dari lokasi Lembang yang Anda incar supaya perbandingannya berdasarkan menit, bukan brosur.
+  5. Apa langkah pertama kalau saya serius mau ambil unitnya?
+     → Mulai dari pra-penilaian KPR di bank, bukan dari memilih warna cat atau posisi pagar. Bawa KTP, NPWP, slip gaji, dan rekening koran; begitu plafon yang disetujui keluar, Anda tahu apakah harga Rp 599.000.000 dengan cicilan Rp 3.871.000 per bulan selama tenor 20 tahun memang masuk anggaran. Setelah itu baru booking Rp 5.000.000 untuk mengunci unit, sambil memeriksa sertifikat, IMB atau PBG, dan rekam jejak pengembang. Minggu ini jadwalkan satu kunjungan ke lokasi di Laksanamekar pada hari kerja dan satu pertemuan dengan petugas kredit bank — dua janji itu sudah cukup memindahkan rencana Anda dari wacana ke berkas.
+
+Body:
+Pencarian rumah dijual bandung tengah sering melebar ke barat. Kabupaten Bandung Barat justru menawarkan pasokan unit baru yang lebih banyak di koridor selatannya. Sebelum memutuskan, ada beberapa hal lokasi yang wajib Anda periksa langsung.
+
+Rumah Dijual Bandung Tengah: Hitungan yang Perlu Dihitung Dulu
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Bandung Barat
+
+Bandung Barat (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kabupaten yang pusat pemerintahannya di Cikalongwetan, dengan pita pertumbuhan di selatan (Padalarang-Cililin-Leuwigajah) karena tol Padalarang-Cileunyi dan gerbang Baros. Wilayah utara dan timur masih perbukitan dan lahan pertanian, sehingga pasokan rumah baru terkonsentrasi di koridor selatan — itu alasan harga di Padalarang bergerak lebih cepat daripada angka rata-rata kabupaten.
+- Siapa yang biasanya mencari di sini: pembeli yang menyaring 'rumah di Bandung Barat' tanpa menetapkan kecamatan lebih dulu, biasanya masih membandingkan Padalarang dengan Cikalongwetan atau Lembang
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Pusat pemerintahan kabupaten ini berada di Cikalongwetan. Namun pita pertumbuhannya justru memanjang di selatan. Padalarang, Cililin, dan Leuwigajah mendapat dorongan dari tol Padalarang-Cileunyi serta gerbang Baros. Wilayah utara dan timur masih berupa perbukitan dan lahan pertanian.
+
+Pasokan rumah baru karena itu terkonsentrasi di koridor selatan. Harga di Padalarang bergerak lebih cepat daripada rata-rata kabupaten. Banyak pembeli menyaring rumah di Bandung Barat tanpa menetapkan kecamatan lebih dulu. Mereka biasanya masih membandingkan Padalarang dengan Cikalongwetan atau Lembang.
+
+Langkah Praktis yang Bisa Dimulai Minggu Ini
+
+Minggu ini, tetapkan satu kecamatan sebelum membandingkan harga. Lalu tempuh rute dari calon rumah ke tempat kerja pada jam sibuk. Catat waktu tempuhnya, bukan hanya jarak kilometer. Perbedaan dua puluh menit setiap hari terasa besar setelah setahun.
+
+Bandingkan juga angka cicilan dengan penghasilan bulanan Anda. Valley Cityview di Desa Laksanamekar, Padalarang, menawarkan tipe 45/72. Cicilannya Rp 3.871.000/bulan dengan tenor hingga 20 tahun. Booking fee Rp 5.000.000 bisa Anda siapkan sambil menjadwalkan survei lokasi akhir pekan ini.
+
+Risiko yang Perlu Diketahui Sejak Awal
+
+Kabupaten Bandung Barat berpusat di Cikalongwetan, tetapi pertumbuhan menumpuk di selatan. Tol Padalarang-Cileunyi dan gerbang Baros menarik pengembang 
+
+[... truncated, full article at https://valleycityview.id/blog/rumah-dijual-bandung-tengah]
 
 ---
 
