@@ -2,12 +2,17 @@
 title: "Rumah Dijual Bandung Barat: 7 Panduan Praktis"
 slug: "rumah-dijual-bandung-barat"
 description: "Panduan rumah dijual bandung barat untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-16"
+date: 2026-12-07
+updated: 2026-12-07
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Dijual Bandung Barat: 7 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - harga-perumahan-cimahi
+  - harga-perumahan-di-padalarang-bandung-barat
 ---
 
 Mencari rumah dijual bandung barat butuh ketelitian. Lokasi menentukan nilai jangka panjang. Jangan terburu-buru memilih unit tanpa memahami dinamika wilayah ini.
