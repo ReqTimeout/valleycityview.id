@@ -2,12 +2,17 @@
 title: "Rumah Bandung Cicilan Flat: 8 Panduan Praktis"
 slug: "rumah-bandung-cicilan-flat"
 description: "Mencari rumah bandung cicilan flat berarti menghitung apakah angka bulanannya benar-benar pas di gaji Anda"
-date: "2026-11-16"
+date: 2026-12-07
+updated: 2026-12-07
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Rumah Bandung Cicilan Flat: 8 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-gaji-5-juta-bisa-kpr-rumah
 ---
 
 Mencari rumah bandung cicilan flat berarti menghitung apakah angka bulanannya benar-benar pas di gaji Anda. Valley Cityview menawarkan tipe 45/72 di Laksanamekar, Padalarang, dengan cicilan Rp 3.871.000 per bulan selama tenor hingga 20 tahun.
