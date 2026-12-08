@@ -2,12 +2,17 @@
 title: "Apakah DP Rumah Bisa Hangus: 6 Panduan Praktis"
 slug: "apakah-dp-rumah-bisa-hangus"
 description: "Panduan apakah dp rumah bisa hangus untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-12-03"
+date: 2026-12-08
+updated: 2026-12-08
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Apakah DP Rumah Bisa Hangus: 6 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-dp-rumah-mengurangi-harga
 ---
 
 Apakah DP rumah bisa hangus? Bisa, jika pembeli melanggar perjanjian, tetapi tidak semua uang muka diperlakukan sama. Bedakan DP, booking fee, dan biaya administrasi sebelum Anda membayar.
