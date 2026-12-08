@@ -2,12 +2,17 @@
 title: "Jual Rumah Minimalis Bandung: 8 Panduan Praktis"
 slug: "jual-rumah-minimalis-bandung"
 description: "Panduan jual rumah minimalis bandung untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-16"
+date: 2026-12-08
+updated: 2026-12-08
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Minimalis Bandung: 8 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-gaji-5-juta-bisa-kpr-rumah
 ---
 
 Anda mencari opsi jual rumah minimalis bandung di sisi barat? Padalarang menawarkan akses tol cepat. Namun, harga tanah naik lebih tinggi daripada rata-rata kabupaten. Cek fakta lapangan sebelum memutuskan beli unit baru di koridor selatan ini.
