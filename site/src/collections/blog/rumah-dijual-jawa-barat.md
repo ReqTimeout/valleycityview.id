@@ -2,12 +2,17 @@
 title: "Rumah Dijual Jawa Barat: 6 Panduan Praktis"
 slug: "rumah-dijual-jawa-barat"
 description: "Rumah dijual Jawa Barat di sisi barat Bandung kerap diberi label \"lokasi strategis\" tanpa angka"
-date: "2026-12-03"
+date: 2026-12-08
+updated: 2026-12-08
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Dijual Jawa Barat: 6 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-gaji-5-juta-bisa-kpr-rumah
 ---
 
 Rumah dijual Jawa Barat di sisi barat Bandung kerap diberi label "lokasi strategis" tanpa angka. Valley Cityview di Laksanamekar, Padalarang, memberi patokan yang bisa Anda uji sendiri: 15 menit ke Stasiun KCIC Padalarang, 10 menit ke kampus Unjani Cimahi.
