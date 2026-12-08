@@ -2,12 +2,17 @@
 title: "Rumah KPR Jawa Barat: 6 Panduan Praktis"
 slug: "rumah-kpr-jawa-barat"
 description: "Panduan rumah kpr jawa barat untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-12-03"
+date: 2026-12-08
+updated: 2026-12-08
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Rumah KPR Jawa Barat: 6 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-gaji-5-juta-bisa-kpr-rumah
 ---
 
 Harga rumah KPR Jawa Barat di sisi barat Bandung kini mulai Rp 599.000.000. Tipe 45/72 di Laksanamekar, Padalarang, jadi patokan paling masuk akal untuk penghasilan angka pada tabel di atas–10 juta per bulan.
