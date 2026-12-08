@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-08
-# Articles: 193
-# Sitemap URLs: 215
+# Articles: 194
+# Sitemap URLs: 217
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (193)
+## Articles (194)
 
 ### Apakah Cicilan Rumah KPR Bisa Naik: 5 Panduan Praktis
 URL: https://valleycityview.id/blog/apakah-cicilan-rumah-kpr-bisa-naik
@@ -308,6 +308,59 @@ Yang Sering Salah Dibaca Pembeli
 Banyak calon pembeli mengira
 
 [... truncated, full article at https://valleycityview.id/blog/jual-rumah-minimalis-bandung]
+
+---
+
+### Pelepasan Cukai 2025 Rumah Pertama: 9 Panduan Praktis
+URL: https://valleycityview.id/blog/pelepasan-cukai-2025-rumah-pertama
+Category: panduan
+Published: 2026-12-08
+Description: Pelepasan cukai 2025 rumah pertama sering dicari calon pembeli yang baru mengenal istilah biaya properti
+
+FAQ:
+  1. Apakah pelepasan cukai 2025 rumah pertama itu biaya resmi KPR di Indonesia?
+     → Bukan istilah resmi dalam transaksi rumah di Indonesia. Dokumen KPR memakai istilah BPHTB, PPN, dan bea pengalihan hak atas tanah dan bangunan. Sebaiknya minta rincian biaya tertulis dari tim penjualan sebelum membayar apa pun.
+  2. Berapa cicilan Valley Cityview tipe 45/72?
+     → Dengan harga Rp 599.000.000 dan tenor 20 tahun, cicilannya Rp 3.871.000 per bulan. Unit ini punya luas bangunan 45 m² di atas lahan 72 m², dengan 2 kamar tidur dan 1 kamar mandi.
+  3. Apakah booking fee bisa dicicil?
+     → Ya, booking fee Rp 5.000.000 bisa dicicil. Minta jadwal angsurannya tertulis supaya tidak ada perubahan di tengah proses.
+  4. Apakah harga sudah termasuk biaya akta dan BPHTB?
+     → Tidak otomatis. Tanyakan langsung ke tim penjualan dan minta simulasi biaya di depan secara tertulis, lalu cocokkan dengan isi akad kredit.
+  5. Berapa jarak ke stasiun dan kampus?
+     → 15 menit ke Stasiun KCIC Padalarang dan 10 menit ke kampus Unjani Cimahi pada kondisi lalu lintas normal. Uji sendiri saat jam berangkat kerja sebelum memutuskan.
+
+Body:
+Pelepasan cukai 2025 rumah pertama sering dicari calon pembeli yang baru mengenal istilah biaya properti. Panduan ini memilah mana istilah yang benar-benar berlaku di Indonesia dan mana yang cuma salah kamus.
+
+Pelepasan Cukai 2025 Rumah Pertama: Bedakan Istilah Resmi dan Salah Kamus
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+
+Istilah pelepasan cukai 2025 rumah pertama muncul di banyak kolom pencarian, biasanya dari orang yang baru pertama kali mengurus KPR. Masalahnya, dalam transaksi rumah di Indonesia kamu tidak akan menemukan dokumen bernama itu. Yang kamu tanda tangani adalah BPHTB, PPN, bea pengalihan hak atas tanah dan bangunan, provisi bank, biaya appraisal, serta materai. Cukai, dalam khazanah administrasi Indonesia, merujuk pada barang tertentu seperti hasil tembakau dan minuman mengandung etil alkohol — bukan rumah tinggal.
+
+Karena itu, kalau ada pihak yang menawarkan "jasa pelepasan cukai 2025 rumah pertama" untuk unit yang akan kamu beli, berhenti dulu. Bukan berarti penipuan, tapi kamu berhak tahu persis biaya apa yang sedang dibicarakan. Minta rincian tertulis, dipisah antara harga unit, booking fee, dan biaya dokumen.
+
+Langkah konkret minggu ini: telepon tim penjualan dan minta daftar biaya di depan secara tertulis lewat WhatsApp atau surel. Jangan transfer apa pun sebelum daftar itu ada di tanganmu. Kalau penjual hanya menjawab "sudah termasuk semua" tanpa mau merinci, itu jawaban yang cukup jelas.
+
+Soal legalitas, jangan puas dengan satu kalimat "sudah aman". Minta lihat dokumen dan tanyakan prosesnya langsung ke tim penjualan, bukan ke artikel internet — termasuk tulisan ini.
+
+Menakar Cicilan Rp 3.871.000 Sebelum Percaya Iklan yang Terdengar Ringan
+
+Dengan harga Rp 599.000.000 dan tenor 20 tahun, cicilan Valley Cityview Rp 3.871.000 per bulan. Angka itu rekaman resmi, bukan tebakan pemasaran, dan bisa kamu pakai sebagai titik awal hitungan.
+
+Sekarang uji keuangannya sendiri. Ambil slip gaji terakhir, kurangi cicilan lama, transfer rutin ke keluarga, dan biaya kos. Bagi Rp 3.871.000 dengan sisa penghasilan bersih itu. Kalau hasilnya di atas sepertiga, jangan dipaksa. Otoritas Jasa Keuangan lewat kanal edukasi Sikapi Uangmu) menekankan pentingnya menghitung kemampuan bayar sebelum akad kredit ditandatangani, bukan sesudahnya.
+
+Kalau penghasilanmu ada di batas atas rentang pembaca artikel ini, cicilan tadi menyerap sekitar 39 persen. Kalau di batas bawah, porsi itu membengkak sampai hampir seluruh penghasilan bersih. Artinya, pelepasan cukai 2025 rumah pertama bukan variabel penentu; yang menentukan adalah uang muka dan sisa ruang hidup setelah cicilan dibayar.
+
+Contoh yang bisa kamu kerjakan bulan ini: buat tiga kolom di spreadsheet — pen
+
+[... truncated, full article at https://valleycityview.id/blog/pelepasan-cukai-2025-rumah-pertama]
 
 ---
 

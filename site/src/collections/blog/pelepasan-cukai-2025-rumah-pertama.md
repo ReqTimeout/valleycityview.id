@@ -2,12 +2,17 @@
 title: "Pelepasan Cukai 2025 Rumah Pertama: 9 Panduan Praktis"
 slug: "pelepasan-cukai-2025-rumah-pertama"
 description: "Pelepasan cukai 2025 rumah pertama sering dicari calon pembeli yang baru mengenal istilah biaya properti"
-date: "2026-12-03"
+date: 2026-12-08
+updated: 2026-12-08
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["panduan"]
 cover: "/media/curated/hero-3.webp"
 imageAlt: "Pelepasan Cukai 2025 Rumah Pertama: 9 Panduan Praktis — Visualisasi ruang kerja dan sudut baca dengan jendela tinggi"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-cicilan-rumah-kpr-bisa-naik
 ---
 
 Pelepasan cukai 2025 rumah pertama sering dicari calon pembeli yang baru mengenal istilah biaya properti. Panduan ini memilah mana istilah yang benar-benar berlaku di Indonesia dan mana yang cuma salah kamus.
