@@ -2,12 +2,17 @@
 title: "Apakah Cicilan Rumah KPR Bisa Naik: 5 Panduan Praktis"
 slug: "apakah-cicilan-rumah-kpr-bisa-naik"
 description: "Panduan apakah cicilan rumah kpr bisa naik untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-12-03"
+date: 2026-12-08
+updated: 2026-12-08
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Apakah Cicilan Rumah KPR Bisa Naik: 5 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-dp-rumah-bisa-hangus
 ---
 
 Apakah cicilan rumah KPR bisa naik? Bisa, dan itu bukan pertanyaan nakal. Angsuran yang tertulis di brosur hampir selalu dihitung dengan satu asumsi bunga tetap, sementara akad kredit berjalan dua puluh tahun.
