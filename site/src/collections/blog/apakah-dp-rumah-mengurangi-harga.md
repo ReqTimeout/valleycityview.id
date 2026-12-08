@@ -2,12 +2,17 @@
 title: "Apakah DP Rumah Mengurangi Harga: 9 Panduan Praktis"
 slug: "apakah-dp-rumah-mengurangi-harga"
 description: "Panduan apakah dp rumah mengurangi harga untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-12-03"
+date: 2026-12-08
+updated: 2026-12-08
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Apakah DP Rumah Mengurangi Harga: 9 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-gaji-5-juta-bisa-kpr-rumah
 ---
 
 Apakah DP rumah mengurangi harga? Tidak. DP adalah pembayaran awal yang memotong pokok kredit, bukan diskon harga. Di Valley Cityview, booking fee Rp 5.000.000 yang bisa dicicil tetap perlu dihitung sebelum akad.
