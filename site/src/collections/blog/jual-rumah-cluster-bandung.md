@@ -2,12 +2,17 @@
 title: "Jual Rumah Cluster Bandung: 5 Panduan Praktis"
 slug: "jual-rumah-cluster-bandung"
 description: "Panduan jual rumah cluster bandung untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-16"
+date: 2026-12-08
+updated: 2026-12-08
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Cluster Bandung: 5 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-gaji-5-juta-bisa-kpr-rumah
 ---
 
 Mencari **jual rumah cluster bandung** di Padalarang? Cek akses tol, status tanah, dan jarak ke pusat kota. Jangan hanya terpaku pada harga murah. Lokasi menentukan nilai jangka panjang hunian Anda.
