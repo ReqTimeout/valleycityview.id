@@ -2,12 +2,17 @@
 title: "Pinjaman Untuk Rumah Pertama: 6 Panduan Praktis"
 slug: "pinjaman-untuk-rumah-pertama"
 description: "Pinjaman untuk rumah pertama sering dijual sebagai angka cicilan yang terdengar ringan"
-date: "2026-12-03"
+date: 2026-12-09
+updated: 2026-12-09
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["panduan"]
 cover: "/media/curated/hero-3.webp"
 imageAlt: "Pinjaman Untuk Rumah Pertama: 6 Panduan Praktis — Visualisasi ruang kerja dan sudut baca dengan jendela tinggi"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-cicilan-rumah-kpr-bisa-naik
 ---
 
 Pinjaman untuk rumah pertama sering dijual sebagai angka cicilan yang terdengar ringan. Artikel ini membedah cara membaca tawaran itu memakai contoh nyata Valley Cityview: tipe 45/72 di Laksanamekar, Padalarang.

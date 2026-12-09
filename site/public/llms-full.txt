@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-09
-# Articles: 197
-# Sitemap URLs: 220
+# Articles: 198
+# Sitemap URLs: 221
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (197)
+## Articles (198)
 
 ### Apakah DP Rumah Bisa Dikembalikan: 9 Panduan Praktis
 URL: https://valleycityview.id/blog/apakah-dp-rumah-bisa-dikembalikan
@@ -121,6 +121,59 @@ Contoh yang bisa Anda kerjakan minggu ini: minta gambar denah berskala dan dafta
 Satu hal soal legalitas: jangan puas dengan jawaban lisan. Minta salinan dokumen yang berlaku dan verifikasi ke tim pen
 
 [... truncated, full article at https://valleycityview.id/blog/cara-cek-cicilan-rumah-btn]
+
+---
+
+### Pinjaman Untuk Rumah Pertama: 6 Panduan Praktis
+URL: https://valleycityview.id/blog/pinjaman-untuk-rumah-pertama
+Category: panduan
+Published: 2026-12-09
+Description: Pinjaman untuk rumah pertama sering dijual sebagai angka cicilan yang terdengar ringan
+
+FAQ:
+  1. Berapa cicilan Valley Cityview per bulan?
+     → Dengan harga Rp 599.000.000 dan tenor 20 tahun, cicilan Valley Cityview Rp 3.871.000 per bulan. Angka ini adalah rekaman saat artikel disusun, jadi mintakan tabel angsuran terbaru ke bank atau tim penjualan.
+  2. Berapa booking fee-nya dan apakah bisa dicicil?
+     → Booking fee Rp 5.000.000 dan bisa dicicil. Tanyakan jadwal cicilan serta konsekuensinya bila pengajuan KPR tidak disetujui bank.
+  3. Berapa penghasilan minimal agar cicilan ini aman?
+     → Tidak ada satu angka resmi yang berlaku untuk semua bank. Patokan praktis: cicilan tidak lebih dari sepertiga penghasilan bersih, sehingga dengan cicilan Rp 3.871.000 per bulan Anda perlu penghasilan bersih sekitar tiga kali lipatnya.
+  4. Berapa jarak ke stasiun dan kampus?
+     → Sekitar 15 menit ke Stasiun KCIC Padalarang dan 10 menit ke kampus Unjani Cimahi dengan kendaraan pribadi di luar jam padat. Uji sendiri pada jam berangkat kerja sebelum memutuskan.
+  5. Apakah angka harga bisa berubah?
+     → Angka di artikel ini adalah rekaman saat penulisan. Sebelum mengajukan pinjaman untuk rumah pertama, konfirmasi ulang harga, ketersediaan unit, dan skema pembayaran ke tim penjualan.
+
+Body:
+Pinjaman untuk rumah pertama sering dijual sebagai angka cicilan yang terdengar ringan. Artikel ini membedah cara membaca tawaran itu memakai contoh nyata Valley Cityview: tipe 45/72 di Laksanamekar, Padalarang.
+
+Pinjaman untuk Rumah Pertama: Periksa Angkanya Sebelum Tanda Tangan
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+
+Bank tidak menilai niat Anda, tetapi rasio. Yang dihitung adalah cicilan tetap terhadap penghasilan bersih bulanan. Patokan yang dipakai banyak analis kredit sederhana: cicilan sebaiknya tidak lebih dari sepertiga penghasilan. Dengan cicilan Rp 3.871.000 per bulan, penghasilan bersih yang terasa aman berada di sekitar tiga kali angka itu.
+
+Coba hitung sendiri minggu ini. Ambil slip gaji tiga bulan terakhir, rata-ratakan take home pay, lalu bandingkan dengan angka cicilan. Kalau hasilnya di bawah tiga kali, pinjaman untuk rumah pertama masih mungkin diambil, tetapi anggaran harian harus diubah lebih dulu: coret satu pos pengeluaran tetap, jangan berharap ada pemasukan tambahan yang belum pasti.
+
+Satu pos sering luput, yaitu uang muka di awal. Booking fee Rp 5.000.000 bisa dicicil, jadi minta jadwalnya tertulis. Telepon tim penjualan dan ajukan tiga pertanyaan: berapa lama tenor cicilan booking fee, apakah dana hangus bila KPR ditolak bank, dan biaya apa lagi yang menempel di awal.
+
+Tenor 20 tahun membuat angka bulanan terlihat ringan, dan itu memang tujuannya. Konsekuensinya, total pembayaran sepanjang tenor jauh melampaui harga unit. Minta bank menampilkan tabel angsuran penuh, bukan hanya baris pertama yang cantik.
+
+Kenapa Cicilan Rp 3.871.000 Terasa Berbeda di Tiap Kantong
+
+Cicilan bukan total biaya bulanan. Setelah kunci diserahkan, ada listrik, air, iuran lingkungan, dan perawatan kecil yang tidak masuk akun bank. Untuk unit 45 m² dengan 2 kamar tidur dan 1 kamar mandi, biaya operasional itu kecil, tetapi tetap harus masuk hitungan.
+
+Cara praktisnya: selama satu bulan, catat semua pengeluaran rumah tangga di buku atau aplikasi. Setelah itu, tambahkan angka cicilan di atasnya. Kalau totalnya melewati penghasilan bersih, pinjaman untuk rumah pertama akan menekan pos lain, dan biasanya yang pertama dipotong adalah dana darurat.
+
+Bandingkan juga secara kualitatif. Harga hunian di kawasan besar seperti Summarecon atau Podomoro jauh di atas kelas ini, jadi jangan pakai cicilan proyek itu sebagai patokan. Yang lebih adil: bandingkan biaya total 20 tahun, termasuk bunga dan biaya administrasi, dengan kemampuan Anda menabung.
+
+Sebelum tanda tangan, periksa kanal edukasi konsumen OJK di https://sikapiuangmu.sumber resmi untuk memahami hak Anda saat mengajukan kredit dan cara membaca penawaran bunga. Modal satu jam membaca di sana lebih murah
+
+[... truncated, full article at https://valleycityview.id/blog/pinjaman-untuk-rumah-pertama]
 
 ---
 
