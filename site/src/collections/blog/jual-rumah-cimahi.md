@@ -2,12 +2,17 @@
 title: "Jual Rumah Cimahi: 7 Panduan Praktis"
 slug: "jual-rumah-cimahi"
 description: "Panduan jual rumah cimahi untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-09
+updated: 2026-12-09
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Cimahi: 7 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - harga-perumahan-cimahi
+  - harga-perumahan-di-padalarang-bandung-barat
 ---
 
 Mencari opsi jual rumah cimahi? Lokasi menjadi penentu utama sebelum memutuskan membeli. Cek akses tol dan fasilitas kesehatan di sekitar Padalarang agar cicilan bulanan tetap masuk akal bagi keluarga muda.
