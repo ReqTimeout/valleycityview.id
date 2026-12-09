@@ -2,12 +2,17 @@
 title: "Rumah Cimahi Dijual: 7 Panduan Praktis"
 slug: "rumah-cimahi-dijual"
 description: "Panduan rumah cimahi dijual untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-09
+updated: 2026-12-09
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Cimahi Dijual: 7 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-cicilan-rumah-kpr-bisa-naik
 ---
 
 Mencari rumah cimahi dijual di area strategis? Cek lokasi Valley Cityview di Laksanamekar, Padalarang. Hunian tipe 45/72 ini menawarkan akses mudah ke koridor utama Bandung-Jakarta bagi keluarga muda.
