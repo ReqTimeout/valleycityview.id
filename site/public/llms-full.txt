@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-09
-# Articles: 196
-# Sitemap URLs: 219
+# Articles: 197
+# Sitemap URLs: 220
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,60 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (196)
+## Articles (197)
+
+### Apakah DP Rumah Bisa Dikembalikan: 9 Panduan Praktis
+URL: https://valleycityview.id/blog/apakah-dp-rumah-bisa-dikembalikan
+Category: kpr
+Published: 2026-12-09
+Description: Panduan apakah dp rumah bisa dikembalikan untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+  1. Kalau KPR saya ditolak bank, apakah DP rumah bisa dikembalikan?
+     → Umumnya booking fee dikembalikan, sebagian atau penuh, dengan potongan biaya administrasi. Namun besarnya sangat bergantung pada klausul di surat pemesanan unit Anda. Karena itu, minta ketentuan ini tertulis sebelum transfer.
+  2. Berapa booking fee di Valley Cityview dan apakah bisa dicicil?
+     → Booking fee Rp 5.000.000 dan bisa dicicil. Nominal ini berfungsi mengunci unit sebelum pengajuan KPR diproses bank. Tanyakan jadwal cicilan dan konsekuensinya bila Anda terlambat membayar.
+  3. Apakah DP rumah bisa dikembalikan kalau saya batal karena pindah kerja?
+     → Pada pembatalan dari sisi pembeli, booking fee biasanya hangus karena unit sudah ditarik dari pasaran. Sebagian developer menawarkan opsi pengalihan ke pembeli lain, tetapi itu kebijakan internal. Pastikan Anda sudah yakin dengan lokasi dan angsuran sebelum membayar.
+  4. Berapa cicilan Valley Cityview dan berapa lama tenornya?
+     → Dengan harga Rp 599.000.000 dan tenor 20 tahun, cicilannya Rp 3.871.000 per bulan. Bandingkan angka itu dengan penghasilan bersih bulanan Anda, idealnya di bawah 35 persen.
+  5. Apa yang harus saya minta tertulis sebelum transfer?
+     → Surat pemesanan unit yang memuat klausul pembatalan, prosedur pengembalian, dan skenario penolakan kredit, plus kuitansi resmi setiap pembayaran. Simpan juga tangkapan layar percakapan dengan tim penjualan sebagai pelengkap.
+
+Body:
+Apakah DP rumah bisa dikembalikan? Jawabannya bergantung pada dokumen yang Anda tanda tangani, bukan pada janji lisan saat presentasi. Di Valley Cityview, booking fee Rp 5.000.000 adalah titik pertama yang perlu Anda periksa sebelum transfer.
+
+Apakah DP Rumah Bisa Dikembalikan? Ini yang Harus Dipahami Sebelum Transfer
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+
+Pertanyaan "apakah DP rumah bisa dikembalikan" biasanya muncul beberapa jam setelah calon pembeli mengirim transfer booking fee, lalu membaca ulang chat-nya sendiri dan mulai ragu. Wajar. Uang muka adalah komitmen terbesar Anda sebelum akad kredit, dan tidak ada satu jawaban yang berlaku untuk semua proyek.
+
+Hal pertama yang perlu dipisahkan: booking fee dan uang muka bukan hal yang sama. Booking fee Rp 5.000.000 di Valley Cityview dipakai untuk mengunci unit, dan nominalnya bisa dicicil. Uang muka adalah porsi harga yang dibayar setelah bank menyetujui KPR. Keduanya sering punya klausul pengembalian yang berbeda, bahkan dalam satu proyek yang sama.
+
+Contoh konkret yang bisa Anda kerjakan minggu ini: minta salinan surat pemesanan unit sebelum transfer apa pun. Cari tiga kata di dalamnya — "pembatalan", "pengembalian", dan "penolakan kredit". Kalau ketiganya tidak muncul, minta dibuatkan addendum tertulis. Jangan puas dengan kalimat "aman, Pak, semua di sini bisa dibicarakan".
+
+Sikap hati-hati ini sejalan dengan yang biasa ditekankan Otoritas Jasa Keuangan kepada konsumen pembiayaan: pahami isi perjanjian sebelum menandatangani, termasuk hak dan kewajiban saat terjadi gagal bayar atau pembatalan. Rujukan edukasinya ada di Sikapi Uangmu OJK).
+
+Tiga Skenario yang Menentukan Uang Anda Kembali atau Tidak
+
+Skenario pertama: Anda membatalkan sendiri karena berubah pikiran. Ini posisi terlemah. Booking fee umumnya hangus karena developer sudah menarik unit dari pasaran selama Anda memproses. Karena itu, jangan pernah transfer sebelum yakin dengan lokasi dan angsuran.
+
+Skenario kedua: pengajuan KPR ditolak bank. Banyak developer memilih mengembalikan booking fee, sebagian atau penuh, dengan potongan biaya administrasi. Tetapi ini kebijakan, bukan hak yang otomatis. Kalau tidak tertulis, Anda bergantung pada iktikad baik penjual.
+
+Skenario ketiga: developer tidak memenuhi kewajiban, misalnya serah terima mundur jauh dari jadwal atau spesifikasi tidak sesuai. Di sini posisi pembeli jauh lebih kuat, dan biasanya jalur penyelesaiannya diatur di perjanjian pengikatan jual beli.
+
+Sebelum membayar apa pun, lakukan satu langkah pencegahan: datang ke bank dan tanya apakah mereka bisa melakukan pengecekan awal atas riwayat kredit Anda. Kalau hasilnya bermasalah, urungkan niat membayar booking fee dulu. Pertanyaan ap
+
+[... truncated, full article at https://valleycityview.id/blog/apakah-dp-rumah-bisa-dikembalikan]
+
+---
 
 ### Cara Cek Cicilan Rumah Btn: 5 Panduan Praktis
 URL: https://valleycityview.id/blog/cara-cek-cicilan-rumah-btn

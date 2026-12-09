@@ -2,12 +2,17 @@
 title: "Apakah DP Rumah Bisa Dikembalikan: 9 Panduan Praktis"
 slug: "apakah-dp-rumah-bisa-dikembalikan"
 description: "Panduan apakah dp rumah bisa dikembalikan untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-12-03"
+date: 2026-12-09
+updated: 2026-12-09
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Apakah DP Rumah Bisa Dikembalikan: 9 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-cicilan-rumah-kpr-bisa-naik
 ---
 
 Apakah DP rumah bisa dikembalikan? Jawabannya bergantung pada dokumen yang Anda tanda tangani, bukan pada janji lisan saat presentasi. Di Valley Cityview, booking fee Rp 5.000.000 adalah titik pertama yang perlu Anda periksa sebelum transfer.
