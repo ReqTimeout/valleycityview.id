@@ -2,12 +2,17 @@
 title: "Rumah Sekarang Harga Berapa: 5 Panduan Praktis"
 slug: "rumah-sekarang-harga-berapa"
 description: "Kalau kamu sedang menimbang rumah sekarang harga berapa di sisi barat Bandung, angka paling jujur bukan yang tercetak di spanduk, "
-date: "2026-12-03"
+date: 2026-12-09
+updated: 2026-12-09
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Rumah Sekarang Harga Berapa: 5 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-cicilan-rumah-kpr-bisa-naik
 ---
 
 Kalau kamu sedang menimbang rumah sekarang harga berapa di sisi barat Bandung, angka paling jujur bukan yang tercetak di spanduk, melainkan yang muncul setelah harga dipecah ke cicilan bulanan.

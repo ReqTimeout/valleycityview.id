@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
-# Generated: 2026-12-08
-# Articles: 194
-# Sitemap URLs: 217
+# Generated: 2026-12-09
+# Articles: 195
+# Sitemap URLs: 218
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,64 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (194)
+## Articles (195)
+
+### Rumah Sekarang Harga Berapa: 5 Panduan Praktis
+URL: https://valleycityview.id/blog/rumah-sekarang-harga-berapa
+Category: harga
+Published: 2026-12-09
+Description: Kalau kamu sedang menimbang rumah sekarang harga berapa di sisi barat Bandung, angka paling jujur bukan yang tercetak di spanduk, 
+
+FAQ:
+  1. Cicilan Valley Cityview berapa per bulan?
+     → Dengan harga Rp 599.000.000 dan tenor 20 tahun, cicilannya Rp 3.871.000 per bulan. Angka itu belum termasuk biaya di luar KPR seperti notaris dan pajak pembeli.
+  2. Booking fee-nya berapa dan apakah benar bisa dicicil?
+     → Booking fee Rp 5.000.000 dan bisa dicicil. Tanyakan langsung skema angsurannya ke tim penjualan, termasuk berapa kali pembayaran dan kapan jatuh temponya.
+  3. Berapa luas unit dan berapa kamarnya?
+     → Bangunannya 45 m² di atas lahan 72 m², dengan 2 kamar tidur dan 1 kamar mandi. Tipe ini biasa disebut tipe 45/72.
+  4. Berapa jarak ke Stasiun KCIC Padalarang dan kampus Unjani?
+     → Sekitar 15 menit ke Stasiun KCIC Padalarang dan 10 menit ke kampus Unjani Cimahi dengan kendaraan pribadi pada kondisi jalan normal. Sebaiknya kamu uji sendiri pada jam berangkat kerja.
+  5. Apakah harga Rp 599.000.000 masih berlaku saat saya bertanya?
+     → Angka yang berlaku adalah yang dikonfirmasi tim penjualan pada hari kamu bertanya, jadi minta konfirmasi tertulis. Simpan pesan atau surat penawarannya sebagai pegangan saat menghitung cicilan.
+
+Body:
+Kalau kamu sedang menimbang rumah sekarang harga berapa di sisi barat Bandung, angka paling jujur bukan yang tercetak di spanduk, melainkan yang muncul setelah harga dipecah ke cicilan bulanan.
+
+Rumah sekarang harga berapa di Laksanamekar, Padalarang?
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+
+Di Valley Cityview, pertanyaan rumah sekarang harga berapa dijawab dengan satu angka: Rp 599.000.000 untuk unit tipe 45/72 di Desa Laksanamekar, Padalarang, Cimahi. Luas bangunannya 45 m² di atas lahan 72 m², dengan 2 kamar tidur dan 1 kamar mandi. Tidak ada frasa "mulai dari" yang membuat harga terlihat lebih murah daripada kenyataan.
+
+Angka itu adalah harga KPR, bukan harga yang dibayar tunai di meja notaris. Artinya, yang perlu kamu bandingkan bukan hanya harga, tapi juga tenor dan uang muka. Dua pembeli bisa menyebut harga yang sama namun cicilannya berbeda karena tenor dan skema yang diambil tidak sama.
+
+Contoh yang bisa kamu kerjakan minggu ini: telepon tim penjualan, lalu minta tiga hal dalam satu percakapan — harga KPR, tenor maksimum, dan rincian booking fee Rp 5.000.000. Tulis jawabannya di satu lembar kertas. Kalau penjual hanya mau menyebut cicilan tanpa menyebut harga, itu tanda kamu perlu bertanya lebih tegas.
+
+Sebagai pembanding, proyek-proyek besar di koridor utara Bandung dan sekitar tol biasanya berada jauh di atas kelas ini. Kamu tidak perlu tahu angkanya untuk menyimpulkan bahwa selisihnya bukan sedikit. Yang perlu kamu tahu: dengan kelas harga seperti Valley Cityview, apa yang kamu dapat dan apa yang harus kamu korbankan.
+
+Dari harga ke cicilan: hitung rasio sendiri sebelum akad
+
+Dengan harga Rp 599.000.000 dan tenor 20 tahun, cicilan Valley Cityview Rp 3.871.000 per bulan.
+
+Sekarang coba hitung sendiri, karena rumah sekarang harga berapa sebenarnya pertanyaan tentang rasio, bukan tentang angka besar di brosur. Buka slip gaji terakhir, ambil angka yang benar-benar masuk rekening, lalu bagi cicilan Rp 3.871.000 dengan angka itu. Kalau hasilnya di atas sepertiga, ruang gerakmu tipis: satu kenaikan biaya listrik atau satu bulan tanpa penghasilan tambahan bisa langsung terasa.
+
+Jangan lupa cicilan lain yang sudah berjalan. Motor, pinjaman daring, kartu kredit — semuanya memotong kemampuan bayar yang sama. OJK secara rutin mengingatkan agar masyarakat menghitung kemampuan bayar sebelum mengambil kredit, bukan setelah akad, seperti dijelaskan pada kanal edukasi dan perlindungan konsumen OJK).
+
+Kalau rasio cicilan masih di bawah sepertiga dan sisa penghasilan cukup untuk biaya hidup, baru bicara soal booking fee dan biaya di depan. Urutannya penting: kemampuan bayar dulu, keinginan belakangan.
+
+Booking fee dan biaya di depan yang sering luput
+
+Bookin
+
+[... truncated, full article at https://valleycityview.id/blog/rumah-sekarang-harga-berapa]
+
+---
 
 ### Apakah Cicilan Rumah KPR Bisa Naik: 5 Panduan Praktis
 URL: https://valleycityview.id/blog/apakah-cicilan-rumah-kpr-bisa-naik
