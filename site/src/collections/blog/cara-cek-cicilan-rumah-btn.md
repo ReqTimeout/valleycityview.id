@@ -2,12 +2,17 @@
 title: "Cara Cek Cicilan Rumah Btn: 5 Panduan Praktis"
 slug: "cara-cek-cicilan-rumah-btn"
 description: "Cara cek cicilan rumah BTN sebenarnya tidak perlu menebak-nebak: angka cicilan sudah tertulis di simulasi resmi, dan yang perlu An"
-date: "2026-12-03"
+date: 2026-12-09
+updated: 2026-12-09
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Cara Cek Cicilan Rumah Btn: 5 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-cicilan-rumah-kpr-bisa-naik
 ---
 
 Cara cek cicilan rumah BTN sebenarnya tidak perlu menebak-nebak: angka cicilan sudah tertulis di simulasi resmi, dan yang perlu Anda uji adalah apakah angka itu masuk akal dengan gaji bulanan Anda.

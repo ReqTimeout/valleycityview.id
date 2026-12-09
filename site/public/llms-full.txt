@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-09
-# Articles: 195
-# Sitemap URLs: 218
+# Articles: 196
+# Sitemap URLs: 219
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,60 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (195)
+## Articles (196)
+
+### Cara Cek Cicilan Rumah Btn: 5 Panduan Praktis
+URL: https://valleycityview.id/blog/cara-cek-cicilan-rumah-btn
+Category: harga
+Published: 2026-12-09
+Description: Cara cek cicilan rumah BTN sebenarnya tidak perlu menebak-nebak: angka cicilan sudah tertulis di simulasi resmi, dan yang perlu An
+
+FAQ:
+  1. Berapa cicilan Valley Cityview per bulan?
+     → Dengan harga KPR Rp 599.000.000 dan tenor 20 tahun, cicilan Valley Cityview Rp 3.871.000 per bulan. Angka ini adalah simulasi, jadi minta versi tertulis dari bagian pemasaran sebelum Anda menghitung anggaran bulanan.
+  2. Cara cek cicilan rumah BTN paling cepat bagaimana?
+     → Minta simulasi tertulis dari bagian pemasaran, lalu cocokkan dengan kalkulator KPR di aplikasi mobile banking. Masukkan harga Rp 599.000.000 dan tenor 20 tahun, lalu bandingkan hasilnya dengan Rp 3.871.000 per bulan.
+  3. Booking fee-nya berapa dan apakah bisa dicicil?
+     → Booking fee Valley Cityview Rp 5.000.000 dan bisa dicicil. Tanyakan jumlah angsuran dan jatuh temponya, lalu sisihkan dana itu terpisah dari uang muka.
+  4. Berapa luas rumah dan lahannya?
+     → Tipe 45/72 berarti bangunan 45 m² di atas lahan 72 m², dengan dua kamar tidur dan satu kamar mandi. Sisa lahan di luar bangunan sekitar 27 m².
+  5. Apakah 15 menit ke Stasiun KCIC Padalarang itu realistis?
+     → Klaim 15 menit ke Stasiun KCIC Padalarang perlu Anda uji sendiri pada jam berangkat kerja. Ukur rute yang sama pagi dan sore, lalu bandingkan selisih waktunya sebelum memutuskan.
+
+Body:
+Cara cek cicilan rumah BTN sebenarnya tidak perlu menebak-nebak: angka cicilan sudah tertulis di simulasi resmi, dan yang perlu Anda uji adalah apakah angka itu masuk akal dengan gaji bulanan Anda.
+
+Cara Cek Cicilan Rumah BTN Sebelum Menandatangani Apa Pun
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+
+Iklan "cicilan 1 jutaan" memang bikin curiga, dan kecurigaan itu sehat. Cara cek cicilan rumah BTN yang paling aman adalah meminta angka tertulis dari bagian pemasaran, bukan angka yang disebut lewat telepon sekali lalu hilang. Di Valley Cityview, angka itu dibuka di depan: KPR Rp 599.000.000 dengan cicilan Rp 3.871.000 per bulan untuk tenor 20 tahun.
+
+Minggu ini, lakukan satu hal konkret. Telepon kantor pemasaran dan minta tiga dokumen tertulis: daftar harga unit, skema cicilan per tenor, dan rincian booking fee. Booking fee Valley Cityview Rp 5.000.000 dan bisa dicicil — tanyakan berapa kali angsuran, berapa nominal per angsuran, dan kapan jatuh tempo terakhirnya. Kalau penjual menghindar memberi angka tertulis, itu jawaban tersendiri.
+
+Cara cek cicilan rumah BTN juga bisa Anda lakukan sendiri lewat aplikasi mobile banking. Buka menu simulasi KPR, masukkan harga Rp 599.000.000, pilih tenor 20 tahun, lalu lihat angka yang keluar. Kalau hasilnya jauh di bawah Rp 3.871.000, jangan langsung senang — tanyakan asumsinya: bunga tetap atau mengambang, dan biaya apa saja yang belum masuk hitungan.
+
+Perhatikan juga bahwa cicilan Rp 3.871.000 adalah angka pokok plus bunga, bukan total pengeluaran bulanan. Masih ada biaya provisi, asuransi, dan administrasi di awal. Saat meminta simulasi, minta rincian biaya awal itu ditulis terpisah supaya Anda tidak kaget di akad.
+
+Harga Rp 599.000.000: Isi Tipe 45/72 di Laksanamekar
+
+Dengan harga Rp 599.000.000, Anda mendapat bangunan 45 m² di atas lahan 72 m², dua kamar tidur, dan satu kamar mandi. Sisa lahan sekitar 27 m² di luar bangunan — cukup untuk carport dan taman kecil, tapi tidak cukup untuk kolam atau perluasan besar tanpa membongkar denah.
+
+Angka itu perlu dibandingkan secara kualitatif, bukan sekadar nama. Kawasan seperti Summarecon atau Podomoro di sisi timur Bandung berada jauh di atas kelas harga ini; yang Anda bayar di Valley Cityview bukan gengsi nama kawasan, melainkan akses harian ke Padalarang dan Cimahi.
+
+Contoh yang bisa Anda kerjakan minggu ini: minta gambar denah berskala dan daftar spesifikasi material. Ukur sendiri apakah 45 m² realistis untuk dua kamar tidur, ruang tamu, dapur, dan kamar mandi sekaligus. Kalau perlu, bawa meteran kain dan bandingkan dengan rumah kontrakan Anda sekarang.
+
+Satu hal soal legalitas: jangan puas dengan jawaban lisan. Minta salinan dokumen yang berlaku dan verifikasi ke tim pen
+
+[... truncated, full article at https://valleycityview.id/blog/cara-cek-cicilan-rumah-btn]
+
+---
 
 ### Rumah Sekarang Harga Berapa: 5 Panduan Praktis
 URL: https://valleycityview.id/blog/rumah-sekarang-harga-berapa
