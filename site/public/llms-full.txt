@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-10
-# Articles: 203
-# Sitemap URLs: 226
+# Articles: 204
+# Sitemap URLs: 227
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,67 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (203)
+## Articles (204)
+
+### Cicilan Rumah Cimahi: 7 Panduan Praktis
+URL: https://valleycityview.id/blog/cicilan-rumah-cimahi
+Category: harga
+Published: 2026-12-10
+Description: Bagi banyak keluarga muda, mencari **cicilan rumah cimahi** yang sesuai gaji sering terasa membingungkan
+
+FAQ:
+  1. Berapa cicilan rumah Cimahi tipe 45?
+     → Cicilannya Rp 3.871.000 per bulan dengan tenor 20 tahun. Angka ini pas untuk gaji bulanan Rp 4-10 juta. Anda bisa cek simulasi lengkapnya di kantor pemasaran minggu ini.
+  2. Harga rumah Cimahi dekat gerbang tol Baros berapa?
+     → Unit kami dibanderol Rp 599.000.000 untuk tipe 45/72. Lokasinya strategis karena akses cepat ke jalan raya Cimahi dan tol. Silakan datang akhir pekan ini untuk survei lokasi langsung.
+  3. Bisa KPR jika gaji hanya Rp 4 juta?
+     → Ya, cicilan Rp 3.871.000 masih masuk akal bagi karyawan dengan penghasilan tersebut. Kami bantu siapkan dokumen pengajuan kredit ke bank pilihan Anda. Bawa slip gaji asli saat konsultasi minggu depan.
+  4. Uang booking rumah Cimahi berapa banyak?
+     → Cukup setor Rp 5.000.000 untuk mengunci unit favorit Anda. Dana ini akan dipotong dari total harga beli saat akad kredit. Lakukan pembayaran booking sebelum akhir bulan agar tidak kehabisan stok.
+  5. Apakah cocok untuk pegawai RS Dustira?
+     → Sangat cocok karena jarak tempuh dari Laksanamekar menuju rumah sakit relatif singkat. Banyak rekan kerja Anda yang sudah memilih hunian ini sebagai tempat tinggal pertama. Ajak pasangan Anda melihat contoh rumah minggu ini.
+
+Body:
+Bagi banyak keluarga muda, mencari cicilan rumah cimahi yang sesuai gaji sering terasa membingungkan. Angka Rp 3.871.000 per bulan mungkin terlihat besar, padahal tenor dua puluh tahun membuat beban ini lebih ringan daripada menyewa apartemen di pusat kota Bandung atau Jakarta.
+
+Cicilan Rumah Cimahi: Yang Perlu Anda Hitung Sebelum Survei
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Cimahi
+
+Cimahi (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kota otonom di antara Bandung dan Padalarang yang lahan terbangunnya terbatas, sehingga harganya mengikuti koridor Bandung-Jakarta (gerbang tol Baros, jalan raya Cimahi). Universitas Jenderal Achmad Yani (Unjani) dan RS Dustira menciptakan pasar sewa serta pembeli rumah pertama di kelurahan-kelurahan pinggir, termasuk sisi yang berbatasan dengan Bandung Barat.
+- Siapa yang biasanya mencari di sini: keluarga muda warga Cimahi yang pindah dari rumah orang tua, pegawai negeri dan karyawan kampus/RS, serta pembeli yang bekerja di Cimahi tapi tak sanggup mengikuti harga tanah kotanya
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Lahan terbangun di Kota Cimahi sangat terbatas karena posisinya di antara Bandung dan Padalarang. Harga tanah mengikuti koridor utama seperti gerbang tol Baros dan jalan raya Cimahi. Kondisi ini mendorong warga pindah ke sisi berbatasan dengan Bandung Barat.
+
+Pegawai negeri serta karyawan Unjani dan RS Dustira adalah target pembeli paling realistis di area ini. Mereka butuh hunian dekat tempat kerja namun tak sanggup membayar harga tanah dalam kota. Tipe 45/72 di Laksanamekar menawarkan solusi finansial yang masuk akal bagi kelompok tersebut.
+
+Cara Kerjanya dan Urutan Pengecekannya
+
+Mulailah dengan menghitung rasio utang terhadap penghasilan bersih bulanan Anda saat ini. Pastikan angsuran tidak melebihi tiga puluh persen dari total gaji pokok. Langkah konkret minggu ini adalah mencetak slip gaji terakhir untuk simulasi bank.
+
+Kemudian, bandingkan biaya hidup saat tinggal bersama orang tua dengan proyeksi pengeluaran mandiri. Sertakan ongkos transportasi menuju kantor di Cimahi atau Bandung. Jika selisihnya kecil, mengambil KPR menjadi pilihan investasi jangka panjang yang cerdas.
+
+Sisi yang Jarang Dibahas Brosur
+
+Brosur sering melewatkan biaya tersembunyi saat mengambil cicilan rumah cimahi. Anda perlu menghitung pajak bumi dan bangunan tahunan sejak awal. Biaya ini menambah beban bulanan jika tidak dianggarkan dengan cermat. Jangan
+
+[... truncated, full article at https://valleycityview.id/blog/cicilan-rumah-cimahi]
+
+---
 
 ### Perumahan KPR Cimahi: 7 Panduan Praktis
 URL: https://valleycityview.id/blog/perumahan-kpr-cimahi

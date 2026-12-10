@@ -2,12 +2,17 @@
 title: "Cicilan Rumah Cimahi: 7 Panduan Praktis"
 slug: "cicilan-rumah-cimahi"
 description: "Bagi banyak keluarga muda, mencari **cicilan rumah cimahi** yang sesuai gaji sering terasa membingungkan"
-date: "2026-11-15"
+date: 2026-12-10
+updated: 2026-12-10
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Cicilan Rumah Cimahi: 7 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - bukit-indah-residence-cimahi
+  - harga-perumahan-cimahi
+  - harga-perumahan-di-padalarang-bandung-barat
 ---
 
 Bagi banyak keluarga muda, mencari **cicilan rumah cimahi** yang sesuai gaji sering terasa membingungkan. Angka Rp 3.871.000 per bulan mungkin terlihat besar, padahal tenor dua puluh tahun membuat beban ini lebih ringan daripada menyewa apartemen di pusat kota Bandung atau Jakarta.
