@@ -2,12 +2,17 @@
 title: "Perumahan KPR Cimahi: 7 Panduan Praktis"
 slug: "perumahan-kpr-cimahi"
 description: "Panduan perumahan kpr cimahi untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-10
+updated: 2026-12-10
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Perumahan KPR Cimahi: 7 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - bukit-indah-residence-cimahi
+  - harga-perumahan-cimahi
+  - harga-perumahan-di-padalarang-bandung-barat
 ---
 
 Mencari perumahan kpr cimahi yang terjangkau bagi keluarga muda? Tipe 45/72 di Laksanamekar, Padalarang, menawarkan cicilan Rp 3.871.000/bulan dengan tenor hingga dua puluh tahun.
