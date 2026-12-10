@@ -2,12 +2,17 @@
 title: "Perumahan Padalarang Murah: 6 Panduan Praktis"
 slug: "perumahan-padalarang-murah"
 description: "Mencari **perumahan padalarang murah** sering kali membingungkan karena banyak opsi subsidi yang lokasinya jauh"
-date: "2026-11-15"
+date: 2026-12-10
+updated: 2026-12-10
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Perumahan Padalarang Murah: 6 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-cicilan-rumah-kpr-bisa-naik
 ---
 
 Mencari **perumahan padalarang murah** sering kali membingungkan karena banyak opsi subsidi yang lokasinya jauh. Namun, ada hunian non-subsidi di Laksanamekar dengan cicilan setara gaji pekerja pabrik muda.
