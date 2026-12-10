@@ -2,12 +2,17 @@
 title: "Rumah Dekat Unjani: 6 Panduan Praktis"
 slug: "rumah-dekat-unjani"
 description: "Panduan rumah dekat unjani untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-10
+updated: 2026-12-10
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Dekat Unjani: 6 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-cicilan-rumah-kpr-bisa-naik
 ---
 
 Mencari rumah dekat unjani berarti memilih lokasi strategis di Padalarang. Valley Cityview menawarkan tipe 45/72 dengan cicilan Rp 3.871.000 per bulan, cocok bagi keluarga muda yang ingin stabilitas finansial tanpa mengorbankan akses kampus dan fasilitas kesehatan terdekat.

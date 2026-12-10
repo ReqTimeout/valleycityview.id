@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-10
-# Articles: 204
-# Sitemap URLs: 227
+# Articles: 205
+# Sitemap URLs: 228
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (204)
+## Articles (205)
 
 ### Cicilan Rumah Cimahi: 7 Panduan Praktis
 URL: https://valleycityview.id/blog/cicilan-rumah-cimahi
@@ -135,6 +135,66 @@ Biaya dan Risiko yang Sering Terlewat
 Selain cicilan pokok, Anda harus menyiapkan dana untuk provisi bank dan biaya notaris. Angka ini sering mengejutkan pembeli pertama karena tidak tercantum dalam brosur awal. Pastikan Anda menghitung total kebutuhan uang muka secara akurat sebelum mengajukan berkas. K
 
 [... truncated, full article at https://valleycityview.id/blog/perumahan-kpr-cimahi]
+
+---
+
+### Rumah Dekat Unjani: 6 Panduan Praktis
+URL: https://valleycityview.id/blog/rumah-dekat-unjani
+Category: lokasi
+Published: 2026-12-10
+Description: Panduan rumah dekat unjani untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+  1. Apakah rumah dekat Unjani masih tersedia?
+     → Valley Cityview di Laksanamekar menawarkan tipe 45/72 yang lokasinya strategis bagi karyawan kampus dan RS Dustira. Unit ini cocok untuk keluarga muda Cimahi yang ingin pindah dari rumah orang tua tanpa harus membayar harga tanah kota yang tinggi. Anda bisa mengecek ketersediaan unit terbaru dengan melakukan booking fee sebesar Rp 5.000.000 minggu ini.
+  2. Berapa cicilan bulanan untuk gaji 5 juta?
+     → Dengan tenor 20 tahun, cicilan per bulan mencapai Rp 3.871.000 sehingga sangat terjangkau bagi pegawai negeri atau karyawan swasta bergaji Rp 4-10 juta. Angka ini memungkinkan pembeli pertama mengatur arus kas harian tanpa mengorbankan kebutuhan pokok lainnya. Silakan konsultasikan simulasi kredit dengan agen kami untuk memastikan kelayakan finansial Anda saat ini.
+  3. Harga total rumahnya berapa sekarang?
+     → Total harga unit adalah Rp 599.000.000, sebuah nilai yang masuk akal mengingat keterbatasan lahan terbangun di koridor Cimahi-Padalarang. Pembeli tidak perlu khawatir soal lonjakan harga tanah karena properti ini sudah berada dalam zona stabil di sisi berbatasan Bandung Barat. Segera amankan slot Anda sebelum harga penyesuaian berlaku pada akhir bulan ini.
+  4. Bisa KPR jika penghasilan saya pas-pasan?
+     → Ya, skema pembiayaan dirancang khusus untuk calon pembeli rumah pertama dengan penghasilan Rp 4-10 juta per bulan. Kami membantu proses administrasi agar persetujuan bank berjalan lancar bagi karyawan kampus atau staf RS Dustira. Mulailah dengan menyiapkan dokumen slip gaji dan NPWP untuk mempercepat pengajuan aplikasi minggu depan.
+  5. Jaraknya ke gerbang tol Baros jauh?
+     → Lokasi di Laksanamekar memberikan akses mudah ke gerbang tol Baros dan jalan raya Cimahi sebagai jalur utama komuter. Posisi ini ideal bagi mereka yang bekerja di Bandung namun memilih tinggal di area dengan harga lebih bersahabat. Kunjungi lokasi akhir pekan ini untuk merasakan sendiri efisiensi waktu tempuh menuju pusat kota.
+
+Body:
+Mencari rumah dekat unjani berarti memilih lokasi strategis di Padalarang. Valley Cityview menawarkan tipe 45/72 dengan cicilan Rp 3.871.000 per bulan, cocok bagi keluarga muda yang ingin stabilitas finansial tanpa mengorbankan akses kampus dan fasilitas kesehatan terdekat.
+
+Rumah Dekat Unjani: Fakta Angka yang Jarang Diceritakan
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Cimahi
+
+Cimahi (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kota otonom di antara Bandung dan Padalarang yang lahan terbangunnya terbatas, sehingga harganya mengikuti koridor Bandung-Jakarta (gerbang tol Baros, jalan raya Cimahi). Universitas Jenderal Achmad Yani (Unjani) dan RS Dustira menciptakan pasar sewa serta pembeli rumah pertama di kelurahan-kelurahan pinggir, termasuk sisi yang berbatasan dengan Bandung Barat.
+- Siapa yang biasanya mencari di sini: keluarga muda warga Cimahi yang pindah dari rumah orang tua, pegawai negeri dan karyawan kampus/RS, serta pembeli yang bekerja di Cimahi tapi tak sanggup mengikuti harga tanah kotanya
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Cimahi memiliki lahan terbatas sehingga harga tanah terus naik mengikuti koridor utama. Banyak pembeli pertama kesulitan bersaing karena anggaran mereka tidak sebanding dengan nilai properti di pusat kota. Hunian di sisi berbatasan Bandung Barat menjadi solusi cerdas untuk tetap dekat kampus Unjani.
+
+Unit di Laksanamekar menyediakan alternatif masuk akal bagi pegawai negeri dan karyawan RS Dustira. Dengan booking fee Rp 5.000.000, Anda bisa mengamankan posisi sebelum harga bergerak lebih tinggi. Tenor hingga dua puluh tahun membuat beban bulanan terasa lebih ringan bagi kas keluarga.
+
+Daftar Periksa Sebelum Melangkah
+
+Periksa jarak tempuh nyata dari lokasi ke gerbang tol Baros atau jalan raya Cimahi. Pastikan rute harian menuju tempat kerja tidak memakan waktu berlebihan setiap pagi. Uji coba perjalanan pada jam sibuk untuk melihat kondisi lalu lintas sebenarnya.
+
+Hitung ulang kemampuan bayar Anda dengan asumsi bunga KPR yang berlaku saat ini. Bandingkan biaya sewa rumah lama dengan cicilan unit baru di sini. Langkah konkret minggu ini adalah mengunjungi kantor pemasaran untuk simulasi kredit resmi.
+
+Sisi yang Jarang Dibahas Brosur
+
+Brosur biasanya hanya menonjolkan jarak fisik ke gerbang kampus. Padahal, nilai sebenarnya ada pada aksesibilitas bagi penghuni harian. Lingkungan sekitar Unjani menawarkan ritme hidup yang stabil karena didomin
+
+[... truncated, full article at https://valleycityview.id/blog/rumah-dekat-unjani]
 
 ---
 
