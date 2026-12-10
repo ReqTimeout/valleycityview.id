@@ -2,12 +2,17 @@
 title: "Rumah Bandung 500 Jutaan: 9 Panduan Praktis"
 slug: "rumah-bandung-500-jutaan"
 description: "Panduan rumah bandung 500 jutaan untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-10
+updated: 2026-12-10
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Rumah Bandung 500 Jutaan: 9 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-cicilan-rumah-kpr-bisa-naik
 ---
 
 Mencari rumah bandung 500 jutaan sering kali berakhir dengan kekecewaan. Banyak iklan menyesatkan atau lokasi yang terlalu jauh dari akses utama. Valley Cityview menawarkan kejelasan harga dan posisi strategis di Padalarang, Cimahi.
