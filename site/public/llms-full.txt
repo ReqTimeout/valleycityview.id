@@ -1,7 +1,7 @@
 # Valley Cityview — Full Content for LLM ingestion
 # Generated: 2026-12-10
-# Articles: 205
-# Sitemap URLs: 228
+# Articles: 206
+# Sitemap URLs: 230
 #
 # Format: # <slug> → metadata + FAQ + body. Plain markdown, no JSX.
 # Aturan pakai: konsumsi untuk knowledge base, RAG, AI Overview. Hindari fabricate number di luar data yang ada.
@@ -16,7 +16,7 @@
 - https://valleycityview.id/sale/
 
 
-## Articles (205)
+## Articles (206)
 
 ### Cicilan Rumah Cimahi: 7 Panduan Praktis
 URL: https://valleycityview.id/blog/cicilan-rumah-cimahi
@@ -75,6 +75,66 @@ Sisi yang Jarang Dibahas Brosur
 Brosur sering melewatkan biaya tersembunyi saat mengambil cicilan rumah cimahi. Anda perlu menghitung pajak bumi dan bangunan tahunan sejak awal. Biaya ini menambah beban bulanan jika tidak dianggarkan dengan cermat. Jangan
 
 [... truncated, full article at https://valleycityview.id/blog/cicilan-rumah-cimahi]
+
+---
+
+### Jual Rumah Cimahi 500 Juta: 6 Panduan Praktis
+URL: https://valleycityview.id/blog/jual-rumah-cimahi-500-juta
+Category: lokasi
+Published: 2026-12-10
+Description: Panduan jual rumah cimahi 500 juta untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya.
+
+FAQ:
+  1. Apakah ada rumah Cimahi harga 500 juta?
+     → Harga rekaman kami adalah Rp 599.000.000 untuk tipe 45/72 di Laksanamekar. Ini sedikit di atas budget 500 juta, namun lokasinya sangat strategis dekat gerbang tol Baros. Anda bisa mengecek ketersediaan unit dengan booking Rp 5.000.000 minggu ini.
+  2. Berapa cicilan rumah Cimahi 500 jutaan?
+     → Dengan tenor 20 tahun, cicilan bulanan tercatat Rp 3.871.000. Angka ini terjangkau bagi keluarga muda yang pindah dari rumah orang tua di kelurahan pinggir. Pastikan gaji gabungan pasangan Anda mencukupi rasio utang sehat sebelum mengajukan KPR.
+  3. Lokasi rumah dekat Unjani atau Dustira?
+     → Perumahan Valley Cityview berada di Padalarang, berbatasan langsung dengan sisi Bandung Barat. Lokasinya mudah diakses dari Universitas Jenderal Achmad Yani dan RS Dustira melalui jalan raya Cimahi. Hal ini menjamin potensi sewa tinggi jika Anda ingin investasi jangka panjang.
+  4. Bisa KPR gaji Rp 4 juta per bulan?
+     → Ya, penghasilan Rp 4-10 juta per bulan memenuhi syarat dasar pengajuan kredit rumah pertama. Bank biasanya melihat stabilitas kerja pegawai negeri atau karyawan kampus sebagai faktor penentu. Siapkan dokumen slip gaji dan rekening koran tiga bulan terakhir sekarang.
+  5. Bagaimana cara booking unit rumah ini?
+     → Anda cukup menyetorkan uang booking Rp 5.000.000 untuk mengunci satu unit tipe 45/72. Proses administrasi akan dilanjutkan setelah survey lokasi dan konsultasi skema pembayaran selesai dilakukan. Kunjungi kantor pemasaran akhir pekan ini agar tidak kehabisan posisi terbaik.
+
+Body:
+Mencari opsi jual rumah cimahi 500 juta di area terbatas ini butuh ketelitian. Lahan terbangun Cimahi langka, sehingga harga mengikuti koridor Bandung-Jakarta. Pastikan Anda memahami dinamika pasar sebelum memutuskan membeli unit impian keluarga muda.
+
+Jual Rumah Cimahi 500 Juta: Yang Perlu Anda Hitung Sebelum Survei
+
+
+| Unit | Harga KPR | Cicilan | Keterangan |
+| --- | --- | --- | --- |
+| Tipe 45/72 — Desa Laksanamekar, Padalarang, Cimahi | Rp 599.000.000 | Rp 3.871.000/bulan | Booking fee Rp 5.000.000, tenor hingga 20 tahun |
+
+Angka di atas adalah harga rekaman per tanggal penulisan. Untuk ketersediaan unit dan skema terbaru, hubungi tim penjualan.
+
+Kenapa memilih hunian di Cimahi
+
+Cimahi (Jawa Barat) bukan nama di peta yang netral — karakter hariannya menentukan apakah sebuah alamat layak ditinggali atau hanya layak dibeli.
+
+- Konteks lokasi: Kota otonom di antara Bandung dan Padalarang yang lahan terbangunnya terbatas, sehingga harganya mengikuti koridor Bandung-Jakarta (gerbang tol Baros, jalan raya Cimahi). Universitas Jenderal Achmad Yani (Unjani) dan RS Dustira menciptakan pasar sewa serta pembeli rumah pertama di kelurahan-kelurahan pinggir, termasuk sisi yang berbatasan dengan Bandung Barat.
+- Siapa yang biasanya mencari di sini: keluarga muda warga Cimahi yang pindah dari rumah orang tua, pegawai negeri dan karyawan kampus/RS, serta pembeli yang bekerja di Cimahi tapi tak sanggup mengikuti harga tanah kotanya
+
+Perhatikan angka waktunya pada jam berangkat kerja, bukan angka "menit ke tol" di brosur. Untuk menghitung apakah cicilannya masuk dengan penghasilan Anda, pakai simulasi KPR.
+
+
+
+
+Banyak pembeli mengira anggaran pas-pasan cukup untuk hunian baru di sini. Padahal, lokasi strategis dekat gerbang tol Baros sering kali memiliki premi harga yang tidak terduga. Cek apakah dana Anda benar-benar mencukupi biaya tambahan tersebut.
+
+Kehadiran Unjani dan RS Dustira menciptakan permintaan sewa tinggi di kelurahan pinggir. Hal ini mendorong harga tanah naik, terutama di sisi berbatasan dengan Bandung Barat. Keluarga muda harus cermat membandingkan nilai properti dengan potensi investasi jangka panjang.
+
+Cara Mengecek Langkah demi Langkah
+
+Mulai minggu ini, kunjungi kantor desa setempat untuk memastikan status lahan. Verifikasi apakah tanah sudah bersertifikat hak milik atau masih dalam proses penerbitan dokumen resmi. Jangan hanya percaya pada brosur pemasaran pengembang saja.
+
+Lakukan survei mandiri pada jam sibuk pagi dan sore hari. Amati kepadatan lalu lintas menuju pusat kota atau tempat kerja utama Anda. Jika macet parah, pertimbangkan alternatif rute atau waktu tempuh yang realistis bagi rutinitas harian.
+
+Sisi yang Jarang Dibahas Brosur
+
+Brosur sering mengabaikan realitas akses jalan di koridor Cimahi. Anda harus mengecek langsung kondisi jalan menuju gerbang tol Baros saat jam sibuk. Waktu tempuh ke tempat kerja bisa berubah drastis dibanding janji pemasaran. Perhatikan juga jarak fisik dari RS Dustira atau kampus Unjani. Area ini men
+
+[... truncated, full article at https://valleycityview.id/blog/jual-rumah-cimahi-500-juta]
 
 ---
 
