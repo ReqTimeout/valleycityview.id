@@ -2,12 +2,17 @@
 title: "Rumah Dijual Batujajar: 6 Panduan Praktis"
 slug: "rumah-dijual-batujajar"
 description: "Mencari rumah dijual batujajar sering membawa Anda ke koridor selatan Bandung Barat"
-date: "2026-11-16"
+date: 2026-12-11
+updated: 2026-12-11
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Rumah Dijual Batujajar: 6 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-cicilan-rumah-kpr-bisa-naik
 ---
 
 Mencari rumah dijual batujajar sering membawa Anda ke koridor selatan Bandung Barat. Sebelum memutuskan, cek dulu posisi kecamatan, akses jalan, dan hitungan cicilan yang realistis untuk penghasilan bulanan Anda.
