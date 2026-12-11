@@ -2,12 +2,17 @@
 title: "Jual Rumah Leuwigajah Cimahi: 6 Panduan Praktis"
 slug: "jual-rumah-leuwigajah-cimahi"
 description: "Panduan jual rumah leuwigajah cimahi untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-15"
+date: 2026-12-11
+updated: 2026-12-11
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Leuwigajah Cimahi: 6 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-rumah-cimahi
+  - harga-perumahan-cimahi
 ---
 
 Mencari opsi jual rumah leuwigajah cimahi? Area ini menawarkan peluang bagi keluarga muda yang ingin lepas dari rumah orang tua. Namun, memahami karakter lahan terbatas di Cimahi adalah kunci sebelum mengambil keputusan besar.
