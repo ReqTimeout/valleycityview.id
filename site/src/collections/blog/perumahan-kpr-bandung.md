@@ -2,12 +2,17 @@
 title: "Perumahan KPR Bandung: 8 Panduan Praktis"
 slug: "perumahan-kpr-bandung"
 description: "Panduan perumahan kpr bandung untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-16"
+date: 2026-12-11
+updated: 2026-12-11
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Perumahan KPR Bandung: 8 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-cicilan-rumah-kpr-bisa-naik
 ---
 
 Mencari perumahan kpr bandung sering dimulai dari foto dan harga. Padahal yang menentukan justru angka-angka sebelum akad. Bagian ini membantu Anda menghitung dulu, baru survei.
