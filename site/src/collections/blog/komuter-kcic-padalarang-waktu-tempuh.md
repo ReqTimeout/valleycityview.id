@@ -2,12 +2,17 @@
 title: "Komuter KCIC Padalarang Waktu Tempuh: 8 Panduan Praktis"
 slug: "komuter-kcic-padalarang-waktu-tempuh"
 description: "Bagi calon pembeli, memahami komuter KCIC Padalarang waktu tempuh menjadi kunci utama"
-date: "2026-11-15"
+date: 2026-12-11
+updated: 2026-12-11
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Komuter KCIC Padalarang Waktu Tempuh: 8 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apakah-cicilan-rumah-kpr-bisa-naik
 ---
 
 Bagi calon pembeli, memahami komuter KCIC Padalarang waktu tempuh menjadi kunci utama. Lokasi strategis di Laksanamekar menawarkan akses cepat ke stasiun. Perjalanan menuju Jakarta atau Bandung terasa lebih efisien dan terukur.
