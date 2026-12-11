@@ -2,12 +2,17 @@
 title: "Jual Rumah Aruman Cimahi: 8 Panduan Praktis"
 slug: "jual-rumah-aruman-cimahi"
 description: "Jika Anda mencari jual rumah aruman cimahi, koridor Laksanamekar menawarkan alternatif harga yang masuk akal bagi pekerja muda"
-date: "2026-11-15"
+date: 2026-12-11
+updated: 2026-12-11
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Jual Rumah Aruman Cimahi: 8 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-rumah-cimahi
+  - harga-perumahan-cimahi
 ---
 
 Jika Anda mencari jual rumah aruman cimahi, koridor Laksanamekar menawarkan alternatif harga yang masuk akal bagi pekerja muda. Lokasi ini berada di perbatasan administratif yang strategis namun tenang.
