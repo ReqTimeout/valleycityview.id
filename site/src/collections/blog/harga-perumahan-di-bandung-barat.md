@@ -2,12 +2,17 @@
 title: "Harga Perumahan Di Bandung Barat: 6 Panduan Praktis"
 slug: "harga-perumahan-di-bandung-barat"
 description: "Panduan harga perumahan di bandung barat untuk pembeli rumah di Padalarang dan Cimahi — angka cicilan, biaya yang sering terlewat, dan cara membandingkannya."
-date: "2026-11-16"
+date: 2026-12-11
+updated: 2026-12-11
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Harga Perumahan Di Bandung Barat: 6 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-rumah-cimahi
+  - harga-perumahan-cimahi
 ---
 
 Harga perumahan di Bandung Barat sering dicari tanpa menyebut kecamatan. Padahal satu kabupaten bisa punya rentang harga yang jauh berbeda. Angka rata-rata tidak banyak membantu kalau Anda belum menentukan lokasi.
