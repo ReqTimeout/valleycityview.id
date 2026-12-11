@@ -6642,15 +6642,16 @@
       "intent": "apa yang ada di desa tempat proyek berdiri, bukan cuma jarak ke tol",
       "priority": 85,
       "demand_signal": "geo-matrix",
-      "status": "draft",
+      "status": "published",
       "geo": "laksanamekar",
       "city": "Laksanamekar",
       "provinsi": "Jawa Barat",
       "local_anchor": "Desa tempat alamat proyek berada, di jalur Padalarang yang menghubungkan stasiun KCIC dengan kawasan industri. Karakter hariannya: angkutan pekerja pada shift pagi, warung dan layanan harian yang ramai jam 05.00-08.00, serta tanah yang sebagian masih kebun warga — campuran yang menentukan apakah sebuah alamat nyaman ditinggali atau hanya murah di brosur.",
       "local_buyer": "pembeli yang mencari alamat spesifik dekat jalan raya Padalarang dan mau berjalan atau menyetir pendek ke stasiun, bukan yang mengejar cluster bertema",
       "added_by": "geo",
-      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-15",
-      "generatedAt": "2026-11-15"
+      "notes": "disetujui 2026-11-13T07:51:34+00:00 | published 2026-12-11",
+      "generatedAt": "2026-11-15",
+      "publishedAt": "2026-12-11"
     },
     {
       "keyword": "rumah kpr cimahi",

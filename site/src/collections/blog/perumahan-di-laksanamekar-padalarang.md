@@ -2,12 +2,17 @@
 title: "Perumahan Di Laksanamekar Padalarang: 7 Panduan Praktis"
 slug: "perumahan-di-laksanamekar-padalarang"
 description: "Perumahan di Laksanamekar Padalarang menawarkan alamat nyata, bukan sekadar janji brosur"
-date: "2026-11-15"
+date: 2026-12-11
+updated: 2026-12-11
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["lokasi"]
 cover: "/media/curated/knowledge-1.webp"
 imageAlt: "Perumahan Di Laksanamekar Padalarang: 7 Panduan Praktis — Foto jalan masuk kawasan Valley Cityview di Laksanamekar, Padalarang"
+related:
+  - bukit-indah-residence-cimahi
+  - cicilan-rumah-cimahi
+  - harga-perumahan-cimahi
 ---
 
 Perumahan di Laksanamekar Padalarang menawarkan alamat nyata, bukan sekadar janji brosur. Anda perlu memeriksa apa yang benar-benar ada di sekitar unit tersebut sebelum menandatangani surat pemesanan.
