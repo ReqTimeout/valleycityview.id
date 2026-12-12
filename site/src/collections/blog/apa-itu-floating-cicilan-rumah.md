@@ -2,12 +2,17 @@
 title: "Apa Itu Floating Cicilan Rumah: 8 Panduan Praktis"
 slug: "apa-itu-floating-cicilan-rumah"
 description: "Banyak calon pembeli rumah pertama bertanya apa itu floating cicilan rumah sebelum memutuskan ambil KPR"
-date: "2026-11-16"
+date: 2026-12-12
+updated: 2026-12-12
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["harga"]
 cover: "/media/curated/pricelist.webp"
 imageAlt: "Apa Itu Floating Cicilan Rumah: 8 Panduan Praktis — Lembar daftar harga, dokumen bukan gambar proyek"
+related:
+  - apa-itu-biaya-kpr-rumah
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
 ---
 
 Banyak calon pembeli rumah pertama bertanya apa itu floating cicilan rumah sebelum memutuskan ambil KPR. Pertanyaan ini wajar karena cicilan bisa naik setelah masa bunga tetap berakhir.
