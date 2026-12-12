@@ -2,12 +2,17 @@
 title: "Apa Itu Biaya KPR Rumah: 9 Panduan Praktis"
 slug: "apa-itu-biaya-kpr-rumah"
 description: "Pertanyaan apa itu biaya kpr rumah sering muncul saat gaji terasa cukup untuk mencicil"
-date: "2026-11-16"
+date: 2026-12-12
+updated: 2026-12-12
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Apa Itu Biaya KPR Rumah: 9 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apa-itu-dp-akad-rumah
 ---
 
 Pertanyaan apa itu biaya kpr rumah sering muncul saat gaji terasa cukup untuk mencicil. Tapi banyak pembeli pertama baru sadar ada komponen lain di luar cicilan bulanan.
