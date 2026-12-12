@@ -2,12 +2,17 @@
 title: "Tips Beli Rumah Pertama Penjawat Awam: 7 Panduan Praktis"
 slug: "tips-beli-rumah-pertama-penjawat-awam"
 description: "Mencari tips beli rumah pertama penjawat awam biasanya dimulai dari menghitung cicilan"
-date: "2026-11-16"
+date: 2026-12-12
+updated: 2026-12-12
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["panduan"]
 cover: "/media/curated/hero-3.webp"
 imageAlt: "Tips Beli Rumah Pertama Penjawat Awam: 7 Panduan Praktis — Visualisasi ruang kerja dan sudut baca dengan jendela tinggi"
+related:
+  - apa-itu-biaya-kpr-rumah
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
 ---
 
 Mencari tips beli rumah pertama penjawat awam biasanya dimulai dari menghitung cicilan. Tapi urutan prosesnya justru sering bikin bingung. NUP, booking, pengajuan KPR, akad, lalu serah terima — mana yang lebih dulu?
