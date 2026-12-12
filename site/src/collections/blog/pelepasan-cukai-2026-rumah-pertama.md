@@ -2,12 +2,17 @@
 title: "Pelepasan Cukai 2026 Rumah Pertama: 5 Panduan Praktis"
 slug: "pelepasan-cukai-2026-rumah-pertama"
 description: "Kebijakan pelepasan cukai 2026 rumah pertama bisa memangkas biaya awal pembelian Anda"
-date: "2026-11-16"
+date: 2026-12-12
+updated: 2026-12-12
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["panduan"]
 cover: "/media/curated/hero-3.webp"
 imageAlt: "Pelepasan Cukai 2026 Rumah Pertama: 5 Panduan Praktis — Visualisasi ruang kerja dan sudut baca dengan jendela tinggi"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apa-itu-dp-akad-rumah
 ---
 
 Kebijakan pelepasan cukai 2026 rumah pertama bisa memangkas biaya awal pembelian Anda. Tapi banyak pembeli pemula belum tahu urutan prosesnya dari NUP sampai serah terima. Panduan ini merangkum langkah konkret yang bisa Anda mulai minggu ini.
