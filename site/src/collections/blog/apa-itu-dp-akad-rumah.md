@@ -2,12 +2,17 @@
 title: "Apa Itu DP Akad Rumah: 6 Panduan Praktis"
 slug: "apa-itu-dp-akad-rumah"
 description: "Banyak calon pembeli rumah pertama bertanya apa itu dp akad rumah sebelum menghitung tabungan mereka"
-date: "2026-11-16"
+date: 2026-12-12
+updated: 2026-12-12
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Apa Itu DP Akad Rumah: 6 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apa-itu-dp-rumah
 ---
 
 Banyak calon pembeli rumah pertama bertanya apa itu dp akad rumah sebelum menghitung tabungan mereka. Pertanyaan ini wajar karena biaya awal KPR sering terasa membingungkan. Artikel ini membantu Anda memetakan pengeluaran yang perlu disiapkan.

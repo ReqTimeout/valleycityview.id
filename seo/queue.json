@@ -3883,15 +3883,16 @@
       "intent": "berapa DP KPR rumah yang harus disiapkan, dan biaya apa saja yang muncul di luar DP",
       "priority": 85,
       "demand_signal": "aeo",
-      "status": "draft",
+      "status": "published",
       "geo": null,
       "city": null,
       "provinsi": null,
       "local_anchor": null,
       "local_buyer": null,
       "added_by": "manual",
-      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16",
-      "generatedAt": "2026-11-16"
+      "notes": "disetujui 2026-11-13T07:51:34+00:00 | published 2026-12-12",
+      "generatedAt": "2026-11-16",
+      "publishedAt": "2026-12-12"
     },
     {
       "keyword": "tips untuk pembeli rumah pertama",
