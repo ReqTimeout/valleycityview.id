@@ -2,12 +2,17 @@
 title: "Tips Untuk Pembeli Rumah Pertama: 9 Panduan Praktis"
 slug: "tips-untuk-pembeli-rumah-pertama"
 description: "Tips untuk pembeli rumah pertama sebaiknya dimulai dari urutan proses, bukan dari brosur"
-date: "2026-11-16"
+date: 2026-12-12
+updated: 2026-12-12
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["panduan"]
 cover: "/media/curated/hero-3.webp"
 imageAlt: "Tips Untuk Pembeli Rumah Pertama: 9 Panduan Praktis — Visualisasi ruang kerja dan sudut baca dengan jendela tinggi"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apa-itu-dp-akad-rumah
 ---
 
 Tips untuk pembeli rumah pertama sebaiknya dimulai dari urutan proses, bukan dari brosur. Banyak orang bingung antara NUP dan booking fee. Panduan ini mengurutkan tahapnya dari nol sampai serah terima kunci.
