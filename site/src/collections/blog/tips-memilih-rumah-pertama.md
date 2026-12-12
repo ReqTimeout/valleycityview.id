@@ -2,12 +2,17 @@
 title: "Tips Memilih Rumah Pertama: 7 Panduan Praktis"
 slug: "tips-memilih-rumah-pertama"
 description: "Tips memilih rumah pertama sebaiknya dimulai dari urutan prosesnya, bukan dari brosur"
-date: "2026-11-16"
+date: 2026-12-12
+updated: 2026-12-12
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["panduan"]
 cover: "/media/curated/hero-3.webp"
 imageAlt: "Tips Memilih Rumah Pertama: 7 Panduan Praktis — Visualisasi ruang kerja dan sudut baca dengan jendela tinggi"
+related:
+  - apa-itu-biaya-kpr-rumah
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
 ---
 
 Tips memilih rumah pertama sebaiknya dimulai dari urutan prosesnya, bukan dari brosur. Banyak pembeli bingung karena NUP, booking, KPR, dan akad terdengar seperti satu paket. Padahal tiap tahap punya biaya dan risiko berbeda.
