@@ -4049,15 +4049,16 @@
       "intent": "KPR rumah — syarat, biaya, dan perhitungan sebelum akad",
       "priority": 85,
       "demand_signal": "longtail-intent",
-      "status": "draft",
+      "status": "published",
       "geo": null,
       "city": null,
       "provinsi": null,
       "local_anchor": null,
       "local_buyer": null,
       "added_by": "manual",
-      "notes": "disetujui 2026-11-13T07:51:34+00:00 | generated 2026-11-16",
-      "generatedAt": "2026-11-16"
+      "notes": "disetujui 2026-11-13T07:51:34+00:00 | published 2026-12-12",
+      "generatedAt": "2026-11-16",
+      "publishedAt": "2026-12-12"
     },
     {
       "keyword": "berapa dp rumah kpr",

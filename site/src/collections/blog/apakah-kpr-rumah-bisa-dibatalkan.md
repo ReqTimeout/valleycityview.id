@@ -2,12 +2,17 @@
 title: "Apakah KPR Rumah Bisa Dibatalkan: 6 Panduan Praktis"
 slug: "apakah-kpr-rumah-bisa-dibatalkan"
 description: "Pertanyaan apakah kpr rumah bisa dibatalkan sering muncul setelah booking fee dibayar"
-date: "2026-11-16"
+date: 2026-12-12
+updated: 2026-12-12
 author: "Tim Valley Cityview"
-status: draft
+status: publish
 tags: ["kpr"]
 cover: "/media/curated/design-45.webp"
 imageAlt: "Apakah KPR Rumah Bisa Dibatalkan: 6 Panduan Praktis — Visualisasi tampak depan unit tipe 45/72 saat sore hari, berdiri di tepi lembah"
+related:
+  - apa-itu-cicilan-rumah-flat
+  - apa-itu-cicilan-rumah-kpr
+  - apa-itu-dp-akad-rumah
 ---
 
 Pertanyaan apakah kpr rumah bisa dibatalkan sering muncul setelah booking fee dibayar. Jawabannya bergantung pada tahap proses yang sudah berjalan. Setiap tahap punya konsekuensi biaya berbeda.
