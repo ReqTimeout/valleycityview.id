@@ -167,8 +167,22 @@ const GAP = 10;
 const CAPTION_H = 36;
 const rowLines = [];
 let line = [], lineW = 0;
+// Tinggi caption diperkirakan dari panjang teks dan lebar foto (font 11.5px,
+// ~5.6px per karakter, badge ~72px). Caption TIDAK dipotong lagi.
+const capHeight = (f) => {
+  const d = dims[fileOf(f.file)] || { w: 4, h: 3 };
+  const w = ROW_H * (d.w / d.h);
+  const perLine = Math.max(10, Math.floor((w - 72) / 5.6));
+  const lines = Math.min(6, Math.ceil(f.cap.length / perLine));
+  return lines * 15.5 + 4;
+};
 const flushLine = () => {
-  if (line.length) { rowLines.push(line); line = []; lineW = 0; }
+  if (line.length) {
+    const h = ROW_H + Math.max(...line.map(capHeight)) + GAP;
+    rowLines.push({ photos: line, h });
+    line = [];
+    lineW = 0;
+  }
 };
 for (const it of items) {
   if (it.type === 'header') { flushLine(); rowLines.push({ header: it.text }); continue; }
@@ -185,7 +199,7 @@ const PAGE_BUDGET = 715; // konten aman <= 726 (810 - 42 padding atas/bawah)
 const logPages = [];
 let pg = [], h = 90; // 90 = judul + subjudul halaman
 for (const r of rowLines) {
-  const cost = r.header ? 30 : ROW_H + CAPTION_H + GAP;
+  const cost = r.header ? 30 : r.h;
   if (h + cost > PAGE_BUDGET && pg.length) { logPages.push(pg); pg = []; h = 90; }
   pg.push(r); h += cost;
 }
@@ -199,7 +213,7 @@ for (const blocks of logPages) {
     <div class="log">
       ${blocks.map((r) => r.header
         ? `<div class="sec">${r.header.replace(/\s+/g, ' ')}</div>`
-        : `<div class="jrow">${r.map((f) => {
+        : `<div class="jrow">${r.photos.map((f) => {
             const d = dims[fileOf(f.file)] || { w: 4, h: 3 };
             const w = ROW_H * (d.w / d.h);
             const k = condOf(f.cap);
@@ -276,7 +290,6 @@ body { margin: 0; font-family: 'Inter', -apple-system, 'Segoe UI', sans-serif; c
 .fg img { width: 100%; object-fit: contain; border-radius: 10px; border: 1px solid #E3EAF0; display: block; background: #F1F5F9; }
 .fg.big img { height: 186px; }
 .fg figcaption { font-size: 11.5px; color: #334155; margin-top: 5px; line-height: 1.35; display: flex; gap: 6px; align-items: baseline; }
-.fg figcaption span:last-child { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .fk { flex: 0 0 auto; color: #fff; font-size: 9.5px; font-weight: 700; padding: 2px 6px; border-radius: 999px; text-transform: uppercase; letter-spacing: .04em; }
 .pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
 .pair { background: #F6F9FC; border: 1px solid #E3EAF0; border-radius: 14px; padding: 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
