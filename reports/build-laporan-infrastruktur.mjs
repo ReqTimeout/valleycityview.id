@@ -11,6 +11,7 @@
  * narasi ringkas per blok, bukan untuk menamai ulang caption.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
+import { execSync } from 'node:child_process';
 
 const SRC = '/tmp/photo-impra';
 const VIEW = `${SRC}/view`;
@@ -90,6 +91,18 @@ const fileOf = (f) => {
   return [6, 10, 13].includes(n) ? `${VIEW}/image${n}.jpg` : `${VIEW}/image${n}.jpeg`;
 };
 
+// Dimensi asli (px) tiap foto: dipakai untuk menghitung lebar di baris
+// justified. Foto TIDAK dipotong (object-fit tidak dipakai) — tinggi baris
+// tetap, lebar mengikuti rasio asli.
+const dims = {};
+for (const f of [...new Set(photos.map((p) => fileOf(p.file)))]) {
+  const out = execSync(`sips -g pixelWidth -g pixelHeight "${f}"`, { encoding: 'utf8' });
+  const w = +(out.match(/pixelWidth:\s*(\d+)/) || [])[1];
+  const h = +(out.match(/pixelHeight:\s*(\d+)/) || [])[1];
+  dims[f] = { w, h };
+}
+
+
 // ── 8) komponen ──────────────────────────────────────────────────────────
 const page = (inner) => `<section class="page"><div class="dots"></div>${inner}</section>`;
 const fig = (p, big = false) => {
@@ -145,58 +158,57 @@ pages.push(page(`
   </div>
   <div class="note">Deck ini dibuat dari satu file Excel (53 gambar). Foto diurutkan persis seperti urutan di sheet; judul bagian muncul sesuai posisinya.</div>`));
 
-// Photo log: blok mengalir (header di LUAR grid, foto 3 per baris), maks 6
-// foto per halaman. Header di dalam grid akan memecah baris -> 1 foto/baris.
-let blocks = [];
-let row = [];
-let pagePhotos = 0;
-const flushRow = () => {
-  if (row.length) { blocks.push({ t: 'r', figs: row }); row = []; }
-};
-const logPages = [];
-const flushPage = () => {
-  flushRow();
-  if (!blocks.length) return;
-  logPages.push(blocks);
-  blocks = [];
-  pagePhotos = 0;
-};
-// Batas halaman = ESTIMASI TINGGI, bukan jumlah foto: header dan baris parsial
-// (1 foto karena header memutus baris) tetap memakan tinggi penuh.
-const MAX_H = 660;
-const heightOf = () => {
-  let h = 90; // judul + subjudul halaman
-  // baris = foto 140 + caption (bisa 2 baris) + gap ~= 181; header ~30
-  for (const b of blocks) h += b.t === 'h' ? 30 : 181;
-  if (row.length) h += 181;
-  return h;
+// Photo log: baris justified. Tinggi baris tetap (ROW_H); lebar foto = ROW_H /
+// rasio asli, jadi foto tampil UTUH (tidak dipotong). Baris dipecah bila lebar
+// kumulatif melebihi konten (1312px). Maks 2 baris per halaman.
+const ROW_H = 248;
+const CONTENT_W = 1312;
+const GAP = 10;
+const CAPTION_H = 36;
+const rowLines = [];
+let line = [], lineW = 0;
+const flushLine = () => {
+  if (line.length) { rowLines.push(line); line = []; lineW = 0; }
 };
 for (const it of items) {
-  if (it.type === 'header') { flushRow(); blocks.push({ t: 'h', text: it.text }); }
-  else { row.push(it); pagePhotos++; if (row.length === 3) flushRow(); }
-  if (heightOf() > MAX_H) flushPage();
+  if (it.type === 'header') { flushLine(); rowLines.push({ header: it.text }); continue; }
+  const d = dims[fileOf(it.file)] || { w: 1, h: 1 };
+  const w = ROW_H * (d.w / d.h);
+  if (lineW + w + GAP * line.length > CONTENT_W) flushLine();
+  line.push(it); lineW += w;
 }
-flushPage();
+flushLine();
 
-// Halaman terakhir yang cuma berisi 1 foto = halaman boros. Pindahkan ke
-// halaman sebelumnya (masih muat: halaman sebelumnya hanya 2 baris).
-const countPhotos = (pg) => pg.reduce((n, b) => n + (b.t === 'r' ? b.figs.length : 0), 0);
-if (logPages.length >= 2 && countPhotos(logPages.at(-1)) === 1) {
-  const last = logPages.pop();
-  const lone = last.flatMap((b) => (b.t === 'r' ? b.figs : []));
-  const prev = logPages.at(-1);
-  const prevLastRow = [...prev].reverse().find((b) => b.t === 'r');
-  if (lone.length === 1 && prevLastRow && prevLastRow.figs.length < 3) {
-    // Tempel ke baris terakhir halaman sebelumnya: tinggi tidak bertambah.
-    prevLastRow.figs.push(lone[0]);
-  } else {
-    prev.push(...last);
-  }
+// pecah jadi halaman dengan BUDGET TINGGI (bukan jumlah baris): caption bisa
+// 2 baris dan header ikut memakan ruang, jadi hitung perkiraannya.
+const PAGE_BUDGET = 715; // konten aman <= 726 (810 - 42 padding atas/bawah)
+const logPages = [];
+let pg = [], h = 90; // 90 = judul + subjudul halaman
+for (const r of rowLines) {
+  const cost = r.header ? 30 : ROW_H + CAPTION_H + GAP;
+  if (h + cost > PAGE_BUDGET && pg.length) { logPages.push(pg); pg = []; h = 90; }
+  pg.push(r); h += cost;
 }
-for (const pg of logPages) {
+if (pg.length) logPages.push(pg);
+// jangan biarkan halaman terakhir hanya berisi header
+if (logPages.length && logPages.at(-1).every((r) => r.header)) logPages.pop();
+
+for (const blocks of logPages) {
   pages.push(page(`
-    <div class="ph"><h2>Dokumentasi Foto</h2><p class="psub">Urutan mengikuti workbook · label dari caption asli</p></div>
-    <div class="log">${pg.map((b) => b.t === 'h' ? `<div class="sec">${b.text.replace(/\s+/g, ' ')}</div>` : `<div class="prow">${b.figs.map((f) => fig(f)).join('')}</div>`).join('')}</div>`));
+    <div class="ph"><h2>Dokumentasi Foto</h2><p class="psub">Urutan mengikuti workbook · foto utuh (tidak dipotong) · label dari caption asli</p></div>
+    <div class="log">
+      ${blocks.map((r) => r.header
+        ? `<div class="sec">${r.header.replace(/\s+/g, ' ')}</div>`
+        : `<div class="jrow">${r.map((f) => {
+            const d = dims[fileOf(f.file)] || { w: 4, h: 3 };
+            const w = ROW_H * (d.w / d.h);
+            const k = condOf(f.cap);
+            return `<figure class="fg" style="width:${w.toFixed(1)}px">
+              <img src="file://${fileOf(f.file)}" style="height:${ROW_H}px" alt="${f.cap.replace(/"/g, '&quot;')}">
+              <figcaption><span class="fk" style="background:${K[k].color}">${K[k].label}</span><span title="${f.cap.replace(/"/g, '&quot;')}">${f.cap}</span></figcaption>
+            </figure>`;
+          }).join('')}</div>`).join('')}
+    </div>`));
 }
 
 // Pasangan sebelum-sesudah (dari baris yang punya caption complementary)
@@ -257,17 +269,18 @@ body { margin: 0; font-family: 'Inter', -apple-system, 'Segoe UI', sans-serif; c
   background-image: radial-gradient(#0E7C86 1.4px, transparent 1.4px); background-size: 18px 18px; }
 .ph h2 { font-family: 'Poppins', sans-serif; font-size: 30px; margin: 0 0 4px; }
 .psub { color: #64748B; font-size: 16px; margin: 0 0 14px; }
-.log { display: flex; flex-direction: column; gap: 8px; }
-.prow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.log { display: flex; flex-direction: column; gap: 10px; }
+.jrow { display: flex; gap: 10px; align-items: flex-start; }
 .sec { font-family: 'Poppins'; font-size: 13px; font-weight: 700; color: #0E7C86; text-transform: uppercase; letter-spacing: .06em; border-bottom: 1px solid #E3EAF0; padding: 2px 0 5px; margin-top: 2px; }
 .fg { margin: 0; }
-.fg img { width: 100%; height: 140px; object-fit: cover; border-radius: 10px; border: 1px solid #E3EAF0; display: block; background: #EEF2F6; }
+.fg img { width: 100%; object-fit: contain; border-radius: 10px; border: 1px solid #E3EAF0; display: block; background: #F1F5F9; }
 .fg.big img { height: 186px; }
 .fg figcaption { font-size: 11.5px; color: #334155; margin-top: 5px; line-height: 1.35; display: flex; gap: 6px; align-items: baseline; }
+.fg figcaption span:last-child { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .fk { flex: 0 0 auto; color: #fff; font-size: 9.5px; font-weight: 700; padding: 2px 6px; border-radius: 999px; text-transform: uppercase; letter-spacing: .04em; }
 .pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
 .pair { background: #F6F9FC; border: 1px solid #E3EAF0; border-radius: 14px; padding: 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.pair .fg img { height: 210px; }
+.pair .fg img { height: auto; max-height: 230px; }
 .pair-row { grid-column: 1 / -1; font-size: 11.5px; color: #94A3B8; }
 .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .panel { background: #F6F9FC; border: 1px solid #E3EAF0; border-radius: 16px; padding: 16px 18px; }
