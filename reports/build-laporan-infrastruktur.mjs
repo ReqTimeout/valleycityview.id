@@ -113,6 +113,14 @@ const fig = (p, big = false) => {
   </figure>`;
 };
 
+const pairFig = (f) => {
+  const k = condOf(f.cap);
+  return `<figure class="fg">
+    <div class="box"><img src="file://${fileOf(f.file)}" alt="${f.cap.replace(/"/g, '&quot;')}"></div>
+    <figcaption><span class="fk" style="background:${K[k].color}">${K[k].label}</span><span>${f.cap}</span></figcaption>
+  </figure>`;
+};
+
 const pages = [];
 
 // Cover
@@ -122,7 +130,7 @@ pages.push(page(`
     <div class="cv-mid">
       <div class="cv-eyebrow">LAPORAN INFRASTRUKTUR</div>
       <h1 class="cv-h1">Progres Infrastruktur<br><span>Kavling, Jalan &amp; DPT</span></h1>
-      <p class="cv-p">Dokumentasi foto lapangan “PHOTO IMPRASTRUKTUR” · ${photos.length} foto · ${nHeaders} judul pekerjaan · Blok A, F, E &amp; jalan utama</p>
+      <p class="cv-p">Dokumentasi foto lapangan · ${photos.length} foto · Blok A, F, E &amp; jalan utama</p>
       <div class="cv-tags"><span class="bdg">Cut &amp; Fill</span><span class="bdg">Jalan Utama</span><span class="bdg">Buis &amp; DPT</span><span class="bdg">Paving</span></div>
     </div>
     <div class="cv-kpis">
@@ -130,7 +138,7 @@ pages.push(page(`
       <div class="kpi teal"><div class="kpi-v">${nP}</div><div class="kpi-l">Foto proses</div><div class="kpi-s">pekerjaan berjalan</div></div>
       <div class="kpi green"><div class="kpi-v">${nH}</div><div class="kpi-l">Foto hasil</div><div class="kpi-s">${nS} foto kondisi sebelum</div></div>
     </div>
-    <div class="cv-foot">Caption mengikuti workbook asli · tiap foto tampil tepat satu kali · tanpa keterangan yang dikarang</div>
+    <div class="cv-foot">Valley Cityview · Padalarang, Cimahi</div>
   </div>`));
 
 // Ringkasan
@@ -140,7 +148,7 @@ pages.push(page(`
     <div class="panel"><h3>Foto per kondisi</h3>
       <div class="bar"><span style="width:${(nS / photos.length) * 100}%;background:${K.S.color}"></span><span style="width:${(nP / photos.length) * 100}%;background:${K.P.color}"></span><span style="width:${(nH / photos.length) * 100}%;background:${K.H.color}"></span></div>
       <div class="lg"><span><i style="background:${K.S.color}"></i>Sebelum ${nS}</span><span><i style="background:${K.P.color}"></i>Proses ${nP}</span><span><i style="background:${K.H.color}"></i>Hasil ${nH}</span></div>
-      <p class="pn">Label dibaca dari caption workbook (kata “sebelum”, “hasil”, “selesai”, “rencana”).</p>
+      
     </div>
     <div class="panel"><h3>Pekerjaan yang terdokumentasi</h3>
       <ul class="bl small">
@@ -156,72 +164,44 @@ pages.push(page(`
       </ul>
     </div>
   </div>
-  <div class="note">Deck ini dibuat dari satu file Excel (53 gambar). Foto diurutkan persis seperti urutan di sheet; judul bagian muncul sesuai posisinya.</div>`));
+  `));
 
-// Photo log: baris justified. Tinggi baris tetap (ROW_H); lebar foto = ROW_H /
-// rasio asli, jadi foto tampil UTUH (tidak dipotong). Baris dipecah bila lebar
-// kumulatif melebihi konten (1312px). Maks 2 baris per halaman.
-const ROW_H = 248;
-const CONTENT_W = 1312;
-const GAP = 10;
-const CAPTION_H = 36;
-const rowLines = [];
-let line = [], lineW = 0;
-// Tinggi caption diperkirakan dari panjang teks dan lebar foto (font 11.5px,
-// ~5.6px per karakter, badge ~72px). Caption TIDAK dipotong lagi.
-const capHeight = (f) => {
-  const d = dims[fileOf(f.file)] || { w: 4, h: 3 };
-  const w = ROW_H * (d.w / d.h);
-  const perLine = Math.max(10, Math.floor((w - 72) / 5.6));
-  const lines = Math.min(6, Math.ceil(f.cap.length / perLine));
-  return lines * 15.5 + 4;
-};
-const flushLine = () => {
-  if (line.length) {
-    const h = ROW_H + Math.max(...line.map(capHeight)) + GAP;
-    rowLines.push({ photos: line, h });
-    line = [];
-    lineW = 0;
-  }
+// Photo log: grid SERAGAM 3 kolom. Setiap foto di frame ukuran sama
+// (aspect-ratio tetap) dengan object-fit: contain -> foto utuh DAN rapi.
+// Caption penuh di bawah tiap frame. Tanpa judul berulang per halaman.
+const ROW_H = 320;        // frame 266 + caption 2 baris 32 + gap 16
+const HEADER_H = 32;
+const PAGE_BUDGET = 715;  // konten aman <= 726
+const logPages = [];
+let blocks = [], estH = 0, inRow = 0;
+const flushLog = () => {
+  if (!blocks.length) return;
+  let carry = null;
+  if (blocks.at(-1).type === 'header') carry = blocks.pop();
+  if (blocks.length) logPages.push(blocks);
+  blocks = []; estH = 0; inRow = 0;
+  if (carry) { blocks.push(carry); estH += HEADER_H; }
 };
 for (const it of items) {
-  if (it.type === 'header') { flushLine(); rowLines.push({ header: it.text }); continue; }
-  const d = dims[fileOf(it.file)] || { w: 1, h: 1 };
-  const w = ROW_H * (d.w / d.h);
-  if (lineW + w + GAP * line.length > CONTENT_W) flushLine();
-  line.push(it); lineW += w;
+  // header SELALU memutus baris grid (grid-column: 1/-1) -> baris di bawahnya
+  // mulai dari nol lagi. Tanpa ini tinggi halaman diremehkan.
+  const cost = it.type === 'header' ? HEADER_H : inRow === 0 ? ROW_H : 0;
+  if (estH + cost > PAGE_BUDGET && blocks.length) flushLog();
+  blocks.push(it);
+  if (it.type === 'header') { estH += HEADER_H; inRow = 0; }
+  else { if (inRow === 0) estH += ROW_H; inRow = (inRow + 1) % 3; }
 }
-flushLine();
+flushLog();
 
-// pecah jadi halaman dengan BUDGET TINGGI (bukan jumlah baris): caption bisa
-// 2 baris dan header ikut memakan ruang, jadi hitung perkiraannya.
-const PAGE_BUDGET = 715; // konten aman <= 726 (810 - 42 padding atas/bawah)
-const logPages = [];
-let pg = [], h = 90; // 90 = judul + subjudul halaman
-for (const r of rowLines) {
-  const cost = r.header ? 30 : r.h;
-  if (h + cost > PAGE_BUDGET && pg.length) { logPages.push(pg); pg = []; h = 90; }
-  pg.push(r); h += cost;
-}
-if (pg.length) logPages.push(pg);
-// jangan biarkan halaman terakhir hanya berisi header
-if (logPages.length && logPages.at(-1).every((r) => r.header)) logPages.pop();
-
-for (const blocks of logPages) {
+for (const pg of logPages) {
   pages.push(page(`
-    <div class="ph"><h2>Dokumentasi Foto</h2><p class="psub">Urutan mengikuti workbook · foto utuh (tidak dipotong) · label dari caption asli</p></div>
-    <div class="log">
-      ${blocks.map((r) => r.header
-        ? `<div class="sec">${r.header.replace(/\s+/g, ' ')}</div>`
-        : `<div class="jrow">${r.photos.map((f) => {
-            const d = dims[fileOf(f.file)] || { w: 4, h: 3 };
-            const w = ROW_H * (d.w / d.h);
-            const k = condOf(f.cap);
-            return `<figure class="fg" style="width:${w.toFixed(1)}px">
-              <img src="file://${fileOf(f.file)}" style="height:${ROW_H}px" alt="${f.cap.replace(/"/g, '&quot;')}">
-              <figcaption><span class="fk" style="background:${K[k].color}">${K[k].label}</span><span title="${f.cap.replace(/"/g, '&quot;')}">${f.cap}</span></figcaption>
-            </figure>`;
-          }).join('')}</div>`).join('')}
+    <div class="grid">
+      ${pg.map((b) => b.type === 'header'
+        ? `<div class="sec">${b.text.replace(/\s+/g, ' ')}</div>`
+        : `<figure class="fg">
+            <div class="box"><img src="file://${fileOf(b.file)}" alt="${b.cap.replace(/"/g, '&quot;')}"></div>
+            <figcaption><span class="fk" style="background:${K[condOf(b.cap)].color}">${K[condOf(b.cap)].label}</span><span>${b.cap}</span></figcaption>
+          </figure>`).join('')}
     </div>`));
 }
 
@@ -238,9 +218,9 @@ for (const [row, arr] of Object.entries(byRow)) {
 }
 if (pairs.length) {
   pages.push(page(`
-    <div class="ph"><h2>Perbandingan Sebelum – Sesudah</h2><p class="psub">Pasangan foto yang caption-nya saling melengkapi di baris yang sama</p></div>
+    <div class="ph"><h2>Perbandingan Sebelum – Sesudah</h2><p class="psub">Kondisi awal dan hasil pekerjaan</p></div>
     <div class="pairs">
-      ${pairs.slice(0, 4).map((p) => `<div class="pair">${fig(p.a, true)}${fig(p.b, true)}<div class="pair-row">baris ${p.row} di workbook</div></div>`).join('')}
+      ${pairs.slice(0, 4).map((p) => `<div class="pair">${pairFig(p.a)}${pairFig(p.b)}</div>`).join('')}
     </div>`));
 }
 
@@ -283,17 +263,16 @@ body { margin: 0; font-family: 'Inter', -apple-system, 'Segoe UI', sans-serif; c
   background-image: radial-gradient(#0E7C86 1.4px, transparent 1.4px); background-size: 18px 18px; }
 .ph h2 { font-family: 'Poppins', sans-serif; font-size: 30px; margin: 0 0 4px; }
 .psub { color: #64748B; font-size: 16px; margin: 0 0 14px; }
-.log { display: flex; flex-direction: column; gap: 10px; }
-.jrow { display: flex; gap: 10px; align-items: flex-start; }
-.sec { font-family: 'Poppins'; font-size: 13px; font-weight: 700; color: #0E7C86; text-transform: uppercase; letter-spacing: .06em; border-bottom: 1px solid #E3EAF0; padding: 2px 0 5px; margin-top: 2px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 18px; align-items: start; }
+.sec { grid-column: 1 / -1; font-family: 'Poppins'; font-size: 13px; font-weight: 700; color: #0E7C86; text-transform: uppercase; letter-spacing: .06em; border-bottom: 1px solid #E3EAF0; padding: 2px 0 6px; margin: 0; }
 .fg { margin: 0; }
-.fg img { width: 100%; object-fit: contain; border-radius: 10px; border: 1px solid #E3EAF0; display: block; background: #F1F5F9; }
-.fg.big img { height: 186px; }
-.fg figcaption { font-size: 11.5px; color: #334155; margin-top: 5px; line-height: 1.35; display: flex; gap: 6px; align-items: baseline; }
+.box { aspect-ratio: 16 / 10; background: #F1F5F9; border: 1px solid #E3EAF0; border-radius: 10px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.box img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+.fg figcaption { font-size: 11.5px; color: #334155; margin-top: 6px; line-height: 1.35; display: flex; gap: 6px; align-items: baseline; }
 .fk { flex: 0 0 auto; color: #fff; font-size: 9.5px; font-weight: 700; padding: 2px 6px; border-radius: 999px; text-transform: uppercase; letter-spacing: .04em; }
 .pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
 .pair { background: #F6F9FC; border: 1px solid #E3EAF0; border-radius: 14px; padding: 14px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.pair .fg img { height: auto; max-height: 230px; }
+.pair { align-items: start; }
 .pair-row { grid-column: 1 / -1; font-size: 11.5px; color: #94A3B8; }
 .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .panel { background: #F6F9FC; border: 1px solid #E3EAF0; border-radius: 16px; padding: 16px 18px; }
