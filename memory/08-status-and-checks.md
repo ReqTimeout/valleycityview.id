@@ -131,3 +131,22 @@ halaman 1) · 154 tayang · 100/694 keyword punya halaman.
 Penting: 100/694 keyword punya halaman. Sisa keyword banyak yang sinonim
 ("for sale", "jadul", "ready stock", "take over") → 17 slug ditolak gate
 duplikat (Jaccard ≥ 0,55). Itu CORRECT: jangan dipaksa terbit.
+
+## 9. Laporan dari file Excel berisi foto (PHOTO IMPRASTRUKTUR, 4 Des 2026)
+- Deliverable: `reports/2026-12-04-Laporan-Infrastruktur-Valley-Cityview.pdf`
+  (13 halaman, format deck yang sama) · generator:
+  `reports/build-laporan-infrastruktur.mjs` + `render-laporan-infrastruktur.mjs`.
+- Cara baca .xlsx yang berisi foto: `unzip` → gambar di `xl/media/`,
+  urutan gambar dari anchor `xl/drawings/drawing1.xml` (baris/kolom),
+  caption dari sel teks terdekat **di kolom yang sama** (maks ±10 baris),
+  judul bagian dari kolom A.
+- Jebakan regex sel: sel kosong ditulis self-closing `<c .../>`; pola
+  `<c[^>]*>(.*?)</c>` akan menelan sel berikutnya. Pakai
+  `/<c r="([A-Z]+)(\d+)"([^>]*?)(?:\/>|>(?:<v>(\d+)<\/v>)?<\/c>)/g`.
+- .jfif harus di-copy jadi .jpg sebelum dipakai tool vision.
+- VLM (minimax-plan_understand_image) berguna untuk gist (objek/kondisi)
+  tapi keluarannya kadang bercampur token asing / terpotong → **caption
+  tetap dari workbook asli**, VLM hanya verifikasi visual. Jangan menamai
+  ulang foto dari VLM.
+- Browser Playwright ada di `/Users/mac/Library/Caches/ms-playwright/...`
+  (path `/Volumes/miniex/...` bisa permission denied).
