@@ -128,6 +128,25 @@ const fig = (p, big = false) => {
   </figure>`;
 };
 
+// Status per pekerjaan utama: dikelompokkan dari header "DOKUMENTASI ..." di
+// sheet, lalu dihitung foto Sebelum/Proses/Hasil di bawahnya. Semua dari
+// workbook, bukan asumsi.
+const MAIN = /^DOKUMENTASI/i;
+const secStats = [];
+let curSec = null;
+for (const it of items) {
+  if (it.type === 'header') {
+    if (MAIN.test(it.text)) {
+      curSec = { name: it.text.replace(/\s+/g, ' ').trim(), S: 0, P: 0, H: 0, n: 0 };
+      secStats.push(curSec);
+    }
+    continue;
+  }
+  if (curSec) { curSec[condOf(it.cap)]++; curSec.n++; }
+}
+const secDone = secStats.filter((x) => x.H > 0).length;
+const secProgress = secStats.length - secDone;
+
 const pairFig = (f) => {
   const k = condOf(f.cap);
   return `<figure class="fg">
@@ -239,29 +258,31 @@ if (pairs.length) {
     </div>`));
 }
 
-// Catatan & metodologi
+// Penutup: status pekerjaan proyek (bukan cara deck dibuat)
 pages.push(page(`
-  <div class="ph"><h2>Catatan &amp; Metodologi</h2><p class="psub">Batas jelas antara yang terdokumentasi dan yang belum</p></div>
-  <div class="two">
-    <div>
-      <h3 class="mh3">Sumber &amp; cara susun</h3>
-      <ul class="bl">
-        <li>Satu file: <span class="pg">PHOTO IMPRASTRUKTUR .xlsx</span> (${photos.length} gambar di <span class="pg">xl/media</span>).</li>
-        <li>Urutan foto dibaca dari posisi gambar di sheet (baris/kolom), bukan ditebak.</li>
-        <li>Caption foto diambil dari teks workbook di kolom yang sama.</li>
-        <li>Setiap foto diperiksa dengan vision (${photos.length}/${photos.length}); label Sebelum/Proses/Hasil tetap mengikuti caption asli.</li>
-      </ul>
-    </div>
-    <div>
-      <h3 class="mh3">Keterbatasan</h3>
-      <ul class="bl">
-        <li>Tidak ada tanggal per foto di workbook → deck tidak mengklaim kronologi selain urutan sheet.</li>
-        <li>Tidak ada koordinat/lokasi presisi per foto; blok mengikuti judul bagian di sheet.</li>
-        <li>Dokumentasi visual, bukan laporan teknis: tanpa dimensi, mutu beton, atau hasil uji.</li>
-        <li>Caption ditampilkan apa adanya (termasuk salah tulis di workbook) demi akuntabilitas.</li>
-      </ul>
-    </div>
-  </div>`));
+  <div class="ph"><h2>Status Pekerjaan Infrastruktur</h2><p class="psub">Apa yang sudah terlihat hasilnya dan apa yang masih berjalan, dari dokumentasi foto lapangan</p></div>
+  <div class="krow">
+    <div class="kpi"><div class="kpi-v">${secStats.length}</div><div class="kpi-l">Pekerjaan terdokumentasi</div><div class="kpi-s">Blok A, F, E &amp; jalan utama</div></div>
+    <div class="kpi teal"><div class="kpi-v">${photos.length}</div><div class="kpi-l">Foto lapangan</div><div class="kpi-s">${nS} sebelum · ${nP} proses · ${nH} hasil</div></div>
+    <div class="kpi green"><div class="kpi-v">${secDone}</div><div class="kpi-l">Pekerjaan ada foto hasil</div><div class="kpi-s">${secProgress} masih berjalan</div></div>
+  </div>
+  <table class="tb">
+    <thead><tr><th>#</th><th>Pekerjaan</th><th>Foto</th><th>Sebelum</th><th>Proses</th><th>Hasil</th><th>Status</th></tr></thead>
+    <tbody>
+      ${secStats.map((x, i) => `<tr>
+        <td>${String(i + 1).padStart(2, '0')}</td>
+        <td><b>${x.name.replace(/^DOKUMENTASI\s*/i, '')}</b></td>
+        <td>${x.n}</td><td>${x.S}</td><td>${x.P}</td><td>${x.H}</td>
+        <td>${x.H > 0 ? '<span class="bdg ok">Ada foto hasil</span>' : '<span class="bdg prog">Masih proses</span>'}</td>
+      </tr>`).join('')}
+    </tbody>
+  </table>
+  <div class="note">${(() => {
+    const nm = (x) => `<b>${x.name.replace(/^DOKUMENTASI\s*/i, '').replace(/\s+/, ' ').toLowerCase()}</b>`;
+    const done = secStats.filter((x) => x.H > 0);
+    const prog = secStats.filter((x) => x.H === 0);
+    return `Sudah ada foto hasil: ${done.map(nm).join(', ')}. Masih tahap proses: ${prog.map(nm).join(', ')}. Status dibaca dari caption foto di workbook (kata “sebelum”, “hasil”, “selesai”) — bukan penilaian teknis kelayakan.`;
+  })()}</div>`));
 
 // ── 9) HTML ────────────────────────────────────────────────────────────────
 const html = `<!doctype html><html lang="id"><head><meta charset="utf-8">
@@ -317,6 +338,13 @@ body { margin: 0; font-family: 'Inter', -apple-system, 'Segoe UI', sans-serif; c
 .kpi-l { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: #64748B; margin-top: 6px; font-weight: 600; }
 .kpi-s { font-size: 12.5px; color: #94A3B8; margin-top: 3px; }
 .cv-foot { margin-top: auto; font-size: 12.5px; color: #94A3B8; }
+.tb { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 16px; }
+.tb th { text-align: left; font-family: 'Poppins'; font-size: 11.5px; letter-spacing: .05em; text-transform: uppercase; color: #0E7C86; border-bottom: 2px solid #0E7C86; padding: 6px 10px; }
+.tb td { padding: 6px 10px; border-bottom: 1px solid #EDF2F7; vertical-align: top; }
+.tb tr:nth-child(even) td { background: #F9FBFD; }
+.bdg.ok { background: #DCFCE7; color: #15803D; padding: 3px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700; }
+.bdg.prog { background: #FEF3C7; color: #B45309; padding: 3px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700; }
+.krow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
 .note { margin-top: 14px; font-size: 13px; color: #64748B; background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 10px; padding: 11px 14px; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
 .mh3 { font-family: 'Poppins'; font-size: 17px; margin: 0 0 6px; }
