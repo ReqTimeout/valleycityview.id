@@ -77,6 +77,21 @@ const condOf = (cap) => {
   return 'P';
 };
 const K = { S: { label: 'Sebelum', color: '#E8A317' }, P: { label: 'Proses', color: '#0E7C86' }, H: { label: 'Hasil', color: '#1F9D55' } };
+// Urutan yang diminta: SEBELUM -> PROSES -> HASIL di tiap bagian (bukan urutan
+// baris workbook). Stabil: dalam kondisi yang sama tetap urut baris asli.
+const RANK = { S: 0, P: 1, H: 2 };
+const ordered = [];
+let grp = [];
+const flushGrp = () => {
+  grp.sort((a, b) => RANK[condOf(a.cap)] - RANK[condOf(b.cap)] || a.row - b.row || a.col - b.col);
+  ordered.push(...grp);
+  grp = [];
+};
+for (const it of items) {
+  if (it.type === 'header') { flushGrp(); ordered.push(it); }
+  else grp.push(it);
+}
+flushGrp();
 
 // ── 7) statistik ──────────────────────────────────────────────────────────
 const photos = items.filter((i) => i.type === 'photo');
@@ -182,7 +197,7 @@ const flushLog = () => {
   blocks = []; estH = 0; inRow = 0;
   if (carry) { blocks.push(carry); estH += HEADER_H; }
 };
-for (const it of items) {
+for (const it of ordered) {
   // header SELALU memutus baris grid (grid-column: 1/-1) -> baris di bawahnya
   // mulai dari nol lagi. Tanpa ini tinggi halaman diremehkan.
   const cost = it.type === 'header' ? HEADER_H : inRow === 0 ? ROW_H : 0;
