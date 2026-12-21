@@ -150,3 +150,18 @@ duplikat (Jaccard ≥ 0,55). Itu CORRECT: jangan dipaksa terbit.
   ulang foto dari VLM.
 - Browser Playwright ada di `/Users/mac/Library/Caches/ms-playwright/...`
   (path `/Volumes/miniex/...` bisa permission denied).
+
+## 10. Foto dari HP/screenshot: buang frame UI aplikasi (4 Des 2026)
+- Foto dari xlsx bisa berupa screenshot aplikasi (TikTok/IG): rasio sangat
+  tinggi (h/w ~2,2) + bar hitam atas/bawah. Deteksi objektif: render gambar
+  di Chromium (Playwright) -> canvas -> rata-rata luminansi per baris;
+  baris gelap kontigu di atas/bawah = bar UI.
+- Crop presisi dengan `sips` (tanpa ImageMagick/ffmpeg):
+  `sips --cropOffset <top> 0 -c <tinggiBaru> <lebar> file --out file`
+- JANGAN pakai ambang terlalu sensitif tanpa batas: area foto yang memang
+  gelap (tebing, aspal) ikut terdeteksi. Batasi maks 60px atas / 40px bawah,
+  dan hanya untuk file yang memang screenshot (rasio ekstrem).
+- Watermark yang menempel di foto (tanggal kamera, teks aplikasi) BUKAN bar UI
+  -> tidak dipotong (itu bagian dari foto aslinya).
+- `/tmp` bisa dibersihkan OS kapan saja: workspace laporan (foto, html) harus
+  bisa dibangun ulang dari repo (`reports/build-*.mjs`) + file sumber.
