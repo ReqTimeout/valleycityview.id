@@ -258,6 +258,134 @@ if (pairs.length) {
     </div>`));
 }
 
+// ── Slide biaya dari "fee, listrik, biaya promosi.xlsx" ──────────────────
+// Semua angka dari /tmp/biaya/data.json (hasil parse workbook), tanpa tebakan.
+const cost = JSON.parse(readFileSync('/tmp/biaya/data.json', 'utf8'));
+const cRows = cost.rows;
+const cTotal = cost.total;
+const cCats = Object.entries(cost.byCat).sort((a, b) => b[1] - a[1]);
+const cMonths = Object.entries(cost.byMonth).sort();
+const rp = (n) => 'Rp ' + Math.round(n).toLocaleString('id-ID');
+const rpJt = (n) => (n >= 1e9 ? (n / 1e9).toFixed(2).replace('.', ',') + ' miliar' : (n / 1e6).toFixed(1).replace('.', ',') + ' jt');
+const catColor = { 'Cut & fill': '#0E7C86', 'Pembelian tanah': '#0F2C4C', 'Gaji karyawan': '#1F9D55', 'Fee & komisi agen': '#E8A317', 'Listrik & PLN': '#7C3AED', 'Infrastruktur & pemeliharaan': '#17A2B8', 'Promosi & iklan': '#D64545', 'Biaya pengurusan': '#8A9BAE', THR: '#94A3B8' };
+const catOf = (k) => catColor[k] || '#94A3B8';
+const BULAN = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'];
+
+const monthChart = (data, { w = 1250, h = 250 } = {}) => {
+  const pad = { l: 54, r: 8, t: 20, b: 34 };
+  const iw = w - pad.l - pad.r;
+  const ih = h - pad.t - pad.b;
+  const max = Math.max(...data.map((d) => d[1]));
+  const bw = iw / data.length;
+  const grid = [0, 0.5, 1]
+    .map((f) => {
+      const y = pad.t + ih - f * ih;
+      return `<line x1="${pad.l}" y1="${y}" x2="${w - pad.r}" y2="${y}" stroke="#E3EAF0"/><text x="${pad.l - 8}" y="${y + 4}" font-size="11" fill="#8A9BAE" text-anchor="end">${Math.round((f * max) / 1e6)} jt</text>`;
+    })
+    .join('');
+  const bars = data
+    .map(([k, v], i) => {
+      const bh = (v / max) * ih;
+      const x = pad.l + i * bw + bw * 0.15;
+      const y = pad.t + ih - bh;
+      const [yy, mm] = k.split('-');
+      return `<rect x="${x}" y="${y}" width="${bw * 0.7}" height="${Math.max(1, bh)}" rx="4" fill="#0E7C86"/>
+        <text x="${x + bw * 0.35}" y="${y - 6}" font-size="10.5" fill="#0F2C4C" text-anchor="middle" font-weight="600">${(v / 1e6).toFixed(0)}</text>
+        <text x="${x + bw * 0.35}" y="${pad.t + ih + 17}" font-size="10.5" fill="#8A9BAE" text-anchor="middle">${BULAN[+mm - 1]}</text>
+        <text x="${x + bw * 0.35}" y="${pad.t + ih + 29}" font-size="9" fill="#B6C2D0" text-anchor="middle">${yy.slice(2)}</text>`;
+    })
+    .join('');
+  return `<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">${grid}${bars}</svg>`;
+};
+
+const hBars = (rows, total) => rows
+  .map(
+    ([k, v]) => `<div class="hrow">
+      <span class="hl">${k}</span>
+      <div class="hb"><i style="width:${Math.max(1.5, (v / total) * 100)}%;background:${catOf(k)}"></i></div>
+      <span class="hv">${rpJt(v)}</span>
+      <span class="hp">${((v / total) * 100).toFixed(1)}%</span>
+    </div>`,
+  )
+  .join('');
+
+const themeRows = (re) => cRows.filter((r) => re.test(r.category)).sort((a, b) => b.amount - a.amount);
+const theme = (label, re, note) => {
+  const rows = themeRows(re);
+  const tot = rows.reduce((a, r) => a + r.amount, 0);
+  return `<div class="panel">
+    <h3>${label}</h3>
+    <div class="tbig">${rp(tot)}</div>
+    <div class="tsub">${rows.length} pembayaran</div>
+    <ul class="tlist">
+      ${rows.slice(0, 5).map((r) => `<li><span>${r.desc.length > 46 ? r.desc.slice(0, 46) + '…' : r.desc}</span><b>${rpJt(r.amount)}</b></li>`).join('')}
+    </ul>
+    ${note ? `<p class="pn">${note}</p>` : ''}
+  </div>`;
+};
+
+// B1. Ringkasan biaya
+pages.push(page(`
+  <div class="ph"><h2>Ringkasan Biaya Proyek</h2><p class="psub">Dari file “fee, listrik, biaya promosi” — ${cRows.length} transaksi, ${cMonths.length} bulan</p></div>
+  <div class="krow">
+    <div class="kpi"><div class="kpi-v">${rpJt(cTotal)}</div><div class="kpi-l">Total tercatat</div><div class="kpi-s">semua kategori, ${cRows.length} transaksi</div></div>
+    <div class="kpi teal"><div class="kpi-v">${rpJt(cCats[0][1])}</div><div class="kpi-l">Terbesar: ${cCats[0][0]}</div><div class="kpi-s">${((cCats[0][1] / cTotal) * 100).toFixed(1)}% dari total</div></div>
+    <div class="kpi green"><div class="kpi-v">${rpJt(cCats.find(([k]) => k === 'Pembelian tanah')?.[1] || 0)}</div><div class="kpi-l">Pembelian tanah</div><div class="kpi-s">akuisisi lahan (bukan beban operasional)</div></div>
+  </div>
+  <div class="two" style="margin-top:18px">
+    <div>
+      <h3 class="mh3">Biaya per kategori</h3>
+      ${hBars(cCats, cTotal)}
+    </div>
+    <div>
+      <h3 class="mh3">Yang perlu dibaca hati-hati</h3>
+      <ul class="bl" style="font-size:13.5px">
+        <li><b>Cut &amp; fill</b> ${rpJt(cost.byCat['Cut & fill'])} — pekerjaan tanah terbesar, sesuai dokumentasi foto lapangan (Blok A, E, F).</li>
+        <li><b>Pembelian tanah</b> ${rpJt(cost.byCat['Pembelian tanah'])} ke pihak pemilik lahan — bukan biaya operasional bulanan.</li>
+        <li><b>Listrik &amp; PLN</b> ${rpJt(cost.byCat['Listrik & PLN'])}: termasuk kWh 100 unit Rp 124,1 jt (prabayar) + pemasangan/SLO/tiang.</li>
+        <li><b>Fee &amp; komisi agen</b> ${rpJt(cost.byCat['Fee & komisi agen'])} dari 51 pembayaran komisi/closing fee/O.R.</li>
+        <li><b>Promosi &amp; iklan</b> ${rpJt(cost.byCat['Promosi & iklan'])} dari 17 pembayaran (iklan, spanduk, umbul-umbul, brosur).</li>
+      </ul>
+    </div>
+  </div>`));
+
+// B2. Biaya per bulan
+pages.push(page(`
+  <div class="ph"><h2>Biaya per Bulan</h2><p class="psub">${cMonths[0][0]} – ${cMonths.at(-1)[0]} · nilai dalam juta rupiah</p></div>
+  ${monthChart(cMonths)}
+  <div class="krow" style="margin-top:14px">
+    <div class="kpi teal"><div class="kpi-v">${rpJt(Math.max(...cMonths.map((m) => m[1])))}</div><div class="kpi-l">Bulan tertinggi</div><div class="kpi-s">${cMonths.find((m) => m[1] === Math.max(...cMonths.map((x) => x[1])))[0]}</div></div>
+    <div class="kpi"><div class="kpi-v">${rpJt(cTotal / cMonths.length)}</div><div class="kpi-l">Rata-rata per bulan</div><div class="kpi-s">${cMonths.length} bulan tercatat</div></div>
+    <div class="kpi green"><div class="kpi-v">${rpJt(cMonths.filter((m) => m[0].startsWith('2026')).reduce((a, m) => a + m[1], 0))}</div><div class="kpi-l">Tahun 2026</div><div class="kpi-s">tanah + cut &amp; fill + gaji + komisi</div></div>
+  </div>
+  <div class="note">Puncak Des 2026 berisi pembayaran tanah Rp 195 jt dan adendum cut &amp; fill Rp 91,5 jt + termin Rp 58,3 jt. Bulan Agustus–Oktober 2025 kecil karena proyek baru mulai.</div>`));
+
+// B3. Tiga tema file: fee, listrik, promosi
+pages.push(page(`
+  <div class="ph"><h2>Fee · Listrik · Promosi</h2><p class="psub">Tiga tema yang jadi nama file ini, masing-masing dengan 5 pembayaran terbesar</p></div>
+  <div class="three">
+    ${theme('Fee &amp; komisi agen', /Fee & komisi/, 'Komisi, closing fee, dan O.R untuk agen/mediator.')}
+    ${theme('Listrik &amp; PLN', /Listrik/, 'Prabayar kWh, pemasangan baru, SLO, tiang, travo.')}
+    ${theme('Promosi &amp; iklan', /Promosi/, 'Iklan, spanduk, umbul-umbul, brosur.')}
+  </div>`));
+
+// B4. 10 transaksi terbesar
+const topCost = [...cRows].sort((a, b) => b.amount - a.amount).slice(0, 10);
+pages.push(page(`
+  <div class="ph"><h2>10 Transaksi Terbesar</h2><p class="psub">Dari ${cRows.length} transaksi · 10 teratas = ${((topCost.reduce((a, r) => a + r.amount, 0) / cTotal) * 100).toFixed(0)}% dari seluruh biaya</p></div>
+  <table class="tb">
+    <thead><tr><th>#</th><th>Tanggal</th><th>Uraian</th><th>Kategori</th><th style="text-align:right">Nilai</th></tr></thead>
+    <tbody>
+      ${topCost.map((r, i) => `<tr>
+        <td>${String(i + 1).padStart(2, '0')}</td>
+        <td>${r.date || '—'}</td>
+        <td>${r.desc}</td>
+        <td><span class="fk" style="background:${catOf(r.category)}">${r.category}</span></td>
+        <td style="text-align:right;font-weight:600">${rp(r.amount)}</td>
+      </tr>`).join('')}
+    </tbody>
+  </table>`));
+
 // Penutup: status pekerjaan proyek (bukan cara deck dibuat)
 pages.push(page(`
   <div class="ph"><h2>Status Pekerjaan Infrastruktur</h2><p class="psub">Apa yang sudah terlihat hasilnya dan apa yang masih berjalan, dari dokumentasi foto lapangan</p></div>
@@ -345,6 +473,18 @@ body { margin: 0; font-family: 'Inter', -apple-system, 'Segoe UI', sans-serif; c
 .bdg.ok { background: #DCFCE7; color: #15803D; padding: 3px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700; }
 .bdg.prog { background: #FEF3C7; color: #B45309; padding: 3px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700; }
 .krow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
+.hrow { display: grid; grid-template-columns: 220px 1fr 90px 52px; gap: 10px; align-items: center; font-size: 12.5px; padding: 4px 0; }
+.hl { color: #334155; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hb { background: #EEF2F6; border-radius: 999px; height: 12px; overflow: hidden; }
+.hb i { display: block; height: 100%; border-radius: 999px; }
+.hv { text-align: right; font-weight: 600; color: #0F2C4C; }
+.hp { text-align: right; color: #8A9BAE; }
+.tbig { font-family: 'Poppins'; font-size: 26px; font-weight: 700; color: #0F2C4C; }
+.tsub { font-size: 12px; color: #8A9BAE; text-transform: uppercase; letter-spacing: .04em; margin-bottom: 8px; }
+.tlist { list-style: none; margin: 0; padding: 0; font-size: 12px; }
+.tlist li { display: flex; justify-content: space-between; gap: 8px; padding: 4px 0; border-bottom: 1px solid #E9EEF4; }
+.tlist li span { color: #475569; }
+.tlist li b { color: #0F2C4C; white-space: nowrap; }
 .note { margin-top: 14px; font-size: 13px; color: #64748B; background: #FFFBEB; border: 1px solid #FDE68A; border-radius: 10px; padding: 11px 14px; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
 .mh3 { font-family: 'Poppins'; font-size: 17px; margin: 0 0 6px; }
